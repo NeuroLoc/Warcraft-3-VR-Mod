@@ -16,3 +16,6 @@
 
 <!-- change-id: WC3VR-BASE-005 -->
 - Verified on a test map that the world view can be shifted briefly on demand and return to its initial view. This is a desktop research milestone.
+
+<!-- change-id: WC3VR-BASE-006 -->
+- Displayed a running Warcraft III test map in both eyes in the first headset test. The view covers a limited field, and motion tracking and depth perception remain under evaluation.
