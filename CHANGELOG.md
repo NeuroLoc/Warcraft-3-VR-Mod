@@ -19,3 +19,6 @@
 
 <!-- change-id: WC3VR-BASE-006 -->
 - Displayed a running Warcraft III test map in both eyes in the first headset test. The view covers a limited field, and motion tracking and depth perception remain under evaluation.
+
+<!-- change-id: WC3VR-BASE-007 -->
+- In a follow-up headset test, the player reported visible stereo depth and a world that appeared stable while turning their head. The test also revealed intermittent black flashes, limited clarity, and a steep default VR camera angle. Translational head tracking, comfort, and fixes for the reported issues still need headset validation.
