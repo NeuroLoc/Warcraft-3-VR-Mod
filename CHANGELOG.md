@@ -10,3 +10,6 @@
 
 <!-- change-id: WC3VR-BASE-003 -->
 - Confirmed that the installed Warcraft III Legacy TFT 1.29.2 client presents frames through Direct3D 9 on the tested configuration. Camera changes and headset output are still pending validation.
+
+<!-- change-id: WC3VR-BASE-004 -->
+- Verified on Warcraft III Legacy TFT 1.29.2 that the original game camera responds to scripted changes and restores its starting view. A separate diagnostic also opened and closed a headset session. Warcraft III gameplay in the headset is still pending.
