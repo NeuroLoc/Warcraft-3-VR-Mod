@@ -13,3 +13,6 @@
 
 <!-- change-id: WC3VR-BASE-004 -->
 - Verified on Warcraft III Legacy TFT 1.29.2 that the original game camera responds to scripted changes and restores its starting view. A separate diagnostic also opened and closed a headset session. Warcraft III gameplay in the headset is still pending.
+
+<!-- change-id: WC3VR-BASE-005 -->
+- Verified on a test map that the world view can be shifted briefly on demand and return to its initial view. This is a desktop research milestone.
