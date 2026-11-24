@@ -7,3 +7,6 @@
 
 <!-- change-id: WC3VR-BASE-002 -->
 - Prepared repeatable checks for the classic game's renderer and OpenXR availability. The OpenXR probe initialized the local runtime in both 32-bit and 64-bit modes. In-game rendering and headset output are still being verified.
+
+<!-- change-id: WC3VR-BASE-003 -->
+- Confirmed that the installed Warcraft III Legacy TFT 1.29.2 client presents frames through Direct3D 9 on the tested configuration. Camera changes and headset output are still pending validation.
