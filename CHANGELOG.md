@@ -25,3 +25,6 @@
 
 <!-- change-id: WC3VR-BASE-008 -->
 - In the next headset test, the player preferred a level-ground view. The map looked horizontal relative to the room and stayed in place during free head turns. The regular black flicker did not return in that test. Brief flashes during fast turns, low image clarity, and the rate of fresh game frames are still being investigated.
+
+<!-- change-id: WC3VR-BASE-009 -->
+- In a longer headset test on the same map, the diagnostic build delivered more fresh stereo pairs and shortened the gaps between scene updates. The player reported smaller dark edges during motion. The edges can still appear, and overall VR performance remains under investigation.
