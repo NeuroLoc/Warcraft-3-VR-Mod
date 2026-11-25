@@ -22,3 +22,6 @@
 
 <!-- change-id: WC3VR-BASE-007 -->
 - In a follow-up headset test, the player reported visible stereo depth and a world that appeared stable while turning their head. The test also revealed intermittent black flashes, limited clarity, and a steep default VR camera angle. Translational head tracking, comfort, and fixes for the reported issues still need headset validation.
+
+<!-- change-id: WC3VR-BASE-008 -->
+- In the next headset test, the player preferred a level-ground view. The map looked horizontal relative to the room and stayed in place during free head turns. The regular black flicker did not return in that test. Brief flashes during fast turns, low image clarity, and the rate of fresh game frames are still being investigated.
