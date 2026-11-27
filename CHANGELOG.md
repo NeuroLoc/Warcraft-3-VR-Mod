@@ -48,4 +48,4 @@
 - In wide-angle desktop tests, the combined selection included all placed decorations from both reference views. A test enemy remained hidden under fog of war and appeared when revealed in both reference views. The denser scene still exposed an incomplete second eye, so wide-angle headset testing remains pending.
 
 <!-- change-id: WC3VR-BASE-016 -->
-- Rendered both wide-angle views of a desktop test scene with decorations and visual effects. Compared the second eye with an independently rendered reference of the same view. The test enemy stayed hidden under fog of war in both eye images. Denser scenes and headset output still need validation.
+- Rendered both wide-angle views of a desktop test scene with decorations and visual effects at eight camera orientations. Sampled depth in the second eye matched an independently rendered reference at each orientation. The test enemy stayed hidden under fog of war in both eyes and appeared in both eyes after a controlled reveal at the neutral orientation. Denser scenes and headset output still need validation.
