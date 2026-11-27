@@ -28,3 +28,18 @@
 
 <!-- change-id: WC3VR-BASE-009 -->
 - In a longer headset test on the same map, the diagnostic build delivered more fresh stereo pairs and shortened the gaps between scene updates. The player reported smaller dark edges during motion. The edges can still appear, and overall VR performance remains under investigation.
+
+<!-- change-id: WC3VR-BASE-010 -->
+- Earlier desktop tests produced a second view of the game world for comparison. On a static test map, a small sideways shift matched an equivalent view rendered by the original game camera.
+
+<!-- change-id: WC3VR-BASE-011 -->
+- The original game renderer now produces both eye views in desktop tests. Matching views were checked against each other, and independent eye views were verified on test maps. Both views are produced without advancing game time a second time.
+
+<!-- change-id: WC3VR-BASE-012 -->
+- A desktop experiment lifted the game's roughly 64 FPS render limit while preserving normal game speed. The native renderer reached over 100 new eye pairs per second on a simple test scene. More demanding scenes ran slower, and sustained 120-pair performance remains a target.
+
+<!-- change-id: WC3VR-BASE-013 -->
+- Tested native rendering at several eye resolutions, up to 2782×2981 pixels per eye. Desktop checks also confirmed wider terrain coverage during small head rotations. Full visibility of buildings, units, and effects at wide angles still needs validation.
+
+<!-- change-id: WC3VR-BASE-014 -->
+- Verified a 1600×900 monitor mirror cropped from either finished eye view, with the original HUD drawn separately. Both native eye views reached the desktop preview in a separate test. Full-resolution delivery and headset testing for the native path remain pending. Earlier headset tests used the previous prototype.
