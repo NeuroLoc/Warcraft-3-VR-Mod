@@ -4,6 +4,8 @@ An unofficial project to bring native PC VR to the classic Warcraft III real-tim
 
 Current stage: technical research. Desktop tests verified that the original game renderer can produce independent eye views at resolutions up to 2782×2981 per eye, preserve normal game speed above the original frame-rate limit, and show a cropped 1600×900 mirror with the original HUD.
 
+Recent wide-angle desktop tests verified coverage for placed decorations and checked that a test enemy stayed hidden under fog of war. The second eye still needs work on denser scenes.
+
 Earlier headset tests used a separate prototype. The player reported stereo depth, a world that stayed in place during head turns, and smaller dark edges after improvements to frame delivery. The new native renderer still awaits headset testing. Wide-angle visibility, full-resolution delivery, broader OpenXR compatibility, and installation remain under evaluation. There is no downloadable build yet.
 
 Project maintainer: NeuroLoc.

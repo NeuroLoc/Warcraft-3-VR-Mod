@@ -43,3 +43,6 @@
 
 <!-- change-id: WC3VR-BASE-014 -->
 - Verified a 1600×900 monitor mirror cropped from either finished eye view, with the original HUD drawn separately. Both native eye views reached the desktop preview in a separate test. Full-resolution delivery and headset testing for the native path remain pending. Earlier headset tests used the previous prototype.
+
+<!-- change-id: WC3VR-BASE-015 -->
+- In wide-angle desktop tests, the combined selection included all placed decorations from both reference views. A test enemy remained hidden under fog of war and appeared when revealed in both reference views. The denser scene still exposed an incomplete second eye, so wide-angle headset testing remains pending.
