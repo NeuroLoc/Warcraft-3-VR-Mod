@@ -67,3 +67,6 @@
 
 <!-- change-id: WC3VR-BASE-022 -->
 - Connected the native renderer to the experimental OpenXR viewer. Desktop checks confirmed two independent 2688×2880 eye images arrive on the graphics card with their rendering pose. The Quest 3 test will verify actual headset output and tracking.
+
+<!-- change-id: WC3VR-BASE-023 -->
+- The native renderer completed its first 75-second Quest 3 session through Virtual Desktop. The runtime accepted new stereo pairs at 2688×2880 per eye. Image quality, motion comfort, and sustained playback are still being evaluated.
