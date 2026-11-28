@@ -55,3 +55,6 @@
 
 <!-- change-id: WC3VR-BASE-018 -->
 - Verified that an alternative desktop graphics mode can render both native eye views on a test map with visual effects. A separate lab test kept two full-resolution images on the graphics card during transfer. Continuous delivery to a headset and any overall performance benefit remain to be verified.
+
+<!-- change-id: WC3VR-BASE-019 -->
+- Rendered native stereo views in a second experimental desktop graphics mode at the full test resolutions, including on the map with units and visual effects. The monitor preview and game speed remained correct in these tests. The new mode still awaits headset testing.
