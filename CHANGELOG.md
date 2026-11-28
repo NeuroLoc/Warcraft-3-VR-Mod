@@ -64,3 +64,6 @@
 
 <!-- change-id: WC3VR-BASE-021 -->
 - Verified sustained desktop transfer of native Warcraft III stereo frames within the graphics card. More than a thousand pairs reached the experimental receivers on both the basic scene and the scene with units and effects. Optimized texture updates in one mode and fixed an issue that could freeze the main game view in the other. Delivery to OpenXR and headset testing are still pending.
+
+<!-- change-id: WC3VR-BASE-022 -->
+- Connected the native renderer to the experimental OpenXR viewer. Desktop checks confirmed two independent 2688×2880 eye images arrive on the graphics card with their rendering pose. The Quest 3 test will verify actual headset output and tracking.

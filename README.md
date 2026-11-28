@@ -6,6 +6,6 @@ Current stage: technical research. Desktop tests verified that the original game
 
 Recent wide-angle desktop tests produced both views of a scene with placed decorations and visual effects and verified that the preview received each pair with its rendering pose. Both eyes followed the test enemy’s fog-of-war visibility. Denser scenes and native headset output still need validation.
 
-Earlier headset tests used a separate prototype. The player reported stereo depth, a world that stayed in place during head turns, and smaller dark edges after improvements to frame delivery. The new native renderer still awaits headset testing. Wide-angle visibility, full-resolution delivery, broader OpenXR compatibility, and installation remain under evaluation. There is no downloadable build yet.
+Earlier headset tests used a separate prototype. The player reported stereo depth, a world that stayed in place during head turns, and smaller dark edges after improvements to frame delivery. The experimental OpenXR viewer now receives full-resolution native stereo pairs on the graphics card in desktop tests. The first Quest 3 test of the native renderer will check headset output, tracking, and wide-angle visibility. Broader OpenXR compatibility and installation remain under evaluation. There is no downloadable build yet.
 
 Project maintainer: NeuroLoc.
