@@ -49,3 +49,6 @@
 
 <!-- change-id: WC3VR-BASE-016 -->
 - Rendered both wide-angle views of a desktop scene with decorations and visual effects at eight camera orientations, before and after a controlled reveal. The test enemy followed fog-of-war visibility in both eyes. Most repeated depth checks matched the independent right-eye reference. One check differed and is still being investigated. Denser scenes and headset output still need validation.
+
+<!-- change-id: WC3VR-BASE-017 -->
+- Verified in the desktop preview that each wide-angle stereo pair arrives with the pose it was rendered from. Both eye images and their individual projections were checked before and after a controlled reveal. The earlier depth discrepancy did not recur in the new tests with a fixed game camera. Native headset output remains to be tested.
