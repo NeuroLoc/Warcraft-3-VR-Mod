@@ -73,3 +73,6 @@
 
 <!-- change-id: WC3VR-BASE-024 -->
 - Fixed a desktop-reproduced cause of the world disappearing during wide head turns and restored the level-ground alignment. Both full-resolution eye images passed the desktop movement tests on two scenes. The fixes await a Quest 3 retest.
+
+<!-- change-id: WC3VR-BASE-025 -->
+- The follow-up 75-second Quest 3 session kept the game layer present on every requested OpenXR cycle. Virtual Desktop accepted 3,781 new stereo pairs at 2688×2880 per eye. The player's assessment of the view and comfort is pending.
