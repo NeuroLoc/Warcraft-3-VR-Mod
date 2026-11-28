@@ -61,3 +61,6 @@
 
 <!-- change-id: WC3VR-BASE-020 -->
 - Verified that two experimental desktop paths can pass both finished native eye views of Warcraft III within the graphics card, at up to 2782×2981 per eye. These were individual frame checks. Sustained GPU delivery and headset output still need testing.
+
+<!-- change-id: WC3VR-BASE-021 -->
+- Verified sustained desktop transfer of native Warcraft III stereo frames within the graphics card. More than a thousand pairs reached the experimental receivers on both the basic scene and the scene with units and effects. Optimized texture updates in one mode and fixed an issue that could freeze the main game view in the other. Delivery to OpenXR and headset testing are still pending.
