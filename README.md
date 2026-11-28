@@ -8,6 +8,6 @@ Recent wide-angle desktop tests produced both views of a scene with placed decor
 
 Earlier headset tests used a separate prototype. The player reported stereo depth, a world that stayed in place during head turns, and smaller dark edges after improvements to frame delivery. The experimental OpenXR viewer now receives full-resolution native stereo pairs on the graphics card in desktop tests. The first Quest 3 session confirmed native stereo delivery through Virtual Desktop. A follow-up desktop build passed wide-angle movement tests with level-ground alignment. In the follow-up Quest 3 session, every requested OpenXR cycle received a game layer. The tester reported a clear image, level ground, and no loss of the scene during head turns. Longer play and visibility across larger maps still need testing. Broader OpenXR compatibility and installation remain under evaluation. There is no downloadable build yet.
 
-IceCrown is a recurring desktop benchmark for long-distance visibility and performance. Continuous stereo delivery on that map still needs validation.
+IceCrown is a recurring desktop benchmark for long-distance visibility and performance. Desktop tests cover more of the map's terrain in both eyes at the standard view distance. Continuous stereo delivery on that map still needs validation.
 
 Project maintainer: NeuroLoc.

@@ -82,3 +82,6 @@
 
 <!-- change-id: WC3VR-BASE-027 -->
 - Improved native stereo continuity in a desktop test on a larger terrain map. Added IceCrown as a recurring benchmark for distance visibility and realistic workloads. Desktop tests identified a cause of distant terrain turning black while its geometry was still present. Continuous stereo delivery on IceCrown and headset validation of the distance changes are pending.
+
+<!-- change-id: WC3VR-BASE-028 -->
+- Verified that the native renderer can draw another part of IceCrown's terrain for both eyes at the standard view distance. Full stereo pairs on IceCrown still await desktop validation.
