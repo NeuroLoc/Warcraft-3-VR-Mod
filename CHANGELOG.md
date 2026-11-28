@@ -58,3 +58,6 @@
 
 <!-- change-id: WC3VR-BASE-019 -->
 - Rendered native stereo views in a second experimental desktop graphics mode at the full test resolutions, including on the map with units and visual effects. The monitor preview and game speed remained correct in these tests. The new mode still awaits headset testing.
+
+<!-- change-id: WC3VR-BASE-020 -->
+- Verified that two experimental desktop paths can pass both finished native eye views of Warcraft III within the graphics card, at up to 2782×2981 per eye. These were individual frame checks. Sustained GPU delivery and headset output still need testing.
