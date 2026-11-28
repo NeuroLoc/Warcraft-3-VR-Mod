@@ -76,3 +76,6 @@
 
 <!-- change-id: WC3VR-BASE-025 -->
 - The follow-up 75-second Quest 3 session kept the game layer present on every requested OpenXR cycle. Virtual Desktop accepted 3,781 new stereo pairs at 2688×2880 per eye. The player's assessment of the view and comfort is pending.
+
+<!-- change-id: WC3VR-BASE-026 -->
+- The Quest 3 tester confirmed a clear stereo view, level ground, and no full-image disappearances during head turns in the follow-up session. Desktop controls reproduced a separate dark boundary associated with the explored area of the test map. Visibility across larger maps still needs testing.
