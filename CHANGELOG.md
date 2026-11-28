@@ -52,3 +52,6 @@
 
 <!-- change-id: WC3VR-BASE-017 -->
 - Verified in the desktop preview that each wide-angle stereo pair arrives with the pose it was rendered from. Both eye images and their individual projections were checked before and after a controlled reveal. The earlier depth discrepancy did not recur in the new tests with a fixed game camera. Native headset output remains to be tested.
+
+<!-- change-id: WC3VR-BASE-018 -->
+- Verified that an alternative desktop graphics mode can render both native eye views on a test map with visual effects. A separate lab test kept two full-resolution images on the graphics card during transfer. Continuous delivery to a headset and any overall performance benefit remain to be verified.
