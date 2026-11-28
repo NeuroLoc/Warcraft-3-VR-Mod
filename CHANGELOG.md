@@ -70,3 +70,6 @@
 
 <!-- change-id: WC3VR-BASE-023 -->
 - The native renderer completed its first 75-second Quest 3 session through Virtual Desktop. The runtime accepted new stereo pairs at 2688×2880 per eye. Image quality, motion comfort, and sustained playback are still being evaluated.
+
+<!-- change-id: WC3VR-BASE-024 -->
+- Fixed a desktop-reproduced cause of the world disappearing during wide head turns and restored the level-ground alignment. Both full-resolution eye images passed the desktop movement tests on two scenes. The fixes await a Quest 3 retest.
