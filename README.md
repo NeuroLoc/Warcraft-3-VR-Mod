@@ -1,6 +1,6 @@
 # Warcraft 3 VR Mod
 
-An unofficial project to bring native PC VR to the classic Warcraft III real-time strategy game. The initial research target is Warcraft III Legacy TFT 1.29.2.
+An unofficial project to bring native PC VR to the classic Warcraft III real-time strategy game. The project aims to make the complete single-player Reign of Chaos and The Frozen Throne campaigns playable in VR. The initial research target is Warcraft III Legacy TFT 1.29.2.
 
 Current stage: technical research. Desktop tests verified that the original game renderer can produce independent eye views at resolutions up to 2782×2981 per eye, preserve normal game speed above the original frame-rate limit, and show a cropped 1600×900 mirror with the original HUD.
 
@@ -8,6 +8,6 @@ Recent wide-angle desktop tests produced both views of a scene with placed decor
 
 Earlier headset tests used a separate prototype. The player reported stereo depth, a world that stayed in place during head turns, and smaller dark edges after improvements to frame delivery. The experimental OpenXR viewer now receives full-resolution native stereo pairs on the graphics card in desktop tests. The first Quest 3 session confirmed native stereo delivery through Virtual Desktop. A follow-up desktop build passed wide-angle movement tests with level-ground alignment. In the follow-up Quest 3 session, every requested OpenXR cycle received a game layer. The tester reported a clear image, level ground, and no loss of the scene during head turns. Longer play and visibility across larger maps still need testing. Broader OpenXR compatibility and installation remain under evaluation. There is no downloadable build yet.
 
-IceCrown is a recurring desktop benchmark for long-distance visibility and performance. Desktop tests cover more of the map's terrain in both eyes at the standard view distance. Continuous stereo delivery on that map still needs validation.
+IceCrown is a recurring desktop benchmark for long-distance visibility and performance. Desktop tests delivered complete native stereo pairs from the southern edge at the standard view distance across all 21 tested head poses. Long-distance coverage, sustained frame pacing and headset validation on IceCrown are still under evaluation.
 
 Project maintainer: NeuroLoc.
