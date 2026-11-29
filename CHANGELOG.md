@@ -88,3 +88,6 @@
 
 <!-- change-id: WC3VR-BASE-029 -->
 - Delivered complete native stereo pairs in a desktop test from the southern edge and central diagonal of IceCrown at the standard view distance, covering all 21 tested head poses in each run. Sustained frame pacing, longer view distances and headset behavior remain under evaluation.
+
+<!-- change-id: WC3VR-BASE-030 -->
+- Restored previously missing combat effects in the second eye on the 80-vs-80 desktop benchmark. IceCrown produced new stereo pairs during active combat, and the full run covered every tested head pose. Long delivery gaps still need work before this scene is ready for a headset test.
