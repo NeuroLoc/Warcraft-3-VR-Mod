@@ -87,4 +87,4 @@
 - Verified that the native renderer can draw another part of IceCrown's terrain for both eyes at the standard view distance. Full stereo pairs on IceCrown still await desktop validation.
 
 <!-- change-id: WC3VR-BASE-029 -->
-- Delivered complete native stereo pairs in a desktop test from the southern edge of IceCrown at the standard view distance, covering all 21 tested head poses. Sustained frame pacing, longer view distances and headset behavior remain under evaluation.
+- Delivered complete native stereo pairs in a desktop test from the southern edge and central diagonal of IceCrown at the standard view distance, covering all 21 tested head poses in each run. Sustained frame pacing, longer view distances and headset behavior remain under evaluation.
