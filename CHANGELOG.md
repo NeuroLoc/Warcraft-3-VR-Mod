@@ -94,3 +94,6 @@
 
 <!-- change-id: WC3VR-BASE-031 -->
 - Removed the stalls in the 80-vs-80 IceCrown desktop battle test where the game rebuilt terrain whenever the view changed. The longest gap between new stereo pairs dropped from about 300 ms to 174 ms, all 21 tested head poses passed, and the image is unchanged. Loading a large map now takes about 5 seconds longer. Overall stereo pair rate in battle is still around 6–7 per second, so further optimization is needed before this scene is ready for a headset test.
+
+<!-- change-id: WC3VR-BASE-032 -->
+- In the same 80-vs-80 IceCrown desktop battle, the rate of new stereo pairs rose from about 9 to about 27 per second: the typical gap between pairs dropped from 113 ms to 38 ms. All 21 tested head poses passed and the reference image is unchanged. Terrain preparation during loading now runs in short steps and can no longer cause a graphics failure. The rate is still below what a headset needs, and no headset test has been done.
