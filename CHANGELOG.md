@@ -97,3 +97,6 @@
 
 <!-- change-id: WC3VR-BASE-032 -->
 - In the same 80-vs-80 IceCrown desktop battle, the rate of new stereo pairs rose from about 9 to about 27 per second: the typical gap between pairs dropped from 113 ms to 38 ms. All 21 tested head poses passed and the reference image is unchanged. Terrain preparation during loading now runs in short steps and can no longer cause a graphics failure. The rate is still below what a headset needs, and no headset test has been done.
+
+<!-- change-id: WC3VR-BASE-033 -->
+- Fixed units disappearing from the stereo image: units beyond the edge of the game's normal flat view used to vanish, leaving only their shadow. Models are now drawn according to what both eyes actually see. Verified on desktop on the small test map and in the IceCrown battle: enemies hidden by fog of war stay hidden and the stereo pair rate did not drop. Not yet tested in a headset.
