@@ -91,3 +91,6 @@
 
 <!-- change-id: WC3VR-BASE-030 -->
 - Restored previously missing combat effects in the second eye on the 80-vs-80 desktop benchmark. IceCrown produced new stereo pairs during active combat, and the full run covered every tested head pose. Long delivery gaps still need work before this scene is ready for a headset test.
+
+<!-- change-id: WC3VR-BASE-031 -->
+- Removed the stalls in the 80-vs-80 IceCrown desktop battle test where the game rebuilt terrain whenever the view changed. The longest gap between new stereo pairs dropped from about 300 ms to 174 ms, all 21 tested head poses passed, and the image is unchanged. Loading a large map now takes about 5 seconds longer. Overall stereo pair rate in battle is still around 6–7 per second, so further optimization is needed before this scene is ready for a headset test.
