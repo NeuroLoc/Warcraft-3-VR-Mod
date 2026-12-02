@@ -103,3 +103,6 @@
 
 <!-- change-id: WC3VR-BASE-034 -->
 - First headset test of the 80-vs-80 IceCrown battle on Quest 3 (via Virtual Desktop). Trees and other objects near the edge of the normal flat view are now visible across the whole headset field of view instead of popping in as you get closer. Enemies hidden by fog of war still stay hidden. Floating numbers (gold, damage) are now drawn for each eye above the units at the correct depth, at a normal size and without stretching. Previously they caused a black screen about a minute into the battle. The image also no longer disappears when looking straight down. Confirmed in the headset: the numbers look right, and the image no longer disappears when looking down or to the sides. Limitations: the frame rate is still low, so fast head turns briefly show a black area at the edge. Shoreline waves are not yet shown in the headset.
+
+<!-- change-id: WC3VR-BASE-035 -->
+- Particle effects, such as shoreline wave foam and effects around units, now stay in place in the headset. Previously they were calculated from the game's normal flat camera and ended up away from the shore and the units. Tested on Quest 3 in the IceCrown battle. Known limitation: on-screen interface messages, such as the upkeep notice, are not shown in the headset yet, although their sound plays.
