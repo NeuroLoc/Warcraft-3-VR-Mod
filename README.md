@@ -10,6 +10,6 @@ Earlier headset tests used a separate prototype. The player reported stereo dept
 
 IceCrown is a recurring desktop benchmark for long-distance visibility and performance. Desktop tests delivered complete native stereo pairs from the southern edge and central diagonal at the standard view distance, with a complete pair in every tested head pose. Long-distance coverage, sustained frame pacing and headset validation on IceCrown are still under evaluation.
 
-A desktop benchmark with two armies of 80 units delivered native stereo during active combat. The full run covered every tested head pose. Long gaps between new pairs still need to be resolved before headset testing on this scene.
+A benchmark with two armies of 80 units delivered native stereo during active combat, covering every tested head pose. The battle has been tested on Quest 3: objects are visible across the whole field of view, floating numbers stay above the units, and the image no longer disappears when looking down. The frame rate in this scene is still too low for smooth motion, and fast head turns briefly show a black area at the edge.
 
 Project maintainer: NeuroLoc.

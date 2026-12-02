@@ -100,3 +100,6 @@
 
 <!-- change-id: WC3VR-BASE-033 -->
 - Fixed units disappearing from the stereo image: units beyond the edge of the game's normal flat view used to vanish, leaving only their shadow. Models are now drawn according to what both eyes actually see. Verified on desktop on the small test map and in the IceCrown battle: enemies hidden by fog of war stay hidden and the stereo pair rate did not drop. Not yet tested in a headset.
+
+<!-- change-id: WC3VR-BASE-034 -->
+- First headset test of the 80-vs-80 IceCrown battle on Quest 3 (via Virtual Desktop). Trees and other objects near the edge of the normal flat view are now visible across the whole headset field of view instead of popping in as you get closer. Enemies hidden by fog of war still stay hidden. Floating numbers (gold, damage) are now drawn for each eye above the units at the correct depth, at a normal size and without stretching. Previously they caused a black screen about a minute into the battle. The image also no longer disappears when looking straight down. Confirmed in the headset: the numbers look right, and the image no longer disappears when looking down or to the sides. Limitations: the frame rate is still low, so fast head turns briefly show a black area at the edge. Shoreline waves are not yet shown in the headset.
