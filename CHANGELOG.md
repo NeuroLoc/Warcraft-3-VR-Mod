@@ -109,3 +109,6 @@
 
 <!-- change-id: WC3VR-BASE-036 -->
 - Scrolling the map with the arrow keys or the cursor at the screen edge no longer makes the headset image flicker or disappear. Previously no headset frames were produced while the camera moved, so the image briefly went black. Tested on Quest 3 in the IceCrown battle. Scrolling smoothness is still limited by the low frame rate.
+
+<!-- change-id: WC3VR-BASE-037 -->
+- Rocks, ice spikes, snowy peaks and other scenery no longer pop in and out of view in the headset while the map is moved; they are now selected by what both eyes see rather than by the game's normal flat camera. Floating numbers above units, such as gold and damage, now shrink with distance like real objects and are not drawn beyond the visible-world limit or behind the player, so they no longer appear at full size from the other end of the map. Tested on Quest 3 in the IceCrown battle. Known limitation: the visible-world distance is still limited, so the far part of the map stays black.
