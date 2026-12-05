@@ -115,3 +115,7 @@
 
 <!-- change-id: WC3VR-BASE-038 -->
 - The whole map is now visible in the headset, all the way to its edge. The most distant objects fade softly into a light haze but remain visible. Shimmering of small distant details and trees is noticeably reduced thanks to edge smoothing and better texture filtering. The right eye no longer renders the scene from scratch; it reuses the left eye's prepared data, so headset frames are built faster. Units, trees and effects match in both eyes, and models no longer disappear at the edges of the field of view. Tested on Quest 3 in the IceCrown 80-versus-80 battle with the whole map revealed. Known limitation: on such a heavy scene the frame rate is still low, about 5–6 stereo pairs per second, and work on it continues.
+
+<!-- change-id: WC3VR-BASE-039 -->
+- The fog-of-war boundary now looks clean in the headset. Previously, when flying away or looking far ahead at a low angle, parts of hills on the unexplored side disappeared and slopes looked see-through, and large rectangular teeth appeared along the edge of the fog. Unexplored terrain next to the revealed area is now drawn in full, so hills stay intact and the fog edge is smooth. The game update rate did not drop. Tested on Quest 3 on the IceCrown map: flying away from a hill near the base and along a long corridor revealed by workers. For comparison, the same route was repeated with the old behaviour, and all the defects came back.
+
