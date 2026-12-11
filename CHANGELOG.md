@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-041 -->
+- Added a bilingual launcher with separate display settings for VR and ordinary desktop play. The ordinary launch path was verified on PC.
+
+<!-- change-id: WC3VR-BASE-042 -->
+- Displayed the game menu on a panel in VR with a floor grid and author credit. The panel was verified in a headset.
+
+<!-- change-id: WC3VR-BASE-043 -->
+- Added depth to the animated main and campaign menu backgrounds while keeping buttons on the panel. The player tested the effect in a headset and still noticed a layered appearance on the Reign of Chaos human campaign screen.
+
+<!-- change-id: WC3VR-BASE-045 -->
+- Fixed a black VR screen when RTSS was running. The player confirmed that VR output returned with RTSS active.
+
+<!-- change-id: WC3VR-BASE-046 -->
+- Kept the VR session open when switching between Reign of Chaos and The Frozen Throne. Switching and exiting were verified in a headset.
+
+<!-- change-id: WC3VR-BASE-047 -->
+- Brought the new game window to the foreground after switching editions and added the NeuroLoc logo to the VR credit. Both changes were checked in a headset.
+
+<!-- change-id: WC3VR-BASE-048 -->
+- Tested separate left- and right-eye rendering for the Reign of Chaos main menu background on PC. Headset and campaign menu testing are pending.
+
 <!-- change-id: WC3VR-BASE-001 -->
 - Identified Warcraft III Legacy TFT 1.29.2 as the initial target and began assessing the client for native VR. The project is at the research stage.
 
