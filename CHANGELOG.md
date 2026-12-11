@@ -21,7 +21,7 @@
 - Brought the new game window to the foreground after switching editions and added the NeuroLoc logo to the VR credit. Both changes were checked in a headset.
 
 <!-- change-id: WC3VR-BASE-048 -->
-- Tested separate left- and right-eye rendering for the Reign of Chaos main menu background on PC. Headset and campaign menu testing are pending.
+- Rendered menu backgrounds separately for each eye. In a headset test, rain and snow had distinct depth. The tester also reported intermittent flicker and occasional discomfort when objects very close to the camera appeared in front of the menu controls.
 
 <!-- change-id: WC3VR-BASE-001 -->
 - Identified Warcraft III Legacy TFT 1.29.2 as the initial target and began assessing the client for native VR. The project is at the research stage.
