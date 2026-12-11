@@ -4,7 +4,9 @@ An unofficial project to bring native PC VR to the classic Warcraft III real-tim
 
 Current stage: technical research. Desktop tests verified that the original game renderer can produce independent eye views at resolutions up to 2782×2981 per eye, preserve normal game speed above the original frame-rate limit, and show a cropped 1600×900 mirror with the original HUD.
 
-Recent wide-angle desktop tests produced both views of a scene with placed decorations and visual effects and verified that the preview received each pair with its rendering pose. Both eyes followed the test enemy’s fog-of-war visibility. Denser scenes and native headset output still need validation.
+The launcher has VR and ordinary desktop modes. In current headset testing, the game renders the 3D backgrounds of both main menus and all campaign menus separately for each eye. The tester completed a pass through these screens without seeing the earlier flicker. Full campaign playthroughs are still being verified. [Changelog](CHANGELOG.md)
+
+Wide-angle desktop tests produced both views of a scene with placed decorations and visual effects and verified that the preview received each pair with its rendering pose. Both eyes followed the test enemy’s fog-of-war visibility.
 
 Earlier headset tests used a separate prototype. The player reported stereo depth, a world that stayed in place during head turns, and smaller dark edges after improvements to frame delivery. The experimental OpenXR viewer now receives full-resolution native stereo pairs on the graphics card in desktop tests. The first Quest 3 session confirmed native stereo delivery through Virtual Desktop. A follow-up desktop build passed wide-angle movement tests with level-ground alignment. In the follow-up Quest 3 session, every requested OpenXR cycle received a game layer. The tester reported a clear image, level ground, and no loss of the scene during head turns. Longer play and visibility across larger maps still need testing. Broader OpenXR compatibility and installation remain under evaluation. There is no downloadable build yet.
 

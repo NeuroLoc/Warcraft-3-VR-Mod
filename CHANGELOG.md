@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-050 -->
+- Fixed intermittent flicker in the stereoscopic menu backgrounds. The player checked both main menus and all campaign backgrounds in Reign of Chaos and The Frozen Throne in a headset and reported no flicker.
+
+<!-- change-id: WC3VR-BASE-051 -->
+- Made separate rendering for each eye the standard mode for 3D menu backgrounds and retired the older depth-based effect. Loading screens and other 2D screens retain their normal panel.
+
+<!-- change-id: WC3VR-BASE-052 -->
+- Smoothed fog-of-war transitions and fixed brief flashes of revealed terrain. On the IceCrown test map, the headset check also verified that dim terrain stayed visible without exposing units on maps that partially show masked areas.
+
+<!-- change-id: WC3VR-BASE-053 -->
+- Fixed long freezes during a headset flyover of IceCrown with fog of war. In a separate headset test, shoreline waves remained visible, and the water darkened under fog. Heavy battles still produce uneven motion.
+
+<!-- change-id: WC3VR-BASE-054 -->
+- Tested terrain changes under undead buildings and spell effects with terrain caching enabled. Desktop checks verified the spread of undead blight, and a headset demo covered four abilities. The Infernal landing stun effect still needs a clear headset view.
+
 <!-- change-id: WC3VR-BASE-041 -->
 - Added a bilingual launcher with separate display settings for VR and ordinary desktop play. The ordinary launch path was verified on PC.
 
