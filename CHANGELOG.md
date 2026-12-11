@@ -122,6 +122,12 @@
 <!-- change-id: WC3VR-BASE-040 -->
 - Moving across the map in the headset is now smooth. Previously the viewpoint moved in jumps, exactly as many times per second as the game managed to prepare frames, so flying over the map looked like a slideshow. The mod now moves the camera smoothly between game frames at a steady speed, and the game no longer does unnecessary work while the camera moves, so its frames arrive more evenly. The camera lags behind the controls by about 0.07 seconds. The smoothing does not depend on how the camera is controlled. Tested on Quest 3 on the IceCrown map: fast flight over the map while turning the head, with no missing areas at the edges of the field of view. Limitation: smoothness has not yet been tested in a heavy battle where the game produces fewer than 10 frames per second.
 
+<!-- change-id: WC3VR-BASE-053 -->
+- Fixed long freezes during a headset flyover of IceCrown with fog of war. In a separate headset test, shoreline waves remained visible, and the water darkened under fog. Heavy battles still produce uneven motion.
+
+<!-- change-id: WC3VR-BASE-054 -->
+- Tested terrain changes under undead buildings and spell effects with terrain caching enabled. Desktop checks verified the spread of undead blight, and a headset demo covered four abilities. The Infernal landing stun effect still needs a clear headset view.
+
 <!-- change-id: WC3VR-BASE-041 -->
 - Added a bilingual launcher with separate display settings for VR and ordinary desktop play. The ordinary launch path was verified on PC.
 
@@ -154,9 +160,3 @@
 
 <!-- change-id: WC3VR-BASE-052 -->
 - Smoothed fog-of-war transitions and fixed brief flashes of revealed terrain. On the IceCrown test map, the headset check also verified that dim terrain stayed visible without exposing units on maps that partially show masked areas.
-
-<!-- change-id: WC3VR-BASE-053 -->
-- Fixed long freezes during a headset flyover of IceCrown with fog of war. In a separate headset test, shoreline waves remained visible, and the water darkened under fog. Heavy battles still produce uneven motion.
-
-<!-- change-id: WC3VR-BASE-054 -->
-- Tested terrain changes under undead buildings and spell effects with terrain caching enabled. Desktop checks verified the spread of undead blight, and a headset demo covered four abilities. The Infernal landing stun effect still needs a clear headset view.
