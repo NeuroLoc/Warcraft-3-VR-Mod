@@ -160,3 +160,9 @@
 
 <!-- change-id: WC3VR-BASE-051 -->
 - Made separate rendering for each eye the standard mode for 3D menu backgrounds and retired the older depth-based effect. Loading screens and other 2D screens retain their normal panel.
+
+<!-- change-id: WC3VR-BASE-057 -->
+- Replaced the placeholder VR controllers in the menu with detailed Quest Touch Plus controller models rendered sharply and with anti-aliasing at the headset's native resolution. The Meta logo on the right controller's system button now reads "W3". The pointer ray starts from the middle of the controller tip and ends in a small dot. The player confirmed the result in a headset. The game's own mouse cursor is still visible in the menu.
+
+<!-- change-id: WC3VR-BASE-058 -->
+- The buttons, thumbstick, trigger, and grip button on the virtual controllers now move along with the physical ones. In the menu, only the primary (right) hand shows a ray. The player confirmed in a headset that the controls move correctly without visible gaps. Placement for runtimes other than Virtual Desktop has not been tested yet.
