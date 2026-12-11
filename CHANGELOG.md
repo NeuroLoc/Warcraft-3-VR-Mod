@@ -23,6 +23,9 @@
 <!-- change-id: WC3VR-BASE-048 -->
 - Rendered menu backgrounds separately for each eye. In a headset test, rain and snow had distinct depth. The tester also reported intermittent flicker and occasional discomfort when objects very close to the camera appeared in front of the menu controls.
 
+<!-- change-id: WC3VR-BASE-049 -->
+- Reduced how far objects close to the camera appear in front of the menu. The headset tester reported that the foreground looked better. Intermittent background flicker persisted.
+
 <!-- change-id: WC3VR-BASE-001 -->
 - Identified Warcraft III Legacy TFT 1.29.2 as the initial target and began assessing the client for native VR. The project is at the research stage.
 
