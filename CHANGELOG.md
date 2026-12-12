@@ -166,3 +166,12 @@
 
 <!-- change-id: WC3VR-BASE-058 -->
 - The buttons, thumbstick, trigger, and grip button on the virtual controllers now move along with the physical ones. In the menu, only the primary (right) hand shows a ray. The player confirmed in a headset that the controls move correctly without visible gaps. Placement for runtimes other than Virtual Desktop has not been tested yet.
+
+<!-- change-id: WC3VR-BASE-060 -->
+- Added a "VR Options" section to the game's Options screen, built from the game's own menu elements. It has a Controls panel for choosing the primary hand (right or left) and a Language panel for switching the mod between English and Russian without a restart. Choices are applied and saved with OK and discarded with Cancel. The player confirmed in a headset that the section works.
+
+<!-- change-id: WC3VR-BASE-061 -->
+- Controller buttons are now mapped for PICO, Meta Touch Plus and Touch Pro, HTC, HP, Samsung, Varjo, OPPO, YVR and generic OpenXR controllers. In SteamVR, the hands now appear in front of the menu screen and above the floor. The player confirmed in a headset that SteamVR now behaves the same as Virtual Desktop.
+
+<!-- change-id: WC3VR-BASE-062 -->
+- The menu controllers now use the standard Meta model without gaps between the buttons, with an infinity sign on the right controller's system button and a matte thumbstick base. Edge smoothing no longer shows grey streaks. The pointer ray is about one metre long and ends in a dot. A new "Comfort and convenience" panel in VR Options sets the colours of the dot and the ray. The player confirmed these changes in a headset.
