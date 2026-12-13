@@ -2,194 +2,194 @@
 
 ## Unreleased
 
-<!-- change-id: WC3VR-BASE-001 -->
-- Identified Warcraft III Legacy TFT 1.29.2 as the initial target and began assessing the client for native VR. The project is at the research stage.
-
-<!-- change-id: WC3VR-BASE-002 -->
-- Prepared repeatable checks for the classic game's renderer and OpenXR availability. The OpenXR probe initialized the local runtime in both 32-bit and 64-bit modes. In-game rendering and headset output are still being verified.
-
-<!-- change-id: WC3VR-BASE-003 -->
-- Confirmed that the installed Warcraft III Legacy TFT 1.29.2 client presents frames through Direct3D 9 on the tested configuration. Camera changes and headset output are still pending validation.
-
-<!-- change-id: WC3VR-BASE-004 -->
-- Verified on Warcraft III Legacy TFT 1.29.2 that the original game camera responds to scripted changes and restores its starting view. A separate diagnostic also opened and closed a headset session. Warcraft III gameplay in the headset is still pending.
-
-<!-- change-id: WC3VR-BASE-005 -->
-- Verified on a test map that the world view can be shifted briefly on demand and return to its initial view. This is a desktop research milestone.
-
-<!-- change-id: WC3VR-BASE-006 -->
-- Displayed a running Warcraft III test map in both eyes in the first headset test. The view covers a limited field, and motion tracking and depth perception remain under evaluation.
-
-<!-- change-id: WC3VR-BASE-007 -->
-- In a follow-up headset test, the player reported visible stereo depth and a world that appeared stable while turning their head. The test also revealed intermittent black flashes, limited clarity, and a steep default VR camera angle. Translational head tracking, comfort, and fixes for the reported issues still need headset validation.
-
-<!-- change-id: WC3VR-BASE-008 -->
-- In the next headset test, the player preferred a level-ground view. The map looked horizontal relative to the room and stayed in place during free head turns. The regular black flicker did not return in that test. Brief flashes during fast turns, low image clarity, and the rate of fresh game frames are still being investigated.
-
-<!-- change-id: WC3VR-BASE-009 -->
-- In a longer headset test on the same map, the diagnostic build delivered more fresh stereo pairs and shortened the gaps between scene updates. The player reported smaller dark edges during motion. The edges can still appear, and overall VR performance remains under investigation.
-
-<!-- change-id: WC3VR-BASE-010 -->
-- Earlier desktop tests produced a second view of the game world for comparison. On a static test map, a small sideways shift matched an equivalent view rendered by the original game camera.
-
-<!-- change-id: WC3VR-BASE-011 -->
-- The original game renderer now produces both eye views in desktop tests. Matching views were checked against each other, and independent eye views were verified on test maps. Both views are produced without advancing game time a second time.
-
-<!-- change-id: WC3VR-BASE-012 -->
-- A desktop experiment lifted the game's roughly 64 FPS render limit while preserving normal game speed. The native renderer reached over 100 new eye pairs per second on a simple test scene. More demanding scenes ran slower, and sustained 120-pair performance remains a target.
-
-<!-- change-id: WC3VR-BASE-013 -->
-- Tested native rendering at several eye resolutions, up to 2782×2981 pixels per eye. Desktop checks also confirmed wider terrain coverage during small head rotations. Full visibility of buildings, units, and effects at wide angles still needs validation.
-
-<!-- change-id: WC3VR-BASE-014 -->
-- Verified a 1600×900 monitor mirror cropped from either finished eye view, with the original HUD drawn separately. Both native eye views reached the desktop preview in a separate test. Full-resolution delivery and headset testing for the native path remain pending. Earlier headset tests used the previous prototype.
-
-<!-- change-id: WC3VR-BASE-015 -->
-- In wide-angle desktop tests, the combined selection included all placed decorations from both reference views. A test enemy remained hidden under fog of war and appeared when revealed in both reference views. The denser scene still exposed an incomplete second eye, so wide-angle headset testing remains pending.
-
-<!-- change-id: WC3VR-BASE-016 -->
-- Rendered both wide-angle views of a desktop scene with decorations and visual effects at eight camera orientations, before and after a controlled reveal. The test enemy followed fog-of-war visibility in both eyes. Most repeated depth checks matched the independent right-eye reference. One check differed and is still being investigated. Denser scenes and headset output still need validation.
-
-<!-- change-id: WC3VR-BASE-017 -->
-- Verified in the desktop preview that each wide-angle stereo pair arrives with the pose it was rendered from. Both eye images and their individual projections were checked before and after a controlled reveal. The earlier depth discrepancy did not recur in the new tests with a fixed game camera. Native headset output remains to be tested.
-
-<!-- change-id: WC3VR-BASE-018 -->
-- Verified that an alternative desktop graphics mode can render both native eye views on a test map with visual effects. A separate lab test kept two full-resolution images on the graphics card during transfer. Continuous delivery to a headset and any overall performance benefit remain to be verified.
-
-<!-- change-id: WC3VR-BASE-019 -->
-- Rendered native stereo views in a second experimental desktop graphics mode at the full test resolutions, including on the map with units and visual effects. The monitor preview and game speed remained correct in these tests. The new mode still awaits headset testing.
-
-<!-- change-id: WC3VR-BASE-020 -->
-- Verified that two experimental desktop paths can pass both finished native eye views of Warcraft III within the graphics card, at up to 2782×2981 per eye. These were individual frame checks. Sustained GPU delivery and headset output still need testing.
-
-<!-- change-id: WC3VR-BASE-021 -->
-- Verified sustained desktop transfer of native Warcraft III stereo frames within the graphics card. More than a thousand pairs reached the experimental receivers on both the basic scene and the scene with units and effects. Optimized texture updates in one mode and fixed an issue that could freeze the main game view in the other. Delivery to OpenXR and headset testing are still pending.
-
-<!-- change-id: WC3VR-BASE-022 -->
-- Connected the native renderer to the experimental OpenXR viewer. Desktop checks confirmed two independent 2688×2880 eye images arrive on the graphics card with their rendering pose. The Quest 3 test will verify actual headset output and tracking.
-
-<!-- change-id: WC3VR-BASE-023 -->
-- The native renderer completed its first 75-second Quest 3 session through Virtual Desktop. The runtime accepted new stereo pairs at 2688×2880 per eye. Image quality, motion comfort, and sustained playback are still being evaluated.
-
-<!-- change-id: WC3VR-BASE-024 -->
-- Fixed a desktop-reproduced cause of the world disappearing during wide head turns and restored the level-ground alignment. Both full-resolution eye images passed the desktop movement tests on two scenes. The fixes await a Quest 3 retest.
-
-<!-- change-id: WC3VR-BASE-025 -->
-- The follow-up 75-second Quest 3 session kept the game layer present on every requested OpenXR cycle. Virtual Desktop accepted 3,781 new stereo pairs at 2688×2880 per eye. The player's assessment of the view and comfort is pending.
-
-<!-- change-id: WC3VR-BASE-026 -->
-- The Quest 3 tester confirmed a clear stereo view, level ground, and no full-image disappearances during head turns in the follow-up session. Desktop controls reproduced a separate dark boundary associated with the explored area of the test map. Visibility across larger maps still needs testing.
-
-<!-- change-id: WC3VR-BASE-027 -->
-- Improved native stereo continuity in a desktop test on a larger terrain map. Added IceCrown as a recurring benchmark for distance visibility and realistic workloads. Desktop tests identified a cause of distant terrain turning black while its geometry was still present. Continuous stereo delivery on IceCrown and headset validation of the distance changes are pending.
-
-<!-- change-id: WC3VR-BASE-028 -->
-- Verified that the native renderer can draw another part of IceCrown's terrain for both eyes at the standard view distance. Full stereo pairs on IceCrown still await desktop validation.
-
-<!-- change-id: WC3VR-BASE-029 -->
-- Delivered complete native stereo pairs in a desktop test from the southern edge and central diagonal of IceCrown at the standard view distance, covering all 21 tested head poses in each run. Sustained frame pacing, longer view distances and headset behavior remain under evaluation.
-
-<!-- change-id: WC3VR-BASE-030 -->
-- Restored previously missing combat effects in the second eye on the 80-vs-80 desktop benchmark. IceCrown produced new stereo pairs during active combat, and the full run covered every tested head pose. Long delivery gaps still need work before this scene is ready for a headset test.
-
-<!-- change-id: WC3VR-BASE-031 -->
-- Removed the stalls in the 80-vs-80 IceCrown desktop battle test where the game rebuilt terrain whenever the view changed. The longest gap between new stereo pairs dropped from about 300 ms to 174 ms, all 21 tested head poses passed, and the image is unchanged. Loading a large map now takes about 5 seconds longer. Overall stereo pair rate in battle is still around 6–7 per second, so further optimization is needed before this scene is ready for a headset test.
-
-<!-- change-id: WC3VR-BASE-032 -->
-- In the same 80-vs-80 IceCrown desktop battle, the rate of new stereo pairs rose from about 9 to about 27 per second: the typical gap between pairs dropped from 113 ms to 38 ms. All 21 tested head poses passed and the reference image is unchanged. Terrain preparation during loading now runs in short steps and can no longer cause a graphics failure. The rate is still below what a headset needs, and no headset test has been done.
-
-<!-- change-id: WC3VR-BASE-033 -->
-- Fixed units disappearing from the stereo image: units beyond the edge of the game's normal flat view used to vanish, leaving only their shadow. Models are now drawn according to what both eyes actually see. Verified on desktop on the small test map and in the IceCrown battle: enemies hidden by fog of war stay hidden and the stereo pair rate did not drop. Not yet tested in a headset.
-
-<!-- change-id: WC3VR-BASE-034 -->
-- First headset test of the 80-vs-80 IceCrown battle on Quest 3 (via Virtual Desktop). Trees and other objects near the edge of the normal flat view are now visible across the whole headset field of view instead of popping in as you get closer. Enemies hidden by fog of war still stay hidden. Floating numbers (gold, damage) are now drawn for each eye above the units at the correct depth, at a normal size and without stretching. Previously they caused a black screen about a minute into the battle. The image also no longer disappears when looking straight down. Confirmed in the headset: the numbers look right, and the image no longer disappears when looking down or to the sides. Limitations: the frame rate is still low, so fast head turns briefly show a black area at the edge. Shoreline waves are not yet shown in the headset.
-
-<!-- change-id: WC3VR-BASE-035 -->
-- Particle effects, such as shoreline wave foam and effects around units, now stay in place in the headset. Previously they were calculated from the game's normal flat camera and ended up away from the shore and the units. Tested on Quest 3 in the IceCrown battle. Known limitation: on-screen interface messages, such as the upkeep notice, are not shown in the headset yet, although their sound plays.
-
-<!-- change-id: WC3VR-BASE-036 -->
-- Scrolling the map with the arrow keys or the cursor at the screen edge no longer makes the headset image flicker or disappear. Previously no headset frames were produced while the camera moved, so the image briefly went black. Tested on Quest 3 in the IceCrown battle. Scrolling smoothness is still limited by the low frame rate.
-
-<!-- change-id: WC3VR-BASE-037 -->
-- Rocks, ice spikes, snowy peaks and other scenery no longer pop in and out of view in the headset while the map is moved; they are now selected by what both eyes see rather than by the game's normal flat camera. Floating numbers above units, such as gold and damage, now shrink with distance like real objects and are not drawn beyond the visible-world limit or behind the player, so they no longer appear at full size from the other end of the map. Tested on Quest 3 in the IceCrown battle. Known limitation: the visible-world distance is still limited, so the far part of the map stays black.
-
-<!-- change-id: WC3VR-BASE-038 -->
-- The whole map is now visible in the headset, all the way to its edge. The most distant objects fade softly into a light haze but remain visible. Shimmering of small distant details and trees is noticeably reduced thanks to edge smoothing and better texture filtering. The right eye no longer renders the scene from scratch; it reuses the left eye's prepared data, so headset frames are built faster. Units, trees and effects match in both eyes, and models no longer disappear at the edges of the field of view. Tested on Quest 3 in the IceCrown 80-versus-80 battle with the whole map revealed. Known limitation: on such a heavy scene the frame rate is still low, about 5–6 stereo pairs per second, and work on it continues.
-
-<!-- change-id: WC3VR-BASE-039 -->
-- The fog-of-war boundary now looks clean in the headset. Previously, when flying away or looking far ahead at a low angle, parts of hills on the unexplored side disappeared and slopes looked see-through, and large rectangular teeth appeared along the edge of the fog. Unexplored terrain next to the revealed area is now drawn in full, so hills stay intact and the fog edge is smooth. The game update rate did not drop. Tested on Quest 3 on the IceCrown map: flying away from a hill near the base and along a long corridor revealed by workers. For comparison, the same route was repeated with the old behaviour, and all the defects came back.
-
-<!-- change-id: WC3VR-BASE-040 -->
-- Moving across the map in the headset is now smooth. Previously the viewpoint moved in jumps, exactly as many times per second as the game managed to prepare frames, so flying over the map looked like a slideshow. The mod now moves the camera smoothly between game frames at a steady speed, and the game no longer does unnecessary work while the camera moves, so its frames arrive more evenly. The camera lags behind the controls by about 0.07 seconds. The smoothing does not depend on how the camera is controlled. Tested on Quest 3 on the IceCrown map: fast flight over the map while turning the head, with no missing areas at the edges of the field of view. Limitation: smoothness has not yet been tested in a heavy battle where the game produces fewer than 10 frames per second.
-
-<!-- change-id: WC3VR-BASE-052 -->
-- Smoothed fog-of-war transitions and fixed brief flashes of revealed terrain. On the IceCrown test map, the headset check also verified that dim terrain stayed visible without exposing units on maps that partially show masked areas.
-
-<!-- change-id: WC3VR-BASE-053 -->
-- Fixed long freezes during a headset flyover of IceCrown with fog of war. In a separate headset test, shoreline waves remained visible, and the water darkened under fog. Heavy battles still produce uneven motion.
-
-<!-- change-id: WC3VR-BASE-054 -->
-- Tested terrain changes under undead buildings and spell effects with terrain caching enabled. Desktop checks verified the spread of undead blight, and a headset demo covered four abilities. The Infernal landing stun effect still needs a clear headset view.
-
-<!-- change-id: WC3VR-BASE-041 -->
-- Added a bilingual launcher with separate display settings for VR and ordinary desktop play. The ordinary launch path was verified on PC.
-
-<!-- change-id: WC3VR-BASE-042 -->
-- Displayed the game menu on a panel in VR with a floor grid and author credit. The panel was verified in a headset.
-
-<!-- change-id: WC3VR-BASE-043 -->
-- Added depth to the animated main and campaign menu backgrounds while keeping buttons on the panel. The player tested the effect in a headset and still noticed a layered appearance on the Reign of Chaos human campaign screen.
-
-<!-- change-id: WC3VR-BASE-045 -->
-- Fixed a black VR screen when RTSS was running. The player confirmed that VR output returned with RTSS active.
-
-<!-- change-id: WC3VR-BASE-046 -->
-- Kept the VR session open when switching between Reign of Chaos and The Frozen Throne. Switching and exiting were verified in a headset.
-
-<!-- change-id: WC3VR-BASE-047 -->
-- Brought the new game window to the foreground after switching editions and added the NeuroLoc logo to the VR credit. Both changes were checked in a headset.
-
-<!-- change-id: WC3VR-BASE-048 -->
-- Rendered menu backgrounds separately for each eye. In a headset test, rain and snow had distinct depth. The tester also reported intermittent flicker and occasional discomfort when objects very close to the camera appeared in front of the menu controls.
-
-<!-- change-id: WC3VR-BASE-049 -->
-- Reduced how far objects close to the camera appear in front of the menu. The headset tester reported that the foreground looked better. Intermittent background flicker persisted.
-
-<!-- change-id: WC3VR-BASE-050 -->
-- Fixed intermittent flicker in the stereoscopic menu backgrounds. The player checked both main menus and all campaign backgrounds in Reign of Chaos and The Frozen Throne in a headset and reported no flicker.
-
-<!-- change-id: WC3VR-BASE-051 -->
-- Made separate rendering for each eye the standard mode for 3D menu backgrounds and retired the older depth-based effect. Loading screens and other 2D screens retain their normal panel.
-
-<!-- change-id: WC3VR-BASE-057 -->
-- Replaced the placeholder VR controllers in the menu with detailed Quest Touch Plus controller models rendered sharply and with anti-aliasing at the headset's native resolution. The Meta logo on the right controller's system button now reads "W3". The pointer ray starts from the middle of the controller tip and ends in a small dot. The player confirmed the result in a headset. The game's own mouse cursor is still visible in the menu.
-
-<!-- change-id: WC3VR-BASE-058 -->
-- The buttons, thumbstick, trigger, and grip button on the virtual controllers now move along with the physical ones. In the menu, only the primary (right) hand shows a ray. The player confirmed in a headset that the controls move correctly without visible gaps. Placement for runtimes other than Virtual Desktop has not been tested yet.
-
-<!-- change-id: WC3VR-BASE-060 -->
-- Added a "VR Options" section to the game's Options screen, built from the game's own menu elements. It has a Controls panel for choosing the primary hand (right or left) and a Language panel for switching the mod between English and Russian without a restart. Choices are applied and saved with OK and discarded with Cancel. The player confirmed in a headset that the section works.
-
-<!-- change-id: WC3VR-BASE-061 -->
-- Controller buttons are now mapped for PICO, Meta Touch Plus and Touch Pro, HTC, HP, Samsung, Varjo, OPPO, YVR and generic OpenXR controllers. In SteamVR, the hands now appear in front of the menu screen and above the floor. The player confirmed in a headset that SteamVR now behaves the same as Virtual Desktop.
-
-<!-- change-id: WC3VR-BASE-062 -->
-- The menu controllers now use the standard Meta model without gaps between the buttons, with an infinity sign on the right controller's system button and a matte thumbstick base. Edge smoothing no longer shows grey streaks. The pointer ray is about one metre long and ends in a dot. A new "Comfort and convenience" panel in VR Options sets the colours of the dot and the ray. The player confirmed these changes in a headset.
-
-<!-- change-id: WC3VR-BASE-064 -->
-- Campaign cinematics now play in the headset on a wide panel, with sound coming from the game itself. The player checked all nine cinematics in a headset.
-
-<!-- change-id: WC3VR-BASE-065 -->
-- Both controllers are visible while a cinematic plays, and a "Skip" button ("Пропустить" in the Russian version of the mod) appears below the video on the right. Pulling the trigger on it skips the cinematic just like the Esc key. The player confirmed this in a headset.
-
-<!-- change-id: WC3VR-BASE-066 -->
-- When the game asks to press any key after a mission has loaded, pointing the ray anywhere on the loading screen, including its edges, and pulling the trigger is enough. The player confirmed this in a headset.
-
-<!-- change-id: WC3VR-BASE-067 -->
-- The campaign loading screen is shown on a fixed 4:3 panel without black side bars. The controllers are visible from the very start of loading. The player confirmed this in a headset.
+<!-- change-id: WC3VR-BASE-074 -->
+- The ground under buildings (around tents and guard towers) no longer flickers when the camera angle changes in the first Human mission's introduction. The player confirmed this in a headset. Known issue: when scrolling the map or turning the head quickly, the fog of war may still briefly uncover part of the map; a fix is being tested.
 
 <!-- change-id: WC3VR-BASE-072 -->
 - After the press on the loading screen, the loading picture stays for about a second and the stereoscopic map view starts right away, with no flat picture in between. Menus, cinematics and loading screens appear centred at a steady height. At the end of the first Human mission's introduction, the forest under the returning fog of war now darkens together with the ground. The player confirmed this in a headset.
 
-<!-- change-id: WC3VR-BASE-074 -->
-- The ground under buildings (around tents and guard towers) no longer flickers when the camera angle changes in the first Human mission's introduction. The player confirmed this in a headset. Known issue: when scrolling the map or turning the head quickly, the fog of war may still briefly uncover part of the map; a fix is being tested.
+<!-- change-id: WC3VR-BASE-067 -->
+- The campaign loading screen is shown on a fixed 4:3 panel without black side bars. The controllers are visible from the very start of loading. The player confirmed this in a headset.
+
+<!-- change-id: WC3VR-BASE-066 -->
+- When the game asks to press any key after a mission has loaded, pointing the ray anywhere on the loading screen, including its edges, and pulling the trigger is enough. The player confirmed this in a headset.
+
+<!-- change-id: WC3VR-BASE-065 -->
+- Both controllers are visible while a cinematic plays, and a "Skip" button ("Пропустить" in the Russian version of the mod) appears below the video on the right. Pulling the trigger on it skips the cinematic just like the Esc key. The player confirmed this in a headset.
+
+<!-- change-id: WC3VR-BASE-064 -->
+- Campaign cinematics now play in the headset on a wide panel, with sound coming from the game itself. The player checked all nine cinematics in a headset.
+
+<!-- change-id: WC3VR-BASE-062 -->
+- The menu controllers now use the standard Meta model without gaps between the buttons, with an infinity sign on the right controller's system button and a matte thumbstick base. Edge smoothing no longer shows grey streaks. The pointer ray is about one metre long and ends in a dot. A new "Comfort and convenience" panel in VR Options sets the colours of the dot and the ray. The player confirmed these changes in a headset.
+
+<!-- change-id: WC3VR-BASE-061 -->
+- Controller buttons are now mapped for PICO, Meta Touch Plus and Touch Pro, HTC, HP, Samsung, Varjo, OPPO, YVR and generic OpenXR controllers. In SteamVR, the hands now appear in front of the menu screen and above the floor. The player confirmed in a headset that SteamVR now behaves the same as Virtual Desktop.
+
+<!-- change-id: WC3VR-BASE-060 -->
+- Added a "VR Options" section to the game's Options screen, built from the game's own menu elements. It has a Controls panel for choosing the primary hand (right or left) and a Language panel for switching the mod between English and Russian without a restart. Choices are applied and saved with OK and discarded with Cancel. The player confirmed in a headset that the section works.
+
+<!-- change-id: WC3VR-BASE-058 -->
+- The buttons, thumbstick, trigger, and grip button on the virtual controllers now move along with the physical ones. In the menu, only the primary (right) hand shows a ray. The player confirmed in a headset that the controls move correctly without visible gaps. Placement for runtimes other than Virtual Desktop has not been tested yet.
+
+<!-- change-id: WC3VR-BASE-057 -->
+- Replaced the placeholder VR controllers in the menu with detailed Quest Touch Plus controller models rendered sharply and with anti-aliasing at the headset's native resolution. The Meta logo on the right controller's system button now reads "W3". The pointer ray starts from the middle of the controller tip and ends in a small dot. The player confirmed the result in a headset. The game's own mouse cursor is still visible in the menu.
+
+<!-- change-id: WC3VR-BASE-051 -->
+- Made separate rendering for each eye the standard mode for 3D menu backgrounds and retired the older depth-based effect. Loading screens and other 2D screens retain their normal panel.
+
+<!-- change-id: WC3VR-BASE-050 -->
+- Fixed intermittent flicker in the stereoscopic menu backgrounds. The player checked both main menus and all campaign backgrounds in Reign of Chaos and The Frozen Throne in a headset and reported no flicker.
+
+<!-- change-id: WC3VR-BASE-049 -->
+- Reduced how far objects close to the camera appear in front of the menu. The headset tester reported that the foreground looked better. Intermittent background flicker persisted.
+
+<!-- change-id: WC3VR-BASE-048 -->
+- Rendered menu backgrounds separately for each eye. In a headset test, rain and snow had distinct depth. The tester also reported intermittent flicker and occasional discomfort when objects very close to the camera appeared in front of the menu controls.
+
+<!-- change-id: WC3VR-BASE-047 -->
+- Brought the new game window to the foreground after switching editions and added the NeuroLoc logo to the VR credit. Both changes were checked in a headset.
+
+<!-- change-id: WC3VR-BASE-046 -->
+- Kept the VR session open when switching between Reign of Chaos and The Frozen Throne. Switching and exiting were verified in a headset.
+
+<!-- change-id: WC3VR-BASE-045 -->
+- Fixed a black VR screen when RTSS was running. The player confirmed that VR output returned with RTSS active.
+
+<!-- change-id: WC3VR-BASE-043 -->
+- Added depth to the animated main and campaign menu backgrounds while keeping buttons on the panel. The player tested the effect in a headset and still noticed a layered appearance on the Reign of Chaos human campaign screen.
+
+<!-- change-id: WC3VR-BASE-042 -->
+- Displayed the game menu on a panel in VR with a floor grid and author credit. The panel was verified in a headset.
+
+<!-- change-id: WC3VR-BASE-041 -->
+- Added a bilingual launcher with separate display settings for VR and ordinary desktop play. The ordinary launch path was verified on PC.
+
+<!-- change-id: WC3VR-BASE-054 -->
+- Tested terrain changes under undead buildings and spell effects with terrain caching enabled. Desktop checks verified the spread of undead blight, and a headset demo covered four abilities. The Infernal landing stun effect still needs a clear headset view.
+
+<!-- change-id: WC3VR-BASE-053 -->
+- Fixed long freezes during a headset flyover of IceCrown with fog of war. In a separate headset test, shoreline waves remained visible, and the water darkened under fog. Heavy battles still produce uneven motion.
+
+<!-- change-id: WC3VR-BASE-052 -->
+- Smoothed fog-of-war transitions and fixed brief flashes of revealed terrain. On the IceCrown test map, the headset check also verified that dim terrain stayed visible without exposing units on maps that partially show masked areas.
+
+<!-- change-id: WC3VR-BASE-040 -->
+- Moving across the map in the headset is now smooth. Previously the viewpoint moved in jumps, exactly as many times per second as the game managed to prepare frames, so flying over the map looked like a slideshow. The mod now moves the camera smoothly between game frames at a steady speed, and the game no longer does unnecessary work while the camera moves, so its frames arrive more evenly. The camera lags behind the controls by about 0.07 seconds. The smoothing does not depend on how the camera is controlled. Tested on Quest 3 on the IceCrown map: fast flight over the map while turning the head, with no missing areas at the edges of the field of view. Limitation: smoothness has not yet been tested in a heavy battle where the game produces fewer than 10 frames per second.
+
+<!-- change-id: WC3VR-BASE-039 -->
+- The fog-of-war boundary now looks clean in the headset. Previously, when flying away or looking far ahead at a low angle, parts of hills on the unexplored side disappeared and slopes looked see-through, and large rectangular teeth appeared along the edge of the fog. Unexplored terrain next to the revealed area is now drawn in full, so hills stay intact and the fog edge is smooth. The game update rate did not drop. Tested on Quest 3 on the IceCrown map: flying away from a hill near the base and along a long corridor revealed by workers. For comparison, the same route was repeated with the old behaviour, and all the defects came back.
+
+<!-- change-id: WC3VR-BASE-038 -->
+- The whole map is now visible in the headset, all the way to its edge. The most distant objects fade softly into a light haze but remain visible. Shimmering of small distant details and trees is noticeably reduced thanks to edge smoothing and better texture filtering. The right eye no longer renders the scene from scratch; it reuses the left eye's prepared data, so headset frames are built faster. Units, trees and effects match in both eyes, and models no longer disappear at the edges of the field of view. Tested on Quest 3 in the IceCrown 80-versus-80 battle with the whole map revealed. Known limitation: on such a heavy scene the frame rate is still low, about 5–6 stereo pairs per second, and work on it continues.
+
+<!-- change-id: WC3VR-BASE-037 -->
+- Rocks, ice spikes, snowy peaks and other scenery no longer pop in and out of view in the headset while the map is moved; they are now selected by what both eyes see rather than by the game's normal flat camera. Floating numbers above units, such as gold and damage, now shrink with distance like real objects and are not drawn beyond the visible-world limit or behind the player, so they no longer appear at full size from the other end of the map. Tested on Quest 3 in the IceCrown battle. Known limitation: the visible-world distance is still limited, so the far part of the map stays black.
+
+<!-- change-id: WC3VR-BASE-036 -->
+- Scrolling the map with the arrow keys or the cursor at the screen edge no longer makes the headset image flicker or disappear. Previously no headset frames were produced while the camera moved, so the image briefly went black. Tested on Quest 3 in the IceCrown battle. Scrolling smoothness is still limited by the low frame rate.
+
+<!-- change-id: WC3VR-BASE-035 -->
+- Particle effects, such as shoreline wave foam and effects around units, now stay in place in the headset. Previously they were calculated from the game's normal flat camera and ended up away from the shore and the units. Tested on Quest 3 in the IceCrown battle. Known limitation: on-screen interface messages, such as the upkeep notice, are not shown in the headset yet, although their sound plays.
+
+<!-- change-id: WC3VR-BASE-034 -->
+- First headset test of the 80-vs-80 IceCrown battle on Quest 3 (via Virtual Desktop). Trees and other objects near the edge of the normal flat view are now visible across the whole headset field of view instead of popping in as you get closer. Enemies hidden by fog of war still stay hidden. Floating numbers (gold, damage) are now drawn for each eye above the units at the correct depth, at a normal size and without stretching. Previously they caused a black screen about a minute into the battle. The image also no longer disappears when looking straight down. Confirmed in the headset: the numbers look right, and the image no longer disappears when looking down or to the sides. Limitations: the frame rate is still low, so fast head turns briefly show a black area at the edge. Shoreline waves are not yet shown in the headset.
+
+<!-- change-id: WC3VR-BASE-033 -->
+- Fixed units disappearing from the stereo image: units beyond the edge of the game's normal flat view used to vanish, leaving only their shadow. Models are now drawn according to what both eyes actually see. Verified on desktop on the small test map and in the IceCrown battle: enemies hidden by fog of war stay hidden and the stereo pair rate did not drop. Not yet tested in a headset.
+
+<!-- change-id: WC3VR-BASE-032 -->
+- In the same 80-vs-80 IceCrown desktop battle, the rate of new stereo pairs rose from about 9 to about 27 per second: the typical gap between pairs dropped from 113 ms to 38 ms. All 21 tested head poses passed and the reference image is unchanged. Terrain preparation during loading now runs in short steps and can no longer cause a graphics failure. The rate is still below what a headset needs, and no headset test has been done.
+
+<!-- change-id: WC3VR-BASE-031 -->
+- Removed the stalls in the 80-vs-80 IceCrown desktop battle test where the game rebuilt terrain whenever the view changed. The longest gap between new stereo pairs dropped from about 300 ms to 174 ms, all 21 tested head poses passed, and the image is unchanged. Loading a large map now takes about 5 seconds longer. Overall stereo pair rate in battle is still around 6–7 per second, so further optimization is needed before this scene is ready for a headset test.
+
+<!-- change-id: WC3VR-BASE-030 -->
+- Restored previously missing combat effects in the second eye on the 80-vs-80 desktop benchmark. IceCrown produced new stereo pairs during active combat, and the full run covered every tested head pose. Long delivery gaps still need work before this scene is ready for a headset test.
+
+<!-- change-id: WC3VR-BASE-029 -->
+- Delivered complete native stereo pairs in a desktop test from the southern edge and central diagonal of IceCrown at the standard view distance, covering all 21 tested head poses in each run. Sustained frame pacing, longer view distances and headset behavior remain under evaluation.
+
+<!-- change-id: WC3VR-BASE-028 -->
+- Verified that the native renderer can draw another part of IceCrown's terrain for both eyes at the standard view distance. Full stereo pairs on IceCrown still await desktop validation.
+
+<!-- change-id: WC3VR-BASE-027 -->
+- Improved native stereo continuity in a desktop test on a larger terrain map. Added IceCrown as a recurring benchmark for distance visibility and realistic workloads. Desktop tests identified a cause of distant terrain turning black while its geometry was still present. Continuous stereo delivery on IceCrown and headset validation of the distance changes are pending.
+
+<!-- change-id: WC3VR-BASE-026 -->
+- The Quest 3 tester confirmed a clear stereo view, level ground, and no full-image disappearances during head turns in the follow-up session. Desktop controls reproduced a separate dark boundary associated with the explored area of the test map. Visibility across larger maps still needs testing.
+
+<!-- change-id: WC3VR-BASE-025 -->
+- The follow-up 75-second Quest 3 session kept the game layer present on every requested OpenXR cycle. Virtual Desktop accepted 3,781 new stereo pairs at 2688×2880 per eye. The player's assessment of the view and comfort is pending.
+
+<!-- change-id: WC3VR-BASE-024 -->
+- Fixed a desktop-reproduced cause of the world disappearing during wide head turns and restored the level-ground alignment. Both full-resolution eye images passed the desktop movement tests on two scenes. The fixes await a Quest 3 retest.
+
+<!-- change-id: WC3VR-BASE-023 -->
+- The native renderer completed its first 75-second Quest 3 session through Virtual Desktop. The runtime accepted new stereo pairs at 2688×2880 per eye. Image quality, motion comfort, and sustained playback are still being evaluated.
+
+<!-- change-id: WC3VR-BASE-022 -->
+- Connected the native renderer to the experimental OpenXR viewer. Desktop checks confirmed two independent 2688×2880 eye images arrive on the graphics card with their rendering pose. The Quest 3 test will verify actual headset output and tracking.
+
+<!-- change-id: WC3VR-BASE-021 -->
+- Verified sustained desktop transfer of native Warcraft III stereo frames within the graphics card. More than a thousand pairs reached the experimental receivers on both the basic scene and the scene with units and effects. Optimized texture updates in one mode and fixed an issue that could freeze the main game view in the other. Delivery to OpenXR and headset testing are still pending.
+
+<!-- change-id: WC3VR-BASE-020 -->
+- Verified that two experimental desktop paths can pass both finished native eye views of Warcraft III within the graphics card, at up to 2782×2981 per eye. These were individual frame checks. Sustained GPU delivery and headset output still need testing.
+
+<!-- change-id: WC3VR-BASE-019 -->
+- Rendered native stereo views in a second experimental desktop graphics mode at the full test resolutions, including on the map with units and visual effects. The monitor preview and game speed remained correct in these tests. The new mode still awaits headset testing.
+
+<!-- change-id: WC3VR-BASE-018 -->
+- Verified that an alternative desktop graphics mode can render both native eye views on a test map with visual effects. A separate lab test kept two full-resolution images on the graphics card during transfer. Continuous delivery to a headset and any overall performance benefit remain to be verified.
+
+<!-- change-id: WC3VR-BASE-017 -->
+- Verified in the desktop preview that each wide-angle stereo pair arrives with the pose it was rendered from. Both eye images and their individual projections were checked before and after a controlled reveal. The earlier depth discrepancy did not recur in the new tests with a fixed game camera. Native headset output remains to be tested.
+
+<!-- change-id: WC3VR-BASE-016 -->
+- Rendered both wide-angle views of a desktop scene with decorations and visual effects at eight camera orientations, before and after a controlled reveal. The test enemy followed fog-of-war visibility in both eyes. Most repeated depth checks matched the independent right-eye reference. One check differed and is still being investigated. Denser scenes and headset output still need validation.
+
+<!-- change-id: WC3VR-BASE-015 -->
+- In wide-angle desktop tests, the combined selection included all placed decorations from both reference views. A test enemy remained hidden under fog of war and appeared when revealed in both reference views. The denser scene still exposed an incomplete second eye, so wide-angle headset testing remains pending.
+
+<!-- change-id: WC3VR-BASE-014 -->
+- Verified a 1600×900 monitor mirror cropped from either finished eye view, with the original HUD drawn separately. Both native eye views reached the desktop preview in a separate test. Full-resolution delivery and headset testing for the native path remain pending. Earlier headset tests used the previous prototype.
+
+<!-- change-id: WC3VR-BASE-013 -->
+- Tested native rendering at several eye resolutions, up to 2782×2981 pixels per eye. Desktop checks also confirmed wider terrain coverage during small head rotations. Full visibility of buildings, units, and effects at wide angles still needs validation.
+
+<!-- change-id: WC3VR-BASE-012 -->
+- A desktop experiment lifted the game's roughly 64 FPS render limit while preserving normal game speed. The native renderer reached over 100 new eye pairs per second on a simple test scene. More demanding scenes ran slower, and sustained 120-pair performance remains a target.
+
+<!-- change-id: WC3VR-BASE-011 -->
+- The original game renderer now produces both eye views in desktop tests. Matching views were checked against each other, and independent eye views were verified on test maps. Both views are produced without advancing game time a second time.
+
+<!-- change-id: WC3VR-BASE-010 -->
+- Earlier desktop tests produced a second view of the game world for comparison. On a static test map, a small sideways shift matched an equivalent view rendered by the original game camera.
+
+<!-- change-id: WC3VR-BASE-009 -->
+- In a longer headset test on the same map, the diagnostic build delivered more fresh stereo pairs and shortened the gaps between scene updates. The player reported smaller dark edges during motion. The edges can still appear, and overall VR performance remains under investigation.
+
+<!-- change-id: WC3VR-BASE-008 -->
+- In the next headset test, the player preferred a level-ground view. The map looked horizontal relative to the room and stayed in place during free head turns. The regular black flicker did not return in that test. Brief flashes during fast turns, low image clarity, and the rate of fresh game frames are still being investigated.
+
+<!-- change-id: WC3VR-BASE-007 -->
+- In a follow-up headset test, the player reported visible stereo depth and a world that appeared stable while turning their head. The test also revealed intermittent black flashes, limited clarity, and a steep default VR camera angle. Translational head tracking, comfort, and fixes for the reported issues still need headset validation.
+
+<!-- change-id: WC3VR-BASE-006 -->
+- Displayed a running Warcraft III test map in both eyes in the first headset test. The view covers a limited field, and motion tracking and depth perception remain under evaluation.
+
+<!-- change-id: WC3VR-BASE-005 -->
+- Verified on a test map that the world view can be shifted briefly on demand and return to its initial view. This is a desktop research milestone.
+
+<!-- change-id: WC3VR-BASE-004 -->
+- Verified on Warcraft III Legacy TFT 1.29.2 that the original game camera responds to scripted changes and restores its starting view. A separate diagnostic also opened and closed a headset session. Warcraft III gameplay in the headset is still pending.
+
+<!-- change-id: WC3VR-BASE-003 -->
+- Confirmed that the installed Warcraft III Legacy TFT 1.29.2 client presents frames through Direct3D 9 on the tested configuration. Camera changes and headset output are still pending validation.
+
+<!-- change-id: WC3VR-BASE-002 -->
+- Prepared repeatable checks for the classic game's renderer and OpenXR availability. The OpenXR probe initialized the local runtime in both 32-bit and 64-bit modes. In-game rendering and headset output are still being verified.
+
+<!-- change-id: WC3VR-BASE-001 -->
+- Identified Warcraft III Legacy TFT 1.29.2 as the initial target and began assessing the client for native VR. The project is at the research stage.
