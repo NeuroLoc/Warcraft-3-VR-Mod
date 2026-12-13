@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-077 -->
+- During cutscenes, a sharp head turn no longer makes the ground pop in before your eyes: the mod now prepares the ground again when the head turns. Occasionally the ground still appears for a split second at the farthest map edges. Known issue: under fog of war, nearby doodads (rocks, torches) can briefly light up after a sharp turn. The improvement was confirmed by the owner in the headset.
+
+<!-- change-id: WC3VR-BASE-076 -->
+- Fog of war on the ground in the first Human mission now updates continuously instead of in steps: after a sharp head turn, the ground under the fog is dark immediately. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-075 -->
 - Fog of war in the first Human mission is noticeably more reliable: returning fog now thickens immediately, so scrolling the map with the arrow keys no longer briefly reveals parts of the map. The fog does not flicker. Confirmed by the owner in the headset. Known issue: a sharp head turn can still briefly reveal a small patch of the map; work on this continues.
 
