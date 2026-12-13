@@ -175,3 +175,21 @@
 
 <!-- change-id: WC3VR-BASE-062 -->
 - The menu controllers now use the standard Meta model without gaps between the buttons, with an infinity sign on the right controller's system button and a matte thumbstick base. Edge smoothing no longer shows grey streaks. The pointer ray is about one metre long and ends in a dot. A new "Comfort and convenience" panel in VR Options sets the colours of the dot and the ray. The player confirmed these changes in a headset.
+
+<!-- change-id: WC3VR-BASE-064 -->
+- Campaign cinematics now play in the headset on a wide panel, with sound coming from the game itself. The player checked all nine cinematics in a headset.
+
+<!-- change-id: WC3VR-BASE-065 -->
+- Both controllers are visible while a cinematic plays, and a "Skip" button ("Пропустить" in the Russian version of the mod) appears below the video on the right. Pulling the trigger on it skips the cinematic just like the Esc key. The player confirmed this in a headset.
+
+<!-- change-id: WC3VR-BASE-066 -->
+- When the game asks to press any key after a mission has loaded, pointing the ray anywhere on the loading screen, including its edges, and pulling the trigger is enough. The player confirmed this in a headset.
+
+<!-- change-id: WC3VR-BASE-067 -->
+- The campaign loading screen is shown on a fixed 4:3 panel without black side bars. The controllers are visible from the very start of loading. The player confirmed this in a headset.
+
+<!-- change-id: WC3VR-BASE-072 -->
+- After the press on the loading screen, the loading picture stays for about a second and the stereoscopic map view starts right away, with no flat picture in between. Menus, cinematics and loading screens appear centred at a steady height. At the end of the first Human mission's introduction, the forest under the returning fog of war now darkens together with the ground. The player confirmed this in a headset.
+
+<!-- change-id: WC3VR-BASE-074 -->
+- The ground under buildings (around tents and guard towers) no longer flickers when the camera angle changes in the first Human mission's introduction. The player confirmed this in a headset. Known issue: when scrolling the map or turning the head quickly, the fog of war may still briefly uncover part of the map; a fix is being tested.
