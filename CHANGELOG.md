@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-075 -->
+- Fog of war in the first Human mission is noticeably more reliable: returning fog now thickens immediately, so scrolling the map with the arrow keys no longer briefly reveals parts of the map. The fog does not flicker. Confirmed by the owner in the headset. Known issue: a sharp head turn can still briefly reveal a small patch of the map; work on this continues.
+
 <!-- change-id: WC3VR-BASE-074 -->
 - The ground under buildings (around tents and guard towers) no longer flickers when the camera angle changes in the first Human mission's introduction. The player confirmed this in a headset. Known issue: when scrolling the map or turning the head quickly, the fog of war may still briefly uncover part of the map; a fix is being tested.
 
