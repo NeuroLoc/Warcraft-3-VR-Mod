@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-091 -->
+- Use the trigger to select units individually or drag a selection box. Squeeze the grip to move to a point marked by green arrows. Press A, then use the trigger on the ground to attack-move. Red arrows mark the destination. The owner confirmed these actions in the headset. Single clicks can still miss, and targeting a specific object for attack needs more work.
+
 <!-- change-id: WC3VR-BASE-090 -->
 - Hold the trigger and drag to draw a selection box on the map. The starting corner stays in place as you turn with the stick. The owner confirmed the box’s appearance and resizing in the headset.
 
