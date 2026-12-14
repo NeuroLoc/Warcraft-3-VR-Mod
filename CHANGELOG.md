@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-103 -->
+- Pointing the ray at a unit, building or other object now shows the game’s own selection circle under it: green for your own, yellow for neutral, red for enemies. The dot at the end of the ray pulses more visibly over a target. Crates no longer show a health bar. In attack mode, units are no longer ordered to attack something they cannot, such as a hero and a tree; attack mode stays active until you pick another target. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-101 -->
 - Attack mode now shows the game’s targeting reticle. It animates over a target. The owner confirmed its appearance and animation in the headset.
 
