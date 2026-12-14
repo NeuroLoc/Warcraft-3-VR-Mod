@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-101 -->
+- Attack mode now shows the game’s targeting reticle. It animates over a target. The owner confirmed its appearance and animation in the headset.
+
 <!-- change-id: WC3VR-BASE-097 -->
 - Crates and other destructible objects flash yellow a couple of times when chosen as an attack target, as in the original game. Confirmed by the owner in the headset.
 
