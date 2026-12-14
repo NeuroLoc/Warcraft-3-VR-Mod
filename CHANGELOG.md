@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-094 -->
+- Squeezing the grip on an item lying on the ground makes the selected hero walk over and pick it up. Squeezing the grip on a crate or an enemy now targets that object more reliably. Confirmed by the owner in the headset. Known issue: after pressing A, the trigger sometimes does not issue the attack order.
+
 <!-- change-id: WC3VR-BASE-093 -->
 - Clicking the trigger on empty ground with no units nearby clears the selection, as in the original game. Confirmed by the owner in the headset.
 
