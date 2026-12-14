@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-092 -->
+- Selecting units and buildings with the trigger is much easier: a click hits the intended unit even in a crowd, and a lone unit is selected even when you click next to it. The selection box appears only when you actually drag the ray, not from a slight hand tremor. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-091 -->
 - Use the trigger to select units individually or drag a selection box. Squeeze the grip to move to a point marked by green arrows. Press A, then use the trigger on the ground to attack-move. Red arrows mark the destination. The owner confirmed these actions in the headset. Single clicks can still miss, and targeting a specific object for attack needs more work.
 
