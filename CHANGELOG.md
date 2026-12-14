@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-085 -->
+- Controllers are now visible on the map too, not only in menus, together with the dominant-hand ray. Confirmed by the owner in the headset. Known issues: the ray has no dot on the ground yet, and the controllers are also visible during cutscenes.
+
+<!-- change-id: WC3VR-BASE-084 -->
+- VR Options → Controls now has − and + buttons next to the stick choices to set the turn speed and the movement speed; the stick lists are shorter. A Skip cutscene field has been added (it shows the assignment for now and cannot be changed yet). Every item has a tooltip. In the Russian menu the Comfort section has a shorter name. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-083 -->
 - Controller thumbsticks now work on the map: one stick smoothly moves you forward, back and sideways in the direction you look, the other smoothly turns you left and right. By default turning is on the dominant-hand stick; in VR Options → Controls you can choose which stick turns and which moves. The Language button is now last in VR Options. Confirmed by the owner in the headset. Known issue: during cutscenes the movement stick also shifts the camera.
 
