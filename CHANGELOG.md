@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-086 -->
+- During map cutscenes the controllers are hidden so they do not get in the way. A cutscene can be skipped by holding the X button on the controller for about a second, like the Esc key. The movement stick still shifts the camera during cutscenes, so you can pick a better viewpoint. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-085 -->
 - Controllers are now visible on the map too, not only in menus, together with the dominant-hand ray. Confirmed by the owner in the headset. Known issues: the ray has no dot on the ground yet, and the controllers are also visible during cutscenes.
 
