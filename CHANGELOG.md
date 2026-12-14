@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-090 -->
+- Hold the trigger and drag to draw a selection box on the map. The starting corner stays in place as you turn with the stick. The owner confirmed the box’s appearance and resizing in the headset.
+
 <!-- change-id: WC3VR-BASE-086 -->
 - During map cutscenes the controllers are hidden so they do not get in the way. A cutscene can be skipped by holding the X button on the controller for about a second, like the Esc key. The movement stick still shifts the camera during cutscenes, so you can pick a better viewpoint. Confirmed by the owner in the headset.
 
