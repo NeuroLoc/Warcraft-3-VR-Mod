@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-093 -->
+- Clicking the trigger on empty ground with no units nearby clears the selection, as in the original game. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-092 -->
 - Selecting units and buildings with the trigger is much easier: a click hits the intended unit even in a crowd, and a lone unit is selected even when you click next to it. The selection box appears only when you actually drag the ray, not from a slight hand tremor. Confirmed by the owner in the headset.
 
