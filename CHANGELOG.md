@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-095 -->
+- A trigger click selects a unit only when the ray points at the unit itself or right next to it, matching the selection circle of the original game. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-094 -->
 - Squeezing the grip on an item lying on the ground makes the selected hero walk over and pick it up. Squeezing the grip on a crate or an enemy now targets that object more reliably. Confirmed by the owner in the headset. Known issue: after pressing A, the trigger sometimes does not issue the attack order.
 
