@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-080 -->
+- The farthest hills at the map edge no longer disappear on a slight head turn: the far drawing limit is now computed from the actual eye positions. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-079 -->
 - VR no longer shuts itself off after about 6 minutes of play: the owner played for 7 minutes without being dropped to the flat screen. On a sharp head turn during cutscenes, distant ground now rarely pops in: the mod prepares it ahead in the direction of the turn. Known issue: the farthest hills at the map edge can disappear near the edge of the view, mostly in the left eye.
 
