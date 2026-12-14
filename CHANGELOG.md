@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-097 -->
+- Crates and other destructible objects flash yellow a couple of times when chosen as an attack target, as in the original game. Confirmed by the owner in the headset.
+
+<!-- change-id: WC3VR-BASE-096 -->
+- After pressing A, the grip or the trigger picks the attack target: on the ground units attack-move, on an enemy, own unit, building or crate they attack that object. Pressing A again cancels attack mode. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-095 -->
 - A trigger click selects a unit only when the ray points at the unit itself or right next to it, matching the selection circle of the original game. Confirmed by the owner in the headset.
 
