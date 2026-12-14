@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-078 -->
+- Under fog of war, nearby doodads (rocks, torches) no longer flash for a moment on a sharp head turn: no doodad or ground flashes in the fog. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-077 -->
 - During cutscenes, a sharp head turn no longer makes the ground pop in before your eyes: the mod now prepares the ground again when the head turns. Occasionally the ground still appears for a split second at the farthest map edges. Known issue: under fog of war, nearby doodads (rocks, torches) can briefly light up after a sharp turn. The improvement was confirmed by the owner in the headset.
 
