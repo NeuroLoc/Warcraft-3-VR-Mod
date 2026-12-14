@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-083 -->
+- Controller thumbsticks now work on the map: one stick smoothly moves you forward, back and sideways in the direction you look, the other smoothly turns you left and right. By default turning is on the dominant-hand stick; in VR Options → Controls you can choose which stick turns and which moves. The Language button is now last in VR Options. Confirmed by the owner in the headset. Known issue: during cutscenes the movement stick also shifts the camera.
+
+<!-- change-id: WC3VR-BASE-082 -->
+- The launcher settings have a new Debug mode checkbox (off by default). With it, VR mode also starts without a headset: the game with the mod opens on the monitor, and with a headset connected it runs in the headset as usual. Without the checkbox, VR starts only with a headset, as before. Confirmed by the owner.
+
 <!-- change-id: WC3VR-BASE-081 -->
 - On a sharp camera cut in a cutscene, the forest no longer "grows" before your eyes from near trees to far ones: for a split second the previous view stays, then the new view appears complete, with the ground and the whole forest. Confirmed by the owner in the headset: the forest appears at once and the delay is not noticeable.
 
