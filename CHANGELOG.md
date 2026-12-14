@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-081 -->
+- On a sharp camera cut in a cutscene, the forest no longer "grows" before your eyes from near trees to far ones: for a split second the previous view stays, then the new view appears complete, with the ground and the whole forest. Confirmed by the owner in the headset: the forest appears at once and the delay is not noticeable.
+
 <!-- change-id: WC3VR-BASE-080 -->
 - The farthest hills at the map edge no longer disappear on a slight head turn: the far drawing limit is now computed from the actual eye positions. Confirmed by the owner in the headset.
 
