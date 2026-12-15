@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-106 -->
+- Grabbing a tree with the controller sends the selected workers to harvest lumber, just like a right-click in the regular game. This works for workers of every race: Peasant, Peon, Ghoul, Wisp, Goblin Shredder and the naga Mur'gul Slave. Heroes and soldiers ignore a grab on a tree; attacking a tree is still a separate attack (A) command. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-105 -->
 - A hero’s tooltip follows the hero while you keep the controller ray on them. When the hero moves out from under the ray, the tooltip disappears and the hero stays selected. The owner also confirmed in the headset that the ray can pick out distant units and buildings. Tooltip orientation and readability still need work.
 
