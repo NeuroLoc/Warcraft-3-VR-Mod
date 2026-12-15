@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-111 -->
+- All mod settings are now in one file, `WC3VR\launcher.ini` in the game folder. It has two sections: settings for launching from the launcher, and VR settings in the game (the same as in the VR Options menu). Every setting has a clear name and a short explanation. Previous values carry over automatically, and the in-game VR Options no longer create an extra settings file in the root of the game folder. Tested by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-110 -->
 - The mod no longer uses the third-party injector `inject.exe` that antivirus programs flagged. The mod file `d3d9.dll` now sits in the game folder next to `Warcraft III.exe` and turns on only when VR is started from the launcher; the normal game without VR runs with ordinary graphics. The game archive with the mod on VirusTotal: 0 detections out of 64 (previously 9 out of 65). Tested by the owner via Virtual Desktop and via SteamVR.
 
