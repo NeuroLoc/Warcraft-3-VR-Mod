@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-110 -->
+- The mod no longer uses the third-party injector `inject.exe` that antivirus programs flagged. The mod file `d3d9.dll` now sits in the game folder next to `Warcraft III.exe` and turns on only when VR is started from the launcher; the normal game without VR runs with ordinary graphics. The game archive with the mod on VirusTotal: 0 detections out of 64 (previously 9 out of 65). Tested by the owner via Virtual Desktop and via SteamVR.
+
 <!-- change-id: WC3VR-BASE-108 -->
 - The hover tooltip and the health bar turn with your head, but stay level when you tilt your head sideways. The tooltip leans back slightly, as if lying down a little. Confirmed by the owner in the headset.
 
