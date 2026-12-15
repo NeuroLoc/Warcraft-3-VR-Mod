@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-108 -->
+- The hover tooltip and the health bar turn with your head, but stay level when you tilt your head sideways. The tooltip leans back slightly, as if lying down a little. Confirmed by the owner in the headset.
+
+<!-- change-id: WC3VR-BASE-107 -->
+- Hover tooltip text is sharper and barely shimmers: the lines are drawn in the game's font at high resolution with smoothing, while the frame and background stay the game's own. The tooltip turns together with the health bar. Confirmed by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-106 -->
 - Grabbing a tree with the controller sends the selected workers to harvest lumber, just like a right-click in the regular game. This works for workers of every race: Peasant, Peon, Ghoul, Wisp, Goblin Shredder and the naga Mur'gul Slave. Heroes and soldiers ignore a grab on a tree; attacking a tree is still a separate attack (A) command. Confirmed by the owner in the headset.
 
