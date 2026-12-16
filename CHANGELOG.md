@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-115 -->
+- In VR Options → Controls, the "Turn stick" and "Movement stick" lists are now as wide as "Dominant hand" and line up with it; the arrow no longer covers the stick name. The whole page moved slightly left, so the "−" and "+" buttons no longer touch the frame. Checked by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-114 -->
 - Health and mana bars over units now work like in the flat game. The health bar colour follows the remaining health: green when full, orange around half, red when almost empty. While the grip of the non-dominant hand is held (the role of the Alt key in the flat game), health bars appear over all nearby own and enemy units, and units with mana also get a blue mana bar right under the health bar. Hovering the ray over a unit shows only its health. VR Options → Controls has a new row, "Unit health and mana visibility". Tooltips of the control buttons now start with the full button assignment in gold, and the tooltips for "Attack" and "Skip cutscene" are clearer. Checked by the owner in the headset.
 
