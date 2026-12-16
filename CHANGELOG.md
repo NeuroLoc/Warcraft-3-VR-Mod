@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-114 -->
+- Health and mana bars over units now work like in the flat game. The health bar colour follows the remaining health: green when full, orange around half, red when almost empty. While the grip of the non-dominant hand is held (the role of the Alt key in the flat game), health bars appear over all nearby own and enemy units, and units with mana also get a blue mana bar right under the health bar. Hovering the ray over a unit shows only its health. VR Options → Controls has a new row, "Unit health and mana visibility". Tooltips of the control buttons now start with the full button assignment in gold, and the tooltips for "Attack" and "Skip cutscene" are clearer. Checked by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-113 -->
 - The hover tooltip over a unit is neater and closer to the flat game. It stands at the unit, leaning back slightly (8°), never lies flat or flips over, and its size does not change when you turn or tilt your head. The tooltip is taller than before, its lines are tighter, and the top and bottom margins are even. Seen straight from above, tooltips are barely visible and do not cover a battle; to read one, just move a little to the side. Tested by the owner in the headset.
 
