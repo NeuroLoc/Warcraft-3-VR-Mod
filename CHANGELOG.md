@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-116 -->
+- In VR Options → Controls, the fields with assigned buttons are wider, so the full assignment fits. A gold "Reset to defaults" button next to the page title asks for confirmation in a window with "OK" and "Cancel" and, on "OK", returns all settings on the page to their defaults. Checked by the owner in the headset. Known issue: the background of the confirmation window flickers in the headset; a fix is in progress.
+
 <!-- change-id: WC3VR-BASE-115 -->
 - In VR Options → Controls, the "Turn stick" and "Movement stick" lists are now as wide as "Dominant hand" and line up with it; the arrow no longer covers the stick name. The whole page moved slightly left, so the "−" and "+" buttons no longer touch the frame. Checked by the owner in the headset.
 
