@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-113 -->
+- The hover tooltip over a unit is neater and closer to the flat game. It stands at the unit, leaning back slightly (8°), never lies flat or flips over, and its size does not change when you turn or tilt your head. The tooltip is taller than before, its lines are tighter, and the top and bottom margins are even. Seen straight from above, tooltips are barely visible and do not cover a battle; to read one, just move a little to the side. Tested by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-111 -->
 - All mod settings are now in one file, `WC3VR\launcher.ini` in the game folder. It has two sections: settings for launching from the launcher, and VR settings in the game (the same as in the VR Options menu). Every setting has a clear name and a short explanation. Previous values carry over automatically, and the in-game VR Options no longer create an extra settings file in the root of the game folder. Tested by the owner in the headset.
 
