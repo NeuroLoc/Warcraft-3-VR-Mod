@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-119 -->
+- The reset confirmation window in VR Options → Controls no longer flickers: its background stays even and semi-transparent both on the monitor and in the headset. The "Reset to defaults" button caption is gold and fits on one line. Checked by the owner on the monitor and in the headset.
+
 <!-- change-id: WC3VR-BASE-116 -->
 - In VR Options → Controls, the fields with assigned buttons are wider, so the full assignment fits. A gold "Reset to defaults" button next to the page title asks for confirmation in a window with "OK" and "Cancel" and, on "OK", returns all settings on the page to their defaults. Checked by the owner in the headset. Known issue: the background of the confirmation window flickers in the headset; a fix is in progress.
 
