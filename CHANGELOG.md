@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-121 -->
+- VR Options → Controls: controller buttons can now be remapped. New rows "Action button 1" (select and selection box, like the left mouse button) and "Action button 2" (order, like the right mouse button), followed by "Skip cutscene", "Attack" and "Unit health and mana visibility". Click a field (its background starts pulsing) and press a button on either controller: a short press, a hold longer than one second, or a combination of two buttons (A+B). If the button is already taken, the previous action is left without it and marked in red as "<Unassigned>". Button names are clear ("Right Trigger", "Left Grip"), and a "?" button next to "Reset to defaults" opens a short help. Changes are saved with "OK" when leaving the settings, "Cancel" restores the previous buttons, and reset returns the defaults. Menu clicks always use the dominant-hand trigger. The reset confirmation window works again when you reopen the options. Checked by the owner on the monitor and in the game.
+
 <!-- change-id: WC3VR-BASE-119 -->
 - The reset confirmation window in VR Options → Controls no longer flickers: its background stays even and semi-transparent both on the monitor and in the headset. The "Reset to defaults" button caption is gold and fits on one line. Checked by the owner on the monitor and in the headset.
 
