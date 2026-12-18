@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-125 -->
+- Reduced abrupt changes in lighting on scenery in Stratholme. Some areas still darken as the camera moves away.
+
 <!-- change-id: WC3VR-BASE-124 -->
 - Disabled distance fog in VR for a clearer view of distant terrain and buildings. Fog of war still works as before.
 
