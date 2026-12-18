@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-123 -->
+- Fixed transparency around fallen units’ bones in VR. Rectangular patches of texture no longer obscure the ground.
+
 <!-- change-id: WC3VR-BASE-122 -->
 - Map messages are now shown in VR in front of your eyes, in both eyes, about two metres away, and follow your head. This covers campaign texts, service notices ("Completed: Farm", "Not enough gold.") and army upkeep messages. Campaign texts are centred and shown in full, with long lines wrapped by words; service notices sit lower, upkeep messages higher and larger, as in the flat game. Each group has its own fixed place, so text does not shift when other messages appear or disappear. The lines have a semi-transparent backing. The movement stick now works almost immediately after the map starts. Checked by the owner in the headset.
 
