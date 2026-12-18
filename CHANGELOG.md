@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-126 -->
+- Fixed dark patches that briefly appeared and disappeared on the ground and near walls and street lamps as the camera moved. Checked in the headset on the Stratholme mission.
+
 <!-- change-id: WC3VR-BASE-125 -->
 - Reduced abrupt changes in lighting on scenery in Stratholme. Some areas still darken as the camera moves away.
 
