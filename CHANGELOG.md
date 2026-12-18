@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-124 -->
+- Disabled distance fog in VR for a clearer view of distant terrain and buildings. Fog of war still works as before.
+
 <!-- change-id: WC3VR-BASE-123 -->
 - Fixed transparency around fallen units’ bones in VR. Rectangular patches of texture no longer obscure the ground.
 
