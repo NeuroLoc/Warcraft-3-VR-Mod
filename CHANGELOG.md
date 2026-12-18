@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-122 -->
+- Map messages are now shown in VR in front of your eyes, in both eyes, about two metres away, and follow your head. This covers campaign texts, service notices ("Completed: Farm", "Not enough gold.") and army upkeep messages. Campaign texts are centred and shown in full, with long lines wrapped by words; service notices sit lower, upkeep messages higher and larger, as in the flat game. Each group has its own fixed place, so text does not shift when other messages appear or disappear. The lines have a semi-transparent backing. The movement stick now works almost immediately after the map starts. Checked by the owner in the headset.
+
 <!-- change-id: WC3VR-BASE-121 -->
 - VR Options → Controls: controller buttons can now be remapped. New rows "Action button 1" (select and selection box, like the left mouse button) and "Action button 2" (order, like the right mouse button), followed by "Skip cutscene", "Attack" and "Unit health and mana visibility". Click a field (its background starts pulsing) and press a button on either controller: a short press, a hold longer than one second, or a combination of two buttons (A+B). If the button is already taken, the previous action is left without it and marked in red as "<Unassigned>". Button names are clear ("Right Trigger", "Left Grip"), and a "?" button next to "Reset to defaults" opens a short help. Changes are saved with "OK" when leaving the settings, "Cancel" restores the previous buttons, and reset returns the defaults. Menu clicks always use the dominant-hand trigger. The reset confirmation window works again when you reopen the options. Checked by the owner on the monitor and in the game.
 
