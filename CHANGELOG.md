@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-127 -->
+- Rain and snow are now shown in VR. They are visible in both eyes, freeze when the game is paused, and their density follows the particle setting in the game’s video options. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-126 -->
 - Fixed dark patches that briefly appeared and disappeared on the ground and near walls and street lamps as the camera moved. Checked in the headset on the Stratholme mission.
 
