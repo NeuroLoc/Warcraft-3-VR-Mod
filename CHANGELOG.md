@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-129 -->
+- When you attack an invulnerable target, the crosshair now stays on it, the error sound plays, and the “target is invulnerable” message appears below, as in the regular game. Previously the crosshair was simply dismissed. Checked in the headset on units and buildings.
+
+<!-- change-id: WC3VR-BASE-128 -->
+- Cutscenes that zoom the camera in no longer freeze in VR. For example, the opening of the sixth Human chapter and the Frostmourne scene now play in full. The zoom itself is not reproduced in the headset, so these shots look farther away than on a monitor. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-127 -->
 - Rain and snow are now shown in VR. They are visible in both eyes, freeze when the game is paused, and their density follows the particle setting in the game’s video options. Checked in the headset.
 
