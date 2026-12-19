@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-140 -->
+- Floating text such as gold, lumber and damage numbers no longer shakes left and right, and two numbers rising side by side no longer swap places. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-139 -->
 - Static labels that a map places above objects no longer shake, and they turn towards you around their centre instead of their left edge. Checked in the headset.
 
