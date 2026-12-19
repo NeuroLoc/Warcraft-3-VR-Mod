@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-137 -->
+- You can now also remove units from a group: hold the “Unit health and mana visibility” button and click a unit that is already selected. Drawing a box while holding the button only adds units. The tooltip in VR Options explains this. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-136 -->
 - More map messages now fit in VR: up to 15 lines in the middle, without touching the messages above and below. A long run of hints no longer pushes out the other messages. Checked in the headset.
 
