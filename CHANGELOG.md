@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-136 -->
+- More map messages now fit in VR: up to 15 lines in the middle, without touching the messages above and below. A long run of hints no longer pushes out the other messages. Checked in the headset.
+
+<!-- change-id: WC3VR-BASE-135 -->
+- You can now add units to your group one at a time: hold the “Unit health and mana visibility” button and click your units. A group holds up to 12, and buildings and troops do not mix. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-134 -->
 - The coin that drops from crates now spins evenly. Previously it froze for a while and turned in jerks. Checked in the headset.
 
