@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-134 -->
+- The coin that drops from crates now spins evenly. Previously it froze for a while and turned in jerks. Checked in the headset.
+
+<!-- change-id: WC3VR-BASE-133 -->
+- Service messages at the bottom, such as “target is invulnerable”, no longer pile up: a new one replaces the previous one, as in the regular game. Checked in the headset.
+
+<!-- change-id: WC3VR-BASE-132 -->
+- Double-clicking one of your units selects nearby units of the same type, up to 12, as in the regular game. Checked in the headset.
+
+<!-- change-id: WC3VR-BASE-131 -->
+- The attack button now works only when someone can carry out the order. If nothing is selected, or the selection is an enemy or an unarmed building, the crosshair does not appear. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-129 -->
 - When you attack an invulnerable target, the crosshair now stays on it, the error sound plays, and the “target is invulnerable” message appears below, as in the regular game. Previously the crosshair was simply dismissed. Checked in the headset on units and buildings.
 
