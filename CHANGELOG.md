@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-130 -->
+- Attacking invulnerable gates, walls and crates of any type, including The Frozen Throne gates, now keeps the crosshair on the target, plays the error sound and shows “target is invulnerable”. Your troops no longer attack them. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-138 -->
 - Tooltip text in the menus no longer overlaps the bottom edge of its frame. Checked in the headset.
 
