@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-144 -->
+- The in-game interface is now rendered at twice the resolution, so text and icons are sharper. When you turn your head more than 45°, all panels smoothly follow and settle in front of you. The Meta button now recentres the interface together with the game world. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-143 -->
 - Hero portraits glow when a skill point is available. Upkeep changes now appear above the in-game menu. Both changes were verified in the headset.
 
