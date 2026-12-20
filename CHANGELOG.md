@@ -3,70 +3,70 @@
 ## Unreleased
 
 <!-- change-id: WC3VR-BASE-148 -->
-- The portrait, stats and items now form one compact panel with a golden frame, without the stonework around them. Checked in the headset for all four races.
+- The portrait, stats and items now form one compact panel with a golden frame, without the stonework around them.
 
 <!-- change-id: WC3VR-BASE-147 -->
-- The interface now settles in front of you as soon as your head has almost stopped turning, so you no longer need to hold it completely still. Checked in the headset.
+- The interface now settles in front of you as soon as your head has almost stopped turning, so you no longer need to hold it completely still.
 
 <!-- change-id: WC3VR-BASE-146 -->
-- The portrait, text and clock in the in-game interface now have smoother edges. Checked in the headset.
+- The portrait, text and clock in the in-game interface now have smoother edges.
 
 <!-- change-id: WC3VR-BASE-145 -->
-- The clock and portraits no longer disappear in some parts of the map, and the portrait changes immediately when you select another unit or hero. Checked in the headset.
+- The clock and portraits no longer disappear in some parts of the map, and the portrait changes immediately when you select another unit or hero.
 
 <!-- change-id: WC3VR-BASE-144 -->
-- The in-game interface is now rendered at twice the resolution, so text and icons are sharper. When you turn your head more than 45°, all panels smoothly follow and settle in front of you. The Meta button now recentres the interface together with the game world. Checked in the headset.
+- The in-game interface is now rendered at twice the resolution, so text and icons are sharper. When you turn your head more than 45°, all panels smoothly follow and settle in front of you. The Meta button now recentres the interface together with the game world.
 
 <!-- change-id: WC3VR-BASE-143 -->
-- Hero portraits glow when a skill point is available. Upkeep changes now appear above the in-game menu. Both changes were verified in the headset.
+- Hero portraits glow when a skill point is available. Upkeep changes now appear above the in-game menu.
 
 <!-- change-id: WC3VR-BASE-142 -->
-- You can position each interface panel independently. Hold the grip on the hand without the ray, point at a panel and hold the other grip. Move your hand to reposition the panel, pull it in or push it away to resize it, and use the stick on your pointing hand to adjust its distance. Verified in the headset.
+- You can position each interface panel independently. Hold the grip on the hand without the ray, point at a panel and hold the other grip. Move your hand to reposition the panel, pull it in or push it away to resize it, and use the stick on your pointing hand to adjust its distance.
 
 <!-- change-id: WC3VR-BASE-140 -->
-- Floating text such as gold, lumber and damage numbers no longer shakes left and right, and two numbers rising side by side no longer swap places. Checked in the headset.
+- Floating text such as gold, lumber and damage numbers no longer shakes left and right, and two numbers rising side by side no longer swap places.
 
 <!-- change-id: WC3VR-BASE-139 -->
-- Static labels that a map places above objects no longer shake, and they turn towards you around their centre instead of their left edge. Checked in the headset.
+- Static labels that a map places above objects no longer shake, and they turn towards you around their centre instead of their left edge.
 
 <!-- change-id: WC3VR-BASE-130 -->
-- Attacking invulnerable gates, walls and crates of any type, including The Frozen Throne gates, now keeps the crosshair on the target, plays the error sound and shows “target is invulnerable”. Your troops no longer attack them. Checked in the headset.
+- Attacking invulnerable gates, walls and crates of any type, including The Frozen Throne gates, now keeps the crosshair on the target, plays the error sound and shows “target is invulnerable”. Your troops no longer attack them.
 
 <!-- change-id: WC3VR-BASE-138 -->
-- Tooltip text in the menus no longer overlaps the bottom edge of its frame. Checked in the headset.
+- Tooltip text in the menus no longer overlaps the bottom edge of its frame.
 
 <!-- change-id: WC3VR-BASE-137 -->
-- You can now also remove units from a group: hold the “Unit health and mana visibility” button and click a unit that is already selected. Drawing a box while holding the button only adds units. The tooltip in VR Options explains this. Checked in the headset.
+- You can now also remove units from a group: hold the “Unit health and mana visibility” button and click a unit that is already selected. Drawing a box while holding the button only adds units. The tooltip in VR Options explains this.
 
 <!-- change-id: WC3VR-BASE-136 -->
-- More map messages now fit in VR: up to 15 lines in the middle, without touching the messages above and below. A long run of hints no longer pushes out the other messages. Checked in the headset.
+- More map messages now fit in VR: up to 15 lines in the middle, without touching the messages above and below. A long run of hints no longer pushes out the other messages.
 
 <!-- change-id: WC3VR-BASE-135 -->
-- You can now add units to your group one at a time: hold the “Unit health and mana visibility” button and click your units. A group holds up to 12, and buildings and troops do not mix. Checked in the headset.
+- You can now add units to your group one at a time: hold the “Unit health and mana visibility” button and click your units. A group holds up to 12, and buildings and troops do not mix.
 
 <!-- change-id: WC3VR-BASE-134 -->
-- The coin that drops from crates now spins evenly. Previously it froze for a while and turned in jerks. Checked in the headset.
+- The coin that drops from crates now spins evenly. Previously it froze for a while and turned in jerks.
 
 <!-- change-id: WC3VR-BASE-133 -->
-- Service messages at the bottom, such as “target is invulnerable”, no longer pile up: a new one replaces the previous one, as in the regular game. Checked in the headset.
+- Service messages at the bottom, such as “target is invulnerable”, no longer pile up: a new one replaces the previous one, as in the regular game.
 
 <!-- change-id: WC3VR-BASE-132 -->
-- Double-clicking one of your units selects nearby units of the same type, up to 12, as in the regular game. Checked in the headset.
+- Double-clicking one of your units selects nearby units of the same type, up to 12, as in the regular game.
 
 <!-- change-id: WC3VR-BASE-131 -->
-- The attack button now works only when someone can carry out the order. If nothing is selected, or the selection is an enemy or an unarmed building, the crosshair does not appear. Checked in the headset.
+- The attack button now works only when someone can carry out the order. If nothing is selected, or the selection is an enemy or an unarmed building, the crosshair does not appear.
 
 <!-- change-id: WC3VR-BASE-129 -->
-- When you attack an invulnerable target, the crosshair now stays on it, the error sound plays, and the “target is invulnerable” message appears below, as in the regular game. Previously the crosshair was simply dismissed. Checked in the headset on units and buildings.
+- When you attack an invulnerable target, the crosshair now stays on it, the error sound plays, and the “target is invulnerable” message appears below, as in the regular game. Previously the crosshair was simply dismissed.
 
 <!-- change-id: WC3VR-BASE-128 -->
-- Cutscenes that zoom the camera in no longer freeze in VR. For example, the opening of the sixth Human chapter and the Frostmourne scene now play in full. The zoom itself is not reproduced in the headset, so these shots look farther away than on a monitor. Checked in the headset.
+- Cutscenes that zoom the camera in no longer freeze in VR. For example, the opening of the sixth Human chapter and the Frostmourne scene now play in full. The zoom itself is not reproduced in the headset, so these shots look farther away than on a monitor.
 
 <!-- change-id: WC3VR-BASE-127 -->
-- Rain and snow are now shown in VR. They are visible in both eyes, freeze when the game is paused, and their density follows the particle setting in the game’s video options. Checked in the headset.
+- Rain and snow are now shown in VR. They are visible in both eyes, freeze when the game is paused, and their density follows the particle setting in the game’s video options.
 
 <!-- change-id: WC3VR-BASE-126 -->
-- Fixed dark patches that briefly appeared and disappeared on the ground and near walls and street lamps as the camera moved. Checked in the headset on the Stratholme mission.
+- Fixed dark patches that briefly appeared and disappeared on the ground and near walls and street lamps as the camera moved.
 
 <!-- change-id: WC3VR-BASE-125 -->
 - Reduced abrupt changes in lighting on scenery in Stratholme. Some areas still darken as the camera moves away.
@@ -78,205 +78,205 @@
 - Fixed transparency around fallen units’ bones in VR. Rectangular patches of texture no longer obscure the ground.
 
 <!-- change-id: WC3VR-BASE-122 -->
-- Map messages are now shown in VR in front of your eyes, in both eyes, about two metres away, and follow your head. This covers campaign texts, service notices ("Completed: Farm", "Not enough gold.") and army upkeep messages. Campaign texts are centred and shown in full, with long lines wrapped by words; service notices sit lower, upkeep messages higher and larger, as in the flat game. Each group has its own fixed place, so text does not shift when other messages appear or disappear. The lines have a semi-transparent backing. The movement stick now works almost immediately after the map starts. Checked by the owner in the headset.
+- Map messages are now shown in VR in front of your eyes, in both eyes, about two metres away, and follow your head. This covers campaign texts, service notices ("Completed: Farm", "Not enough gold.") and army upkeep messages. Campaign texts are centred and shown in full, with long lines wrapped by words; service notices sit lower, upkeep messages higher and larger, as in the flat game. Each group has its own fixed place, so text does not shift when other messages appear or disappear. The lines have a semi-transparent backing. The movement stick now works almost immediately after the map starts.
 
 <!-- change-id: WC3VR-BASE-121 -->
-- VR Options → Controls: controller buttons can now be remapped. New rows "Action button 1" (select and selection box, like the left mouse button) and "Action button 2" (order, like the right mouse button), followed by "Skip cutscene", "Attack" and "Unit health and mana visibility". Click a field (its background starts pulsing) and press a button on either controller: a short press, a hold longer than one second, or a combination of two buttons (A+B). If the button is already taken, the previous action is left without it and marked in red as "<Unassigned>". Button names are clear ("Right Trigger", "Left Grip"), and a "?" button next to "Reset to defaults" opens a short help. Changes are saved with "OK" when leaving the settings, "Cancel" restores the previous buttons, and reset returns the defaults. Menu clicks always use the dominant-hand trigger. The reset confirmation window works again when you reopen the options. Checked by the owner on the monitor and in the game.
+- VR Options → Controls: controller buttons can now be remapped. New rows "Action button 1" (select and selection box, like the left mouse button) and "Action button 2" (order, like the right mouse button), followed by "Skip cutscene", "Attack" and "Unit health and mana visibility". Click a field (its background starts pulsing) and press a button on either controller: a short press, a hold longer than one second, or a combination of two buttons (A+B). If the button is already taken, the previous action is left without it and marked in red as "<Unassigned>". Button names are clear ("Right Trigger", "Left Grip"), and a "?" button next to "Reset to defaults" opens a short help. Changes are saved with "OK" when leaving the settings, "Cancel" restores the previous buttons, and reset returns the defaults. Menu clicks always use the dominant-hand trigger. The reset confirmation window works again when you reopen the options.
 
 <!-- change-id: WC3VR-BASE-119 -->
-- The reset confirmation window in VR Options → Controls no longer flickers: its background stays even and semi-transparent both on the monitor and in the headset. The "Reset to defaults" button caption is gold and fits on one line. Checked by the owner on the monitor and in the headset.
+- The reset confirmation window in VR Options → Controls no longer flickers: its background stays even and semi-transparent both on the monitor and in the headset. The "Reset to defaults" button caption is gold and fits on one line.
 
 <!-- change-id: WC3VR-BASE-116 -->
-- In VR Options → Controls, the fields with assigned buttons are wider, so the full assignment fits. A gold "Reset to defaults" button next to the page title asks for confirmation in a window with "OK" and "Cancel" and, on "OK", returns all settings on the page to their defaults. Checked by the owner in the headset. Known issue: the background of the confirmation window flickers in the headset; a fix is in progress.
+- In VR Options → Controls, the fields with assigned buttons are wider, so the full assignment fits. A gold "Reset to defaults" button next to the page title asks for confirmation in a window with "OK" and "Cancel" and, on "OK", returns all settings on the page to their defaults. Known issue: the background of the confirmation window flickers in the headset; a fix is in progress.
 
 <!-- change-id: WC3VR-BASE-115 -->
-- In VR Options → Controls, the "Turn stick" and "Movement stick" lists are now as wide as "Dominant hand" and line up with it; the arrow no longer covers the stick name. The whole page moved slightly left, so the "−" and "+" buttons no longer touch the frame. Checked by the owner in the headset.
+- In VR Options → Controls, the "Turn stick" and "Movement stick" lists are now as wide as "Dominant hand" and line up with it; the arrow no longer covers the stick name. The whole page moved slightly left, so the "−" and "+" buttons no longer touch the frame.
 
 <!-- change-id: WC3VR-BASE-114 -->
-- Health and mana bars over units now work like in the flat game. The health bar colour follows the remaining health: green when full, orange around half, red when almost empty. While the grip of the non-dominant hand is held (the role of the Alt key in the flat game), health bars appear over all nearby own and enemy units, and units with mana also get a blue mana bar right under the health bar. Hovering the ray over a unit shows only its health. VR Options → Controls has a new row, "Unit health and mana visibility". Tooltips of the control buttons now start with the full button assignment in gold, and the tooltips for "Attack" and "Skip cutscene" are clearer. Checked by the owner in the headset.
+- Health and mana bars over units now work like in the flat game. The health bar colour follows the remaining health: green when full, orange around half, red when almost empty. While the grip of the non-dominant hand is held (the role of the Alt key in the flat game), health bars appear over all nearby own and enemy units, and units with mana also get a blue mana bar right under the health bar. Hovering the ray over a unit shows only its health. VR Options → Controls has a new row, "Unit health and mana visibility". Tooltips of the control buttons now start with the full button assignment in gold, and the tooltips for "Attack" and "Skip cutscene" are clearer.
 
 <!-- change-id: WC3VR-BASE-113 -->
-- The hover tooltip over a unit is neater and closer to the flat game. It stands at the unit, leaning back slightly (8°), never lies flat or flips over, and its size does not change when you turn or tilt your head. The tooltip is taller than before, its lines are tighter, and the top and bottom margins are even. Seen straight from above, tooltips are barely visible and do not cover a battle; to read one, just move a little to the side. Tested by the owner in the headset.
+- The hover tooltip over a unit is neater and closer to the flat game. It stands at the unit, leaning back slightly (8°), never lies flat or flips over, and its size does not change when you turn or tilt your head. The tooltip is taller than before, its lines are tighter, and the top and bottom margins are even. Seen straight from above, tooltips are barely visible and do not cover a battle; to read one, just move a little to the side.
 
 <!-- change-id: WC3VR-BASE-111 -->
-- All mod settings are now in one file, `WC3VR\launcher.ini` in the game folder. It has two sections: settings for launching from the launcher, and VR settings in the game (the same as in the VR Options menu). Every setting has a clear name and a short explanation. Previous values carry over automatically, and the in-game VR Options no longer create an extra settings file in the root of the game folder. Tested by the owner in the headset.
+- All mod settings are now in one file, `WC3VR\launcher.ini` in the game folder. It has two sections: settings for launching from the launcher, and VR settings in the game (the same as in the VR Options menu). Every setting has a clear name and a short explanation. Previous values carry over automatically, and the in-game VR Options no longer create an extra settings file in the root of the game folder.
 
 <!-- change-id: WC3VR-BASE-110 -->
-- The mod no longer uses the third-party injector `inject.exe` that antivirus programs flagged. The mod file `d3d9.dll` now sits in the game folder next to `Warcraft III.exe` and turns on only when VR is started from the launcher; the normal game without VR runs with ordinary graphics. The game archive with the mod on VirusTotal: 0 detections out of 64 (previously 9 out of 65). Tested by the owner via Virtual Desktop and via SteamVR.
+- The mod no longer uses the third-party injector `inject.exe` that antivirus programs flagged. The mod file `d3d9.dll` now sits in the game folder next to `Warcraft III.exe` and turns on only when VR is started from the launcher; the normal game without VR runs with ordinary graphics. The game archive with the mod on VirusTotal: 0 detections out of 64 (previously 9 out of 65).
 
 <!-- change-id: WC3VR-BASE-108 -->
-- The hover tooltip and the health bar turn with your head, but stay level when you tilt your head sideways. The tooltip leans back slightly, as if lying down a little. Confirmed by the owner in the headset.
+- The hover tooltip and the health bar turn with your head, but stay level when you tilt your head sideways. The tooltip leans back slightly, as if lying down a little.
 
 <!-- change-id: WC3VR-BASE-107 -->
-- Hover tooltip text is sharper and barely shimmers: the lines are drawn in the game's font at high resolution with smoothing, while the frame and background stay the game's own. The tooltip turns together with the health bar. Confirmed by the owner in the headset.
+- Hover tooltip text is sharper and barely shimmers: the lines are drawn in the game's font at high resolution with smoothing, while the frame and background stay the game's own. The tooltip turns together with the health bar.
 
 <!-- change-id: WC3VR-BASE-106 -->
-- Grabbing a tree with the controller sends the selected workers to harvest lumber, just like a right-click in the regular game. This works for workers of every race: Peasant, Peon, Ghoul, Wisp, Goblin Shredder and the naga Mur'gul Slave. Heroes and soldiers ignore a grab on a tree; attacking a tree is still a separate attack (A) command. Confirmed by the owner in the headset.
+- Grabbing a tree with the controller sends the selected workers to harvest lumber, just like a right-click in the regular game. This works for workers of every race: Peasant, Peon, Ghoul, Wisp, Goblin Shredder and the naga Mur'gul Slave. Heroes and soldiers ignore a grab on a tree; attacking a tree is still a separate attack (A) command.
 
 <!-- change-id: WC3VR-BASE-105 -->
-- A hero’s tooltip follows the hero while you keep the controller ray on them. When the hero moves out from under the ray, the tooltip disappears and the hero stays selected. The owner also confirmed in the headset that the ray can pick out distant units and buildings. Tooltip orientation and readability still need work.
+- A hero’s tooltip follows the hero while you keep the controller ray on them. When the hero moves out from under the ray, the tooltip disappears and the hero stays selected. The ray can pick out distant units and buildings. Tooltip orientation and readability still need work.
 
 <!-- change-id: WC3VR-BASE-104 -->
-- The bridge over the river in the first Alliance campaign mission is visible again in the headset: units walk across it instead of through the water. The fix covers every object the game draws the same way as bridges. Confirmed by the owner in the headset.
+- The bridge over the river in the first Alliance campaign mission is visible again in the headset: units walk across it instead of through the water. The fix covers every object the game draws the same way as bridges.
 
 <!-- change-id: WC3VR-BASE-103 -->
-- Pointing the ray at a unit, building or other object now shows the game’s own selection circle under it: green for your own, yellow for neutral, red for enemies. The dot at the end of the ray pulses more visibly over a target. Crates no longer show a health bar. In attack mode, units are no longer ordered to attack something they cannot, such as a hero and a tree; attack mode stays active until you pick another target. Confirmed by the owner in the headset.
+- Pointing the ray at a unit, building or other object now shows the game’s own selection circle under it: green for your own, yellow for neutral, red for enemies. The dot at the end of the ray pulses more visibly over a target. Crates no longer show a health bar. In attack mode, units are no longer ordered to attack something they cannot, such as a hero and a tree; attack mode stays active until you pick another target.
 
 <!-- change-id: WC3VR-BASE-101 -->
-- Attack mode now shows the game’s targeting reticle. It animates over a target. The owner confirmed its appearance and animation in the headset.
+- Attack mode now shows the game’s targeting reticle. It animates over a target.
 
 <!-- change-id: WC3VR-BASE-097 -->
-- Crates and other destructible objects flash yellow a couple of times when chosen as an attack target, as in the original game. Confirmed by the owner in the headset.
+- Crates and other destructible objects flash yellow a couple of times when chosen as an attack target, as in the original game.
 
 <!-- change-id: WC3VR-BASE-096 -->
-- After pressing A, the grip or the trigger picks the attack target: on the ground units attack-move, on an enemy, own unit, building or crate they attack that object. Pressing A again cancels attack mode. Confirmed by the owner in the headset.
+- After pressing A, the grip or the trigger picks the attack target: on the ground units attack-move, on an enemy, own unit, building or crate they attack that object. Pressing A again cancels attack mode.
 
 <!-- change-id: WC3VR-BASE-095 -->
-- A trigger click selects a unit only when the ray points at the unit itself or right next to it, matching the selection circle of the original game. Confirmed by the owner in the headset.
+- A trigger click selects a unit only when the ray points at the unit itself or right next to it, matching the selection circle of the original game.
 
 <!-- change-id: WC3VR-BASE-094 -->
-- Squeezing the grip on an item lying on the ground makes the selected hero walk over and pick it up. Squeezing the grip on a crate or an enemy now targets that object more reliably. Confirmed by the owner in the headset. Known issue: after pressing A, the trigger sometimes does not issue the attack order.
+- Squeezing the grip on an item lying on the ground makes the selected hero walk over and pick it up. Squeezing the grip on a crate or an enemy now targets that object more reliably. Known issue: after pressing A, the trigger sometimes does not issue the attack order.
 
 <!-- change-id: WC3VR-BASE-093 -->
-- Clicking the trigger on empty ground with no units nearby clears the selection, as in the original game. Confirmed by the owner in the headset.
+- Clicking the trigger on empty ground with no units nearby clears the selection, as in the original game.
 
 <!-- change-id: WC3VR-BASE-092 -->
-- Selecting units and buildings with the trigger is much easier: a click hits the intended unit even in a crowd, and a lone unit is selected even when you click next to it. The selection box appears only when you actually drag the ray, not from a slight hand tremor. Confirmed by the owner in the headset.
+- Selecting units and buildings with the trigger is much easier: a click hits the intended unit even in a crowd, and a lone unit is selected even when you click next to it. The selection box appears only when you actually drag the ray, not from a slight hand tremor.
 
 <!-- change-id: WC3VR-BASE-091 -->
-- Use the trigger to select units individually or drag a selection box. Squeeze the grip to move to a point marked by green arrows. Press A, then use the trigger on the ground to attack-move. Red arrows mark the destination. The owner confirmed these actions in the headset. Single clicks can still miss, and targeting a specific object for attack needs more work.
+- Use the trigger to select units individually or drag a selection box. Squeeze the grip to move to a point marked by green arrows. Press A, then use the trigger on the ground to attack-move. Red arrows mark the destination. Single clicks can still miss, and targeting a specific object for attack needs more work.
 
 <!-- change-id: WC3VR-BASE-090 -->
-- Hold the trigger and drag to draw a selection box on the map. The starting corner stays in place as you turn with the stick. The owner confirmed the box’s appearance and resizing in the headset.
+- Hold the trigger and drag to draw a selection box on the map. The starting corner stays in place as you turn with the stick.
 
 <!-- change-id: WC3VR-BASE-086 -->
-- During map cutscenes the controllers are hidden so they do not get in the way. A cutscene can be skipped by holding the X button on the controller for about a second, like the Esc key. The movement stick still shifts the camera during cutscenes, so you can pick a better viewpoint. Confirmed by the owner in the headset.
+- During map cutscenes the controllers are hidden so they do not get in the way. A cutscene can be skipped by holding the X button on the controller for about a second, like the Esc key. The movement stick still shifts the camera during cutscenes, so you can pick a better viewpoint.
 
 <!-- change-id: WC3VR-BASE-085 -->
-- Controllers are now visible on the map too, not only in menus, together with the dominant-hand ray. Confirmed by the owner in the headset. Known issues: the ray has no dot on the ground yet, and the controllers are also visible during cutscenes.
+- Controllers are now visible on the map too, not only in menus, together with the dominant-hand ray. Known issues: the ray has no dot on the ground yet, and the controllers are also visible during cutscenes.
 
 <!-- change-id: WC3VR-BASE-084 -->
-- VR Options → Controls now has − and + buttons next to the stick choices to set the turn speed and the movement speed; the stick lists are shorter. A Skip cutscene field has been added (it shows the assignment for now and cannot be changed yet). Every item has a tooltip. In the Russian menu the Comfort section has a shorter name. Confirmed by the owner in the headset.
+- VR Options → Controls now has − and + buttons next to the stick choices to set the turn speed and the movement speed; the stick lists are shorter. A Skip cutscene field has been added (it shows the assignment for now and cannot be changed yet). Every item has a tooltip. In the Russian menu the Comfort section has a shorter name.
 
 <!-- change-id: WC3VR-BASE-083 -->
-- Controller thumbsticks now work on the map: one stick smoothly moves you forward, back and sideways in the direction you look, the other smoothly turns you left and right. By default turning is on the dominant-hand stick; in VR Options → Controls you can choose which stick turns and which moves. The Language button is now last in VR Options. Confirmed by the owner in the headset. Known issue: during cutscenes the movement stick also shifts the camera.
+- Controller thumbsticks now work on the map: one stick smoothly moves you forward, back and sideways in the direction you look, the other smoothly turns you left and right. By default turning is on the dominant-hand stick; in VR Options → Controls you can choose which stick turns and which moves. The Language button is now last in VR Options. Known issue: during cutscenes the movement stick also shifts the camera.
 
 <!-- change-id: WC3VR-BASE-082 -->
-- The launcher settings have a new Debug mode checkbox (off by default). With it, VR mode also starts without a headset: the game with the mod opens on the monitor, and with a headset connected it runs in the headset as usual. Without the checkbox, VR starts only with a headset, as before. Confirmed by the owner.
+- The launcher settings have a new Debug mode checkbox (off by default). With it, VR mode also starts without a headset: the game with the mod opens on the monitor, and with a headset connected it runs in the headset as usual. Without the checkbox, VR starts only with a headset, as before.
 
 <!-- change-id: WC3VR-BASE-081 -->
-- On a sharp camera cut in a cutscene, the forest no longer "grows" before your eyes from near trees to far ones: for a split second the previous view stays, then the new view appears complete, with the ground and the whole forest. Confirmed by the owner in the headset: the forest appears at once and the delay is not noticeable.
+- On a sharp camera cut in a cutscene, the forest no longer "grows" before your eyes from near trees to far ones: for a split second the previous view stays, then the new view appears complete, with the ground and the whole forest. The forest appears at once and the delay is not noticeable.
 
 <!-- change-id: WC3VR-BASE-080 -->
-- The farthest hills at the map edge no longer disappear on a slight head turn: the far drawing limit is now computed from the actual eye positions. Confirmed by the owner in the headset.
+- The farthest hills at the map edge no longer disappear on a slight head turn: the far drawing limit is now computed from the actual eye positions.
 
 <!-- change-id: WC3VR-BASE-079 -->
 - VR no longer shuts itself off after about 6 minutes of play: the owner played for 7 minutes without being dropped to the flat screen. On a sharp head turn during cutscenes, distant ground now rarely pops in: the mod prepares it ahead in the direction of the turn. Known issue: the farthest hills at the map edge can disappear near the edge of the view, mostly in the left eye.
 
 <!-- change-id: WC3VR-BASE-078 -->
-- Under fog of war, nearby doodads (rocks, torches) no longer flash for a moment on a sharp head turn: no doodad or ground flashes in the fog. Confirmed by the owner in the headset.
+- Under fog of war, nearby doodads (rocks, torches) no longer flash for a moment on a sharp head turn: no doodad or ground flashes in the fog.
 
 <!-- change-id: WC3VR-BASE-077 -->
-- During cutscenes, a sharp head turn no longer makes the ground pop in before your eyes: the mod now prepares the ground again when the head turns. Occasionally the ground still appears for a split second at the farthest map edges. Known issue: under fog of war, nearby doodads (rocks, torches) can briefly light up after a sharp turn. The improvement was confirmed by the owner in the headset.
+- During cutscenes, a sharp head turn no longer makes the ground pop in before your eyes: the mod now prepares the ground again when the head turns. Occasionally the ground still appears for a split second at the farthest map edges. Known issue: under fog of war, nearby doodads (rocks, torches) can briefly light up after a sharp turn.
 
 <!-- change-id: WC3VR-BASE-076 -->
-- Fog of war on the ground in the first Human mission now updates continuously instead of in steps: after a sharp head turn, the ground under the fog is dark immediately. Confirmed by the owner in the headset.
+- Fog of war on the ground in the first Human mission now updates continuously instead of in steps: after a sharp head turn, the ground under the fog is dark immediately.
 
 <!-- change-id: WC3VR-BASE-075 -->
-- Fog of war in the first Human mission is noticeably more reliable: returning fog now thickens immediately, so scrolling the map with the arrow keys no longer briefly reveals parts of the map. The fog does not flicker. Confirmed by the owner in the headset. Known issue: a sharp head turn can still briefly reveal a small patch of the map; work on this continues.
+- Fog of war in the first Human mission is noticeably more reliable: returning fog now thickens immediately, so scrolling the map with the arrow keys no longer briefly reveals parts of the map. The fog does not flicker. Known issue: a sharp head turn can still briefly reveal a small patch of the map; work on this continues.
 
 <!-- change-id: WC3VR-BASE-074 -->
-- The ground under buildings (around tents and guard towers) no longer flickers when the camera angle changes in the first Human mission's introduction. The player confirmed this in a headset. Known issue: when scrolling the map or turning the head quickly, the fog of war may still briefly uncover part of the map; a fix is being tested.
+- The ground under buildings (around tents and guard towers) no longer flickers when the camera angle changes in the first Human mission's introduction. Known issue: when scrolling the map or turning the head quickly, the fog of war may still briefly uncover part of the map; a fix is being tested.
 
 <!-- change-id: WC3VR-BASE-072 -->
-- After the press on the loading screen, the loading picture stays for about a second and the stereoscopic map view starts right away, with no flat picture in between. Menus, cinematics and loading screens appear centred at a steady height. At the end of the first Human mission's introduction, the forest under the returning fog of war now darkens together with the ground. The player confirmed this in a headset.
+- After the press on the loading screen, the loading picture stays for about a second and the stereoscopic map view starts right away, with no flat picture in between. Menus, cinematics and loading screens appear centred at a steady height. At the end of the first Human mission's introduction, the forest under the returning fog of war now darkens together with the ground.
 
 <!-- change-id: WC3VR-BASE-067 -->
-- The campaign loading screen is shown on a fixed 4:3 panel without black side bars. The controllers are visible from the very start of loading. The player confirmed this in a headset.
+- The campaign loading screen is shown on a fixed 4:3 panel without black side bars. The controllers are visible from the very start of loading.
 
 <!-- change-id: WC3VR-BASE-066 -->
-- When the game asks to press any key after a mission has loaded, pointing the ray anywhere on the loading screen, including its edges, and pulling the trigger is enough. The player confirmed this in a headset.
+- When the game asks to press any key after a mission has loaded, pointing the ray anywhere on the loading screen, including its edges, and pulling the trigger is enough.
 
 <!-- change-id: WC3VR-BASE-065 -->
-- Both controllers are visible while a cinematic plays, and a "Skip" button ("Пропустить" in the Russian version of the mod) appears below the video on the right. Pulling the trigger on it skips the cinematic just like the Esc key. The player confirmed this in a headset.
+- Both controllers are visible while a cinematic plays, and a "Skip" button ("Пропустить" in the Russian version of the mod) appears below the video on the right. Pulling the trigger on it skips the cinematic just like the Esc key.
 
 <!-- change-id: WC3VR-BASE-064 -->
-- Campaign cinematics now play in the headset on a wide panel, with sound coming from the game itself. The player checked all nine cinematics in a headset.
+- Campaign cinematics now play in the headset on a wide panel, with sound coming from the game itself.
 
 <!-- change-id: WC3VR-BASE-062 -->
-- The menu controllers now use the standard Meta model without gaps between the buttons, with an infinity sign on the right controller's system button and a matte thumbstick base. Edge smoothing no longer shows grey streaks. The pointer ray is about one metre long and ends in a dot. A new "Comfort and convenience" panel in VR Options sets the colours of the dot and the ray. The player confirmed these changes in a headset.
+- The menu controllers now use the standard Meta model without gaps between the buttons, with an infinity sign on the right controller's system button and a matte thumbstick base. Edge smoothing no longer shows grey streaks. The pointer ray is about one metre long and ends in a dot. A new "Comfort and convenience" panel in VR Options sets the colours of the dot and the ray.
 
 <!-- change-id: WC3VR-BASE-061 -->
-- Controller buttons are now mapped for PICO, Meta Touch Plus and Touch Pro, HTC, HP, Samsung, Varjo, OPPO, YVR and generic OpenXR controllers. In SteamVR, the hands now appear in front of the menu screen and above the floor. The player confirmed in a headset that SteamVR now behaves the same as Virtual Desktop.
+- Controller buttons are now mapped for PICO, Meta Touch Plus and Touch Pro, HTC, HP, Samsung, Varjo, OPPO, YVR and generic OpenXR controllers. In SteamVR, the hands now appear in front of the menu screen and above the floor. SteamVR now behaves the same as Virtual Desktop.
 
 <!-- change-id: WC3VR-BASE-060 -->
-- Added a "VR Options" section to the game's Options screen, built from the game's own menu elements. It has a Controls panel for choosing the primary hand (right or left) and a Language panel for switching the mod between English and Russian without a restart. Choices are applied and saved with OK and discarded with Cancel. The player confirmed in a headset that the section works.
+- Added a "VR Options" section to the game's Options screen, built from the game's own menu elements. It has a Controls panel for choosing the primary hand (right or left) and a Language panel for switching the mod between English and Russian without a restart. Choices are applied and saved with OK and discarded with Cancel.
 
 <!-- change-id: WC3VR-BASE-058 -->
-- The buttons, thumbstick, trigger, and grip button on the virtual controllers now move along with the physical ones. In the menu, only the primary (right) hand shows a ray. The player confirmed in a headset that the controls move correctly without visible gaps. Placement for runtimes other than Virtual Desktop has not been tested yet.
+- The buttons, thumbstick, trigger, and grip button on the virtual controllers now move along with the physical ones. In the menu, only the primary (right) hand shows a ray. The controls move correctly without visible gaps. Placement for runtimes other than Virtual Desktop has not been tested yet.
 
 <!-- change-id: WC3VR-BASE-057 -->
-- Replaced the placeholder VR controllers in the menu with detailed Quest Touch Plus controller models rendered sharply and with anti-aliasing at the headset's native resolution. The Meta logo on the right controller's system button now reads "W3". The pointer ray starts from the middle of the controller tip and ends in a small dot. The player confirmed the result in a headset. The game's own mouse cursor is still visible in the menu.
+- Replaced the placeholder VR controllers in the menu with detailed Quest Touch Plus controller models rendered sharply and with anti-aliasing at the headset's native resolution. The Meta logo on the right controller's system button now reads "W3". The pointer ray starts from the middle of the controller tip and ends in a small dot. The game's own mouse cursor is still visible in the menu.
 
 <!-- change-id: WC3VR-BASE-051 -->
 - Made separate rendering for each eye the standard mode for 3D menu backgrounds and retired the older depth-based effect. Loading screens and other 2D screens retain their normal panel.
 
 <!-- change-id: WC3VR-BASE-050 -->
-- Fixed intermittent flicker in the stereoscopic menu backgrounds. The player checked both main menus and all campaign backgrounds in Reign of Chaos and The Frozen Throne in a headset and reported no flicker.
+- Fixed intermittent flicker in the stereoscopic menu backgrounds. This covers both main menus and all campaign backgrounds in Reign of Chaos and The Frozen Throne.
 
 <!-- change-id: WC3VR-BASE-049 -->
-- Reduced how far objects close to the camera appear in front of the menu. The headset tester reported that the foreground looked better. Intermittent background flicker persisted.
+- Reduced how far objects close to the camera appear in front of the menu. The foreground looks better. Intermittent background flicker persisted.
 
 <!-- change-id: WC3VR-BASE-048 -->
 - Rendered menu backgrounds separately for each eye. In a headset test, rain and snow had distinct depth. The tester also reported intermittent flicker and occasional discomfort when objects very close to the camera appeared in front of the menu controls.
 
 <!-- change-id: WC3VR-BASE-047 -->
-- Brought the new game window to the foreground after switching editions and added the NeuroLoc logo to the VR credit. Both changes were checked in a headset.
+- Brought the new game window to the foreground after switching editions and added the NeuroLoc logo to the VR credit.
 
 <!-- change-id: WC3VR-BASE-046 -->
-- Kept the VR session open when switching between Reign of Chaos and The Frozen Throne. Switching and exiting were verified in a headset.
+- Kept the VR session open when switching between Reign of Chaos and The Frozen Throne.
 
 <!-- change-id: WC3VR-BASE-045 -->
-- Fixed a black VR screen when RTSS was running. The player confirmed that VR output returned with RTSS active.
+- Fixed a black VR screen when RTSS was running. VR output now works with RTSS active.
 
 <!-- change-id: WC3VR-BASE-043 -->
-- Added depth to the animated main and campaign menu backgrounds while keeping buttons on the panel. The player tested the effect in a headset and still noticed a layered appearance on the Reign of Chaos human campaign screen.
+- Added depth to the animated main and campaign menu backgrounds while keeping buttons on the panel. The Reign of Chaos human campaign screen still has a layered appearance.
 
 <!-- change-id: WC3VR-BASE-042 -->
-- Displayed the game menu on a panel in VR with a floor grid and author credit. The panel was verified in a headset.
+- Displayed the game menu on a panel in VR with a floor grid and author credit.
 
 <!-- change-id: WC3VR-BASE-041 -->
-- Added a bilingual launcher with separate display settings for VR and ordinary desktop play. The ordinary launch path was verified on PC.
+- Added a bilingual launcher with separate display settings for VR and ordinary desktop play.
 
 <!-- change-id: WC3VR-BASE-054 -->
-- Tested terrain changes under undead buildings and spell effects with terrain caching enabled. Desktop checks verified the spread of undead blight, and a headset demo covered four abilities. The Infernal landing stun effect still needs a clear headset view.
+- Tested terrain changes under undead buildings and spell effects with terrain caching enabled. The Infernal landing stun effect still needs a clear headset view.
 
 <!-- change-id: WC3VR-BASE-053 -->
 - Fixed long freezes during a headset flyover of IceCrown with fog of war. In a separate headset test, shoreline waves remained visible, and the water darkened under fog. Heavy battles still produce uneven motion.
 
 <!-- change-id: WC3VR-BASE-052 -->
-- Smoothed fog-of-war transitions and fixed brief flashes of revealed terrain. On the IceCrown test map, the headset check also verified that dim terrain stayed visible without exposing units on maps that partially show masked areas.
+- Smoothed fog-of-war transitions and fixed brief flashes of revealed terrain. On maps that partially show masked areas, dim terrain stays visible without exposing hidden units.
 
 <!-- change-id: WC3VR-BASE-040 -->
-- Moving across the map in the headset is now smooth. Previously the viewpoint moved in jumps, exactly as many times per second as the game managed to prepare frames, so flying over the map looked like a slideshow. The mod now moves the camera smoothly between game frames at a steady speed, and the game no longer does unnecessary work while the camera moves, so its frames arrive more evenly. The camera lags behind the controls by about 0.07 seconds. The smoothing does not depend on how the camera is controlled. Tested on Quest 3 on the IceCrown map: fast flight over the map while turning the head, with no missing areas at the edges of the field of view. Limitation: smoothness has not yet been tested in a heavy battle where the game produces fewer than 10 frames per second.
+- Moving across the map in the headset is now smooth. Previously the viewpoint moved in jumps, exactly as many times per second as the game managed to prepare frames, so flying over the map looked like a slideshow. The mod now moves the camera smoothly between game frames at a steady speed, and the game no longer does unnecessary work while the camera moves, so its frames arrive more evenly. The camera lags behind the controls by about 0.07 seconds. The smoothing does not depend on how the camera is controlled. During fast flight over the map while turning the head, areas at the edges of the field of view no longer go missing. Limitation: smoothness has not yet been tested in a heavy battle where the game produces fewer than 10 frames per second.
 
 <!-- change-id: WC3VR-BASE-039 -->
-- The fog-of-war boundary now looks clean in the headset. Previously, when flying away or looking far ahead at a low angle, parts of hills on the unexplored side disappeared and slopes looked see-through, and large rectangular teeth appeared along the edge of the fog. Unexplored terrain next to the revealed area is now drawn in full, so hills stay intact and the fog edge is smooth. The game update rate did not drop. Tested on Quest 3 on the IceCrown map: flying away from a hill near the base and along a long corridor revealed by workers. For comparison, the same route was repeated with the old behaviour, and all the defects came back.
+- The fog-of-war boundary now looks clean in the headset. Previously, when flying away or looking far ahead at a low angle, parts of hills on the unexplored side disappeared and slopes looked see-through, and large rectangular teeth appeared along the edge of the fog. Unexplored terrain next to the revealed area is now drawn in full, so hills stay intact and the fog edge is smooth. The game update rate did not drop. For comparison, the same route was repeated with the old behaviour, and all the defects came back.
 
 <!-- change-id: WC3VR-BASE-038 -->
-- The whole map is now visible in the headset, all the way to its edge. The most distant objects fade softly into a light haze but remain visible. Shimmering of small distant details and trees is noticeably reduced thanks to edge smoothing and better texture filtering. The right eye no longer renders the scene from scratch; it reuses the left eye's prepared data, so headset frames are built faster. Units, trees and effects match in both eyes, and models no longer disappear at the edges of the field of view. Tested on Quest 3 in the IceCrown 80-versus-80 battle with the whole map revealed. Known limitation: on such a heavy scene the frame rate is still low, about 5–6 stereo pairs per second, and work on it continues.
+- The whole map is now visible in the headset, all the way to its edge. The most distant objects fade softly into a light haze but remain visible. Shimmering of small distant details and trees is noticeably reduced thanks to edge smoothing and better texture filtering. The right eye no longer renders the scene from scratch; it reuses the left eye's prepared data, so headset frames are built faster. Units, trees and effects match in both eyes, and models no longer disappear at the edges of the field of view. Known limitation: on such a heavy scene the frame rate is still low, about 5–6 stereo pairs per second, and work on it continues.
 
 <!-- change-id: WC3VR-BASE-037 -->
-- Rocks, ice spikes, snowy peaks and other scenery no longer pop in and out of view in the headset while the map is moved; they are now selected by what both eyes see rather than by the game's normal flat camera. Floating numbers above units, such as gold and damage, now shrink with distance like real objects and are not drawn beyond the visible-world limit or behind the player, so they no longer appear at full size from the other end of the map. Tested on Quest 3 in the IceCrown battle. Known limitation: the visible-world distance is still limited, so the far part of the map stays black.
+- Rocks, ice spikes, snowy peaks and other scenery no longer pop in and out of view in the headset while the map is moved; they are now selected by what both eyes see rather than by the game's normal flat camera. Floating numbers above units, such as gold and damage, now shrink with distance like real objects and are not drawn beyond the visible-world limit or behind the player, so they no longer appear at full size from the other end of the map. Known limitation: the visible-world distance is still limited, so the far part of the map stays black.
 
 <!-- change-id: WC3VR-BASE-036 -->
-- Scrolling the map with the arrow keys or the cursor at the screen edge no longer makes the headset image flicker or disappear. Previously no headset frames were produced while the camera moved, so the image briefly went black. Tested on Quest 3 in the IceCrown battle. Scrolling smoothness is still limited by the low frame rate.
+- Scrolling the map with the arrow keys or the cursor at the screen edge no longer makes the headset image flicker or disappear. Previously no headset frames were produced while the camera moved, so the image briefly went black. Scrolling smoothness is still limited by the low frame rate.
 
 <!-- change-id: WC3VR-BASE-035 -->
-- Particle effects, such as shoreline wave foam and effects around units, now stay in place in the headset. Previously they were calculated from the game's normal flat camera and ended up away from the shore and the units. Tested on Quest 3 in the IceCrown battle. Known limitation: on-screen interface messages, such as the upkeep notice, are not shown in the headset yet, although their sound plays.
+- Particle effects, such as shoreline wave foam and effects around units, now stay in place in the headset. Previously they were calculated from the game's normal flat camera and ended up away from the shore and the units. Known limitation: on-screen interface messages, such as the upkeep notice, are not shown in the headset yet, although their sound plays.
 
 <!-- change-id: WC3VR-BASE-034 -->
-- First headset test of the 80-vs-80 IceCrown battle on Quest 3 (via Virtual Desktop). Trees and other objects near the edge of the normal flat view are now visible across the whole headset field of view instead of popping in as you get closer. Enemies hidden by fog of war still stay hidden. Floating numbers (gold, damage) are now drawn for each eye above the units at the correct depth, at a normal size and without stretching. Previously they caused a black screen about a minute into the battle. The image also no longer disappears when looking straight down. Confirmed in the headset: the numbers look right, and the image no longer disappears when looking down or to the sides. Limitations: the frame rate is still low, so fast head turns briefly show a black area at the edge. Shoreline waves are not yet shown in the headset.
+- First headset test of the 80-vs-80 IceCrown battle on Quest 3 (via Virtual Desktop). Trees and other objects near the edge of the normal flat view are now visible across the whole headset field of view instead of popping in as you get closer. Enemies hidden by fog of war still stay hidden. Floating numbers (gold, damage) are now drawn for each eye above the units at the correct depth, at a normal size and without stretching. Previously they caused a black screen about a minute into the battle. The image also no longer disappears when looking straight down. The numbers look right, and the image no longer disappears when looking down or to the sides. Limitations: the frame rate is still low, so fast head turns briefly show a black area at the edge. Shoreline waves are not yet shown in the headset.
 
 <!-- change-id: WC3VR-BASE-033 -->
 - Fixed units disappearing from the stereo image: units beyond the edge of the game's normal flat view used to vanish, leaving only their shadow. Models are now drawn according to what both eyes actually see. Verified on desktop on the small test map and in the IceCrown battle: enemies hidden by fog of war stay hidden and the stereo pair rate did not drop. Not yet tested in a headset.
