@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-143 -->
+- Hero portraits glow when a skill point is available. Upkeep changes now appear above the in-game menu. Both changes were verified in the headset.
+
+<!-- change-id: WC3VR-BASE-142 -->
+- You can position each interface panel independently. Hold the grip on the hand without the ray, point at a panel and hold the other grip. Move your hand to reposition the panel, pull it in or push it away to resize it, and use the stick on your pointing hand to adjust its distance. Verified in the headset.
+
 <!-- change-id: WC3VR-BASE-140 -->
 - Floating text such as gold, lumber and damage numbers no longer shakes left and right, and two numbers rising side by side no longer swap places. Checked in the headset.
 
