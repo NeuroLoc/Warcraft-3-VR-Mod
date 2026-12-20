@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-148 -->
+- The portrait, stats and items now form one compact panel with a golden frame, without the stonework around them. Checked in the headset for all four races.
+
 <!-- change-id: WC3VR-BASE-147 -->
 - The interface now settles in front of you as soon as your head has almost stopped turning, so you no longer need to hold it completely still. Checked in the headset.
 
