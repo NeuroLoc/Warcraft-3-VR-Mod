@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-147 -->
+- The interface now settles in front of you as soon as your head has almost stopped turning, so you no longer need to hold it completely still. Checked in the headset.
+
+<!-- change-id: WC3VR-BASE-146 -->
+- The portrait, text and clock in the in-game interface now have smoother edges. Checked in the headset.
+
+<!-- change-id: WC3VR-BASE-145 -->
+- The clock and portraits no longer disappear in some parts of the map, and the portrait changes immediately when you select another unit or hero. Checked in the headset.
+
 <!-- change-id: WC3VR-BASE-144 -->
 - The in-game interface is now rendered at twice the resolution, so text and icons are sharper. When you turn your head more than 45°, all panels smoothly follow and settle in front of you. The Meta button now recentres the interface together with the game world. Checked in the headset.
 
