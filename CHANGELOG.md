@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-180 -->
+- The virtual keyboard now has left and right arrow keys to move the text cursor.
+
+<!-- change-id: WC3VR-BASE-179 -->
+- Command card submenus (Build, Learn Abilities and similar) now close when another unit is selected with the ray, so the command card no longer stays empty. Selecting a building under construction again shows its progress and no longer cancels it.
+
 <!-- change-id: WC3VR-BASE-178 -->
 - Pause, the save menu, the end of a chapter and the end of an interlude now show the 3D scene paused: you can look around freely, the image no longer drifts or causes motion sickness, and no foreign textures appear on the ground.
 
