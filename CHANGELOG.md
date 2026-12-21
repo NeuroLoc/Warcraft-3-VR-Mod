@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-176 -->
+- Saves with Russian (Cyrillic) names are written and listed correctly instead of as garbled characters.
+
+<!-- change-id: WC3VR-BASE-175 -->
+- Tooltips and menu windows (pause, Exit Game, save) no longer show stray pieces of the interface frame along their edges.
+
+<!-- change-id: WC3VR-BASE-174 -->
+- Flying units are selected by pointing the ray at the unit itself rather than at the ground beneath it.
+
+<!-- change-id: WC3VR-BASE-172 -->
+- When the Victory window appears over the closing cutscene, there are no empty interface backplates behind it — only the window is shown.
+- When choosing a target above an interface panel, only the round reticle is shown, without the ray dot in its center.
+
 <!-- change-id: WC3VR-BASE-170 -->
 - A typed save name and other input-field text appear inside the field instead of outside the window.
 
