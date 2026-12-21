@@ -2,6 +2,63 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-170 -->
+- A typed save name and other input-field text appear inside the field instead of outside the window.
+
+<!-- change-id: WC3VR-BASE-169 -->
+- A squad sent to a point arrives in roughly the same arrangement it started in instead of clumping together. Formations by unit type, as in the game, are not done yet.
+
+<!-- change-id: WC3VR-BASE-167 -->
+- The Victory window at the end of a chapter is visible in the headset even while the map still hides the interface for the closing cutscene.
+
+<!-- change-id: WC3VR-BASE-166 -->
+- Score screen buttons can be pressed with the controller ray.
+
+<!-- change-id: WC3VR-BASE-165 -->
+- Fixed game crashes while constructing buildings (crypt, ziggurat, barracks and others).
+
+<!-- change-id: WC3VR-BASE-164 -->
+- After End Game or the end of a level, the headset no longer keeps showing the map with wrong textures; the next screen opens.
+
+<!-- change-id: WC3VR-BASE-163 -->
+- Old message text no longer shows behind the Quests window.
+
+<!-- change-id: WC3VR-BASE-162 -->
+- Distant units and buildings can be picked with the ray on the first try.
+
+<!-- change-id: WC3VR-BASE-160 -->
+- When choosing a spell target, the ray dot turns into a round reticle, as in the game.
+
+<!-- change-id: WC3VR-BASE-159 -->
+- The transparent building preview and the area-spell circle follow the controller ray.
+
+<!-- change-id: WC3VR-BASE-158 -->
+- Spell lightning, area-spell circles and the transparent building preview with its placement grid are now visible in VR.
+
+<!-- change-id: WC3VR-BASE-157 -->
+- The caption of the empty timer block is no longer garbled in the Russian version.
+
+<!-- change-id: WC3VR-BASE-156 -->
+- Blocks behind window buttons (Save Game, Load Game and others) no longer show through.
+
+<!-- change-id: WC3VR-BASE-155 -->
+- The interface no longer disappears for a moment during large battles.
+
+<!-- change-id: WC3VR-BASE-153 -->
+- Fixed a game crash when choosing a building to construct.
+
+<!-- change-id: WC3VR-BASE-152 -->
+- Map timers and score tables are gathered into a separate block, stacked in a column, with a golden frame while it is being moved.
+
+<!-- change-id: WC3VR-BASE-151 -->
+- Button tooltips and game windows (menu, quests, save) appear above the interface blocks.
+
+<!-- change-id: WC3VR-BASE-150 -->
+- Every block of the in-game interface can be clicked with the controller ray: command buttons, items, portraits, the minimap and menus.
+
+<!-- change-id: WC3VR-BASE-149 -->
+- The selection box on the ground now lines up with the direction you are facing instead of the map axes.
+
 <!-- change-id: WC3VR-BASE-148 -->
 - The portrait, stats and items now form one compact panel with a golden frame, without the stonework around them.
 
