@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-182 -->
+- Repeatedly clicking the same unit or hero once again plays its special humorous lines, as in the regular game.
+
+<!-- change-id: WC3VR-BASE-181 -->
+- The map no longer scrolls when the controller ray reaches the edge of the top interface panel.
+
 <!-- change-id: WC3VR-BASE-180 -->
 - The virtual keyboard now has left and right arrow keys to move the text cursor.
 
