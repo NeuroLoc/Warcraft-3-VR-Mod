@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-178 -->
+- Pause, the save menu, the end of a chapter and the end of an interlude now show the 3D scene paused: you can look around freely, the image no longer drifts or causes motion sickness, and no foreign textures appear on the ground.
+
+<!-- change-id: WC3VR-BASE-177 -->
+- A virtual keyboard with Russian and English layouts appears below windows with a text field (for example, the save name): letters are typed with the ray and trigger, with Shift for a capital letter, space, backspace and Enter.
+
 <!-- change-id: WC3VR-BASE-176 -->
 - Saves with Russian (Cyrillic) names are written and listed correctly instead of as garbled characters.
 
