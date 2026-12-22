@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-207 -->
+- The ornamental frame around the day and night clock is now shown in full for every race.
+
 <!-- change-id: WC3VR-BASE-205 -->
 - Menu windows no longer show a black line and dark edges over the interface behind them.
 
