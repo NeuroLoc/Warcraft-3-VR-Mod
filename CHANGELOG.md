@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-187 -->
+- Water no longer disappears or flickers during the Firelord's Volcano spell.
+
+<!-- change-id: WC3VR-BASE-186 -->
+- A squad moves and attacks in battle formation, as in the regular game: melee units in front, ranged units and casters behind.
+
+<!-- change-id: WC3VR-BASE-184 -->
+- The quest counter table now widens to fit a long line, so the numbers at the end are no longer cut off.
+
 <!-- change-id: WC3VR-BASE-182 -->
 - Repeatedly clicking the same unit or hero once again plays its special humorous lines, as in the regular game.
 
@@ -37,7 +46,7 @@
 - A typed save name and other input-field text appear inside the field instead of outside the window.
 
 <!-- change-id: WC3VR-BASE-169 -->
-- A squad sent to a point arrives in roughly the same arrangement it started in instead of clumping together. Formations by unit type, as in the game, are not done yet.
+- A squad sent to a point arrives in roughly the same arrangement it started in instead of clumping together.
 
 <!-- change-id: WC3VR-BASE-167 -->
 - The Victory window at the end of a chapter is visible in the headset even while the map still hides the interface for the closing cutscene.
