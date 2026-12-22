@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-198 -->
+- Ability tooltips in the game now show the controller buttons assigned in VR Options instead of the keyboard key.
+
 <!-- change-id: WC3VR-BASE-199 -->
 - The Controls page in VR Options can now be scrolled with the dominant-hand thumbstick. An arrow at the bottom shows that there is more to see.
 
