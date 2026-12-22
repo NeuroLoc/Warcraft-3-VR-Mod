@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-192 -->
+- Orders given to a group are now voiced by the unit currently highlighted in the group panel, as in the regular game.
+
+<!-- change-id: WC3VR-BASE-191 -->
+- The quest counters now have a thin title bar: pulling the trigger on it collapses or expands the whole block.
+
+<!-- change-id: WC3VR-BASE-190 -->
+- The desktop mirror no longer freezes on the last frame after leaving a map.
+
+<!-- change-id: WC3VR-BASE-189 -->
+- After switching between Reign of Chaos and The Frozen Throne, maps open in VR again without restarting the mod.
+
 <!-- change-id: WC3VR-BASE-187 -->
 - Water no longer disappears or flickers during the Firelord's Volcano spell.
 
