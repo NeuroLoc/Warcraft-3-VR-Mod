@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-195 -->
+- New Comfort option: the marker at the end of the controller ray. Choose a large or small dot, ring or cross.
+
+<!-- change-id: WC3VR-BASE-188 -->
+- An item picked up from the hero inventory now appears at the end of the controller ray and follows it across the ground, so you can see where it will be dropped.
+
 <!-- change-id: WC3VR-BASE-194 -->
 - Interface blocks have a new, more comfortable default layout. Resetting the Comfort page restores it, and the option tooltip now warns about this.
 
