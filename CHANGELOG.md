@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-185 -->
+- The attack button now works on the minimap: the whole selected group moves to that point and attacks every enemy on the way.
+
 <!-- change-id: WC3VR-BASE-192 -->
 - Orders given to a group are now voiced by the unit currently highlighted in the group panel, as in the regular game.
 
