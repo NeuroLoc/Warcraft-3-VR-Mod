@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-199 -->
+- The Controls page in VR Options can now be scrolled with the dominant-hand thumbstick. An arrow at the bottom shows that there is more to see.
+
+<!-- change-id: WC3VR-BASE-197 -->
+- New buttons for the abilities in the bottom row of the command panel, for heroes and units. By default, hold the trigger on the other hand and press A, B, X or Y. They can be changed in the Controls options.
+
 <!-- change-id: WC3VR-BASE-195 -->
 - New Comfort option: the marker at the end of the controller ray. Choose a large or small dot, ring or cross.
 
