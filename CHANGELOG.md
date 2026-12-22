@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-225 -->
+- Removed the extra strip of stone under the minimap frame for the Human race.
+
+<!-- change-id: WC3VR-BASE-224 -->
+- Minimap signals are now fully visible over the fog of war and extend beyond the minimap frame.
+
+<!-- change-id: WC3VR-BASE-223 -->
+- The game's glove cursor no longer flashes when switching screens in the main menu.
+
+<!-- change-id: WC3VR-BASE-222 -->
+- Moving interface elements during the game is now off by default. You can turn it on in VR Options, Comfort.
+
 <!-- change-id: WC3VR-BASE-221 -->
 - Added a starry sky over the maps: dim stars that twinkle now and then, with the sun and the moon moving with the game clock. Cutscenes show the game's own sky. In dungeons the sky is black. You can switch to a black sky in VR Options, Comfort.
 
