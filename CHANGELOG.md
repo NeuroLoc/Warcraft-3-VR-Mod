@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-205 -->
+- Menu windows no longer show a black line and dark edges over the interface behind them.
+
 <!-- change-id: WC3VR-BASE-204 -->
 - Collapsing a map table no longer makes its text flash under the counter below it.
 
@@ -15,7 +18,7 @@
 - Items can be handed to another hero by dropping them on that hero's icon under the top bar.
 
 <!-- change-id: WC3VR-BASE-200 -->
-- While holding an item, you can press a menu button, the minimap or an ability straight away: the item stays in its slot and your press takes effect.
+- While holding an item, you can press a menu button, the minimap or the controller buttons of an ability straight away: the item stays in its slot and your press takes effect.
 
 <!-- change-id: WC3VR-BASE-196 -->
 - The picked-up item is shown on the ray only where it can be placed: over the inventory slots, on the ground and in the sky. Elsewhere you see the normal marker.
