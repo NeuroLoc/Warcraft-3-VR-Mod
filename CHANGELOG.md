@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-221 -->
+- Added a starry sky over the maps: dim stars that twinkle now and then, with the sun and the moon moving with the game clock. Cutscenes show the game's own sky. In dungeons the sky is black. You can switch to a black sky in VR Options, Comfort.
+
+<!-- change-id: WC3VR-BASE-220 -->
+- While a window is open on the map, the stick of the dominant hand only scrolls and no longer turns the view.
+
 <!-- change-id: WC3VR-BASE-219 -->
 - Added a quick save button: hold B by default, reassignable in VR Options. A message confirms that the game is saved.
 
