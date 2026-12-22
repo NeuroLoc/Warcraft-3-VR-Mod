@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-219 -->
+- Added a quick save button: hold B by default, reassignable in VR Options. A message confirms that the game is saved.
+
+<!-- change-id: WC3VR-BASE-218 -->
+- The virtual keyboard now makes a soft click on every key press.
+
+<!-- change-id: WC3VR-BASE-217 -->
+- Game lists and long texts can now be scrolled with the stick of the dominant hand: map lists, the message log, quests and tips.
+
+<!-- change-id: WC3VR-BASE-216 -->
+- VR Options can now be opened right on the map: pause menu, Options. The window has all the same settings as in the main menu and matches the style of each race.
+
 <!-- change-id: WC3VR-BASE-215 -->
 - Waves along the shore no longer twitch while the game is paused.
 
