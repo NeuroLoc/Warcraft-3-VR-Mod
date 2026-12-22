@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-194 -->
+- Interface blocks have a new, more comfortable default layout. Resetting the Comfort page restores it, and the option tooltip now warns about this.
+
+<!-- change-id: WC3VR-BASE-193 -->
+- Menu windows now open at the centre of the interface instead of wherever you are looking.
+
 <!-- change-id: WC3VR-BASE-185 -->
 - The attack button now works on the minimap: the whole selected group moves to that point and attacks every enemy on the way.
 
