@@ -2,8 +2,23 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-215 -->
+- Waves along the shore no longer twitch while the game is paused.
+
+<!-- change-id: WC3VR-BASE-214 -->
+- When a menu window opens or closes, the whole world now dims and brightens at once instead of piece by piece.
+
+<!-- change-id: WC3VR-BASE-213 -->
+- The last line of long tooltips no longer runs onto the bottom frame.
+
+<!-- change-id: WC3VR-BASE-212 -->
+- The Message Log window no longer has a stray vertical strip at its top right corner.
+
 <!-- change-id: WC3VR-BASE-211 -->
 - Tooltips are translucent again, with only the map visible through them and no interface parts.
+
+<!-- change-id: WC3VR-BASE-209 -->
+- Letters in tooltips and menu windows no longer have stray dashes above them.
 
 <!-- change-id: WC3VR-BASE-208 -->
 - The Quests and Message Log windows stay steady, and the clock no longer flashes over them when they open.
