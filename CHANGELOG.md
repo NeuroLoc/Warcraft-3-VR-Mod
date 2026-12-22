@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-204 -->
+- Collapsing a map table no longer makes its text flash under the counter below it.
+
+<!-- change-id: WC3VR-BASE-203 -->
+- The portrait, stats and items panel now keeps the original console artwork of your race inside its golden frame.
+
+<!-- change-id: WC3VR-BASE-202 -->
+- The grip on the dominant hand now puts a held item back even while a tooltip is showing.
+
+<!-- change-id: WC3VR-BASE-201 -->
+- Items can be handed to another hero by dropping them on that hero's icon under the top bar.
+
+<!-- change-id: WC3VR-BASE-200 -->
+- While holding an item, you can press a menu button, the minimap or an ability straight away: the item stays in its slot and your press takes effect.
+
+<!-- change-id: WC3VR-BASE-196 -->
+- The picked-up item is shown on the ray only where it can be placed: over the inventory slots, on the ground and in the sky. Elsewhere you see the normal marker.
+
 <!-- change-id: WC3VR-BASE-198 -->
 - Ability tooltips in the game now show the controller buttons assigned in VR Options instead of the keyboard key.
 
