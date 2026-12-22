@@ -2,8 +2,17 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-211 -->
+- Tooltips are translucent again, with only the map visible through them and no interface parts.
+
+<!-- change-id: WC3VR-BASE-208 -->
+- The Quests and Message Log windows stay steady, and the clock no longer flashes over them when they open.
+
 <!-- change-id: WC3VR-BASE-207 -->
 - The ornamental frame around the day and night clock is now shown in full for every race.
+
+<!-- change-id: WC3VR-BASE-206 -->
+- Menu windows show only their own graphics, without parts of the clock and counters behind them.
 
 <!-- change-id: WC3VR-BASE-205 -->
 - Menu windows no longer show a black line and dark edges over the interface behind them.
