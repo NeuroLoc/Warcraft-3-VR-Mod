@@ -2,6 +2,30 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-242 -->
+- The mod now also works when the game is in a write-protected folder such as Program Files. The launcher asks Windows for permission once, and only when it is needed; settings and logs stay in the WC3VR folder.
+
+<!-- change-id: WC3VR-BASE-241 -->
+- The launcher now prepares the pointers and tooltips from the game files by itself. No additional programs are needed.
+
+<!-- change-id: WC3VR-BASE-240 -->
+- Fixed an occasional error message in the launcher when the game closes.
+
+<!-- change-id: WC3VR-BASE-239 -->
+- The picture in the headset no longer disappears after the game window is minimized and restored.
+
+<!-- change-id: WC3VR-BASE-238 -->
+- The sun has a new look with moving flames, and the moon has a brighter glow.
+
+<!-- change-id: WC3VR-BASE-237 -->
+- Fixed the first launch from a new folder, when the game could start without VR.
+
+<!-- change-id: WC3VR-BASE-236 -->
+- Logs are now short by default. The launcher settings have a detailed log option and a button that collects logs for sending.
+
+<!-- change-id: WC3VR-BASE-235 -->
+- Cutscenes now play on the screen by default. Full VR cutscenes can be turned on in VR Options, Comfort.
+
 <!-- change-id: WC3VR-BASE-234 -->
 - Resetting the view during a cutscene on the screen now places the screen straight in front of you.
 
