@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-244 -->
+- VR now starts with any resolution set in the launcher and also when "Open VR in a window" is turned off.
+
+<!-- change-id: WC3VR-BASE-243 -->
+- Maximizing or resizing the game window no longer switches the headset to a flat screen.
+
 <!-- change-id: WC3VR-BASE-242 -->
 - The mod now also works when the game is in a write-protected folder such as Program Files. The launcher asks Windows for permission once, and only when it is needed; settings and logs stay in the WC3VR folder.
 
