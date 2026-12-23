@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-228 -->
+- Added the "Cutscenes in full VR" option in VR Options, Comfort, on by default. When it is off, map cutscenes play on a still screen in front of you, as in the flat game, with subtitles and portraits, while the scene keeps its depth.
+
+<!-- change-id: WC3VR-BASE-227 -->
+- The lower edge of the minimap frame is now even for all races.
+
+<!-- change-id: WC3VR-BASE-226 -->
+- The stars now end slightly above the horizon.
+
 <!-- change-id: WC3VR-BASE-225 -->
 - Removed the extra strip of stone under the minimap frame for the Human race.
 
