@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-231 -->
+- The sticks no longer move the camera during cutscenes played on the screen. In full VR cutscenes they work as before.
+
+<!-- change-id: WC3VR-BASE-230 -->
+- In cutscenes played on the screen, objects very close to the camera no longer stick out towards the viewer.
+
+<!-- change-id: WC3VR-BASE-229 -->
+- Fixed portraits falling apart in cutscenes played on the screen.
+
 <!-- change-id: WC3VR-BASE-228 -->
 - Added the "Cutscenes in full VR" option in VR Options, Comfort, on by default. When it is off, map cutscenes play on a still screen in front of you, as in the flat game, with subtitles and portraits, while the scene keeps its depth.
 
