@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-234 -->
+- Resetting the view during a cutscene on the screen now places the screen straight in front of you.
+
+<!-- change-id: WC3VR-BASE-233 -->
+- Cutscenes on the screen now play above the same grid floor as the main menu and loading screens instead of in complete darkness.
+
+<!-- change-id: WC3VR-BASE-232 -->
+- Portraits in cutscenes on the screen are now three-dimensional, like the scene itself.
+
 <!-- change-id: WC3VR-BASE-231 -->
 - The sticks no longer move the camera during cutscenes played on the screen. In full VR cutscenes they work as before.
 
