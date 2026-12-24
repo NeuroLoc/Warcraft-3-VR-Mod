@@ -5,6 +5,9 @@
 <!-- change-id: WC3VR-BASE-248 -->
 - Added a button that hides and shows the in-game interface: hold Y by default, reassignable in VR Options.
 
+<!-- change-id: WC3VR-BASE-247 -->
+- Fixed character portraits that stayed flat, such as the Blademaster and Furion.
+
 <!-- change-id: WC3VR-BASE-246 -->
 - The game window on the monitor now also shows the VR interface, controllers and rays, so it can be used for recording.
 
