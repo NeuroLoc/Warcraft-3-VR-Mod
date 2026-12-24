@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-254 -->
+- Orc controllers have a new thumbstick cap: rounded, with small even dimples, the same as on the human controllers.
+
+<!-- change-id: WC3VR-BASE-253 -->
+- Added human-style VR controllers: matte steel with gold trim and rivets, blue leather with gold stitching, a lion shield and a sapphire button. Undead and night elf controllers are in progress.
+
 <!-- change-id: WC3VR-BASE-252 -->
 - Controllers in the headset now sit where the real ones are: they used to float a few centimetres in front of your hands and passed through each other when brought together.
 
