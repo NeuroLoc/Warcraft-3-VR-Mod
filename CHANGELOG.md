@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-248 -->
+- Added a button that hides and shows the in-game interface: hold Y by default, reassignable in VR Options.
+
+<!-- change-id: WC3VR-BASE-246 -->
+- The game window on the monitor now also shows the VR interface, controllers and rays, so it can be used for recording.
+
+<!-- change-id: WC3VR-BASE-245 -->
+- Fixed the interface doubling in SteamVR when moving your head.
+
 <!-- change-id: WC3VR-BASE-244 -->
 - VR now starts with any resolution set in the launcher and also when "Open VR in a window" is turned off.
 
