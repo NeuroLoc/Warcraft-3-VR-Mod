@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-252 -->
+- Controllers in the headset now sit where the real ones are: they used to float a few centimetres in front of your hands and passed through each other when brought together.
+
+<!-- change-id: WC3VR-BASE-251 -->
+- Added orc-style VR controllers: wood, forged clamps, leather wrapping, a shield with tusks and a ruby button. This is the first of four races; human, undead and night elf controllers are in progress.
+
 <!-- change-id: WC3VR-BASE-250 -->
 - When removing the mod you can now keep your settings: buttons, colours and panel layout return the next time you install it. Also fixed a false "access denied" message during installation while an antivirus was scanning the installer.
 
