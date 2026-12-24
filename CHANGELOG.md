@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-250 -->
+- When removing the mod you can now keep your settings: buttons, colours and panel layout return the next time you install it. Also fixed a false "access denied" message during installation while an antivirus was scanning the installer.
+
 <!-- change-id: WC3VR-BASE-249 -->
 - Added an installer: it finds the game by itself, keeps your settings when updating, warns about an unsupported game version and can be removed from the Windows app list. The mod emblem now replaces the text title in the launcher.
 
