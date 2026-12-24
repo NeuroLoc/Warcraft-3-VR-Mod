@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-249 -->
+- Added an installer: it finds the game by itself, keeps your settings when updating, warns about an unsupported game version and can be removed from the Windows app list. The mod emblem now replaces the text title in the launcher.
+
 <!-- change-id: WC3VR-BASE-248 -->
 - Added a button that hides and shows the in-game interface: hold Y by default, reassignable in VR Options.
 
