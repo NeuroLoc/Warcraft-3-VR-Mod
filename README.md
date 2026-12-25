@@ -44,9 +44,14 @@ Each race has its own controllers: human, orc, undead and night elf. On the map 
 
 ![The mod's sun and moon in the starry sky](images/sun-moon.jpg)
 
-<img src="images/sky.jpg" alt="The moon and stars above the map" width="480">
+<p align="center">
+  <img src="images/sun-over-map.jpg" alt="The sun above the map by day" width="49%">
+  <img src="images/moon-over-map.jpg" alt="The moon above the map by night" width="49.9%">
+</p>
 
-Dim, twinkling stars shine above the map. The sun crosses the sky by day and the moon by night, both following the game clock. Maps and scenes with a special sky keep the game's own sky, and in dungeons it is black.
+<p align="center"><sub>Click a picture to open it in full size</sub></p>
+
+Dim, twinkling stars shine above the map. By day the sun crosses the sky with living, animated tongues of flame, and by night the moon rises with a soft glow. Both follow the game clock. Maps and scenes with a special sky keep the game's own sky, and in dungeons it is black.
 
 ### Cutscenes on a screen with depth
 
