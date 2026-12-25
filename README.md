@@ -12,7 +12,7 @@ Earlier headset tests used a separate prototype. The player reported stereo dept
 
 The first Human campaign mission can already be started in a headset from the menu to the map: cinematics on a wide panel with a "Skip" button, a loading screen where a trigger pull is enough, and then the stereoscopic map right away. Map graphics, the fog of war and map controls are still being improved.
 
-In the menu, the player points at buttons with detailed VR controller models and a pointer ray. The game's Options screen has a "VR Options" section for the primary hand, the mod's language (English or Russian) and the pointer colours.
+In the menu, the player points at buttons with detailed VR controller models and a pointer ray. The game's Options screen has a "VR Options" section for the primary hand, the mod's language (English or Russian), the pointer colours and the look of the controllers: standard or styled after one of the four races.
 
 IceCrown is a recurring desktop benchmark for long-distance visibility and performance. Desktop tests delivered complete native stereo pairs from the southern edge and central diagonal at the standard view distance, with a complete pair in every tested head pose. Long-distance coverage, sustained frame pacing and headset validation on IceCrown are still under evaluation.
 

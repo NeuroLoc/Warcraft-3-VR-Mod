@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-259 -->
+- Controller preview: a magnifying glass button next to each controller list opens a window with the chosen controller, and the dominant-hand stick turns it. Works in the main menu and during a game.
+
+<!-- change-id: WC3VR-BASE-258 -->
+- You can now choose your controllers in VR Options → Comfort, separately for the main menu and for the game: standard, human, orc, undead or night elf. By default the game uses the controllers of your race, both in campaigns and in battles. The change is instant, even during a game.
+
+<!-- change-id: WC3VR-BASE-257 -->
+- During cutscenes on the flat screen the controllers stay in your hands, and there is a "Skip" button below the screen.
+
 <!-- change-id: WC3VR-BASE-256 -->
 - Added night elf-style VR controllers: carved wood, green vines with green and purple leaves, forged silver, two aquamarines and an amethyst. Controllers for all four races are now ready; automatic selection by the player's race is in progress.
 
