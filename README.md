@@ -22,6 +22,7 @@ An unofficial VR mod for **Warcraft III Legacy TFT 1.29.2**. You stand above a t
 ## Contents
 
 - [VR features](#vr-features)
+- [Comfort: make the mod your own](#comfort-make-the-mod-your-own)
 - [Which game version you need and where to get it](#which-game-version-you-need-and-where-to-get-it)
 - [Requirements and installation](#requirements-and-installation)
 - [Controls](#controls)
@@ -51,7 +52,9 @@ Each race has its own controllers: human, orc, undead and night elf. On the map 
 
 <p align="center"><sub>Click a picture to open it in full size</sub></p>
 
-Dim, twinkling stars shine above the map. By day the sun crosses the sky with living, animated tongues of flame, and by night the moon rises with a soft glow. Both follow the game clock. Maps and scenes with a special sky keep the game's own sky, and in dungeons it is black.
+Dim, twinkling stars shine above the map. By day the sun crosses the sky with living, animated tongues of flame, and by night the moon rises with a soft glow. Both follow the game clock.
+
+You can choose the sky in the settings: the new one with stars, the sun and the moon, or the standard black sky. Cutscenes keep the sky set by their script. On some maps the game sets the sky too, for example in dungeons it is always black.
 
 ### Cutscenes on a screen with depth
 
@@ -62,14 +65,33 @@ Scenes on the map play on a still screen in front of you, with real depth, subti
 - The minimap, portrait, commands, items and menu are separate blocks in front of you that follow your head as you turn.
 - You can move, bring closer and resize each block by hand. Turn this on in VR Options → Comfort.
 - One button hides the interface so you can enjoy the map.
+- Quick save with one button: hold B by default.
 - A virtual keyboard appears for typing save names.
 
 ### Controls made for VR
+
+The controls you know from the original game and the way you interact with its world have been carried over and adapted for VR with great attention to detail.
 
 - Select troops with the ray or a selection box, give orders, aim attacks and use abilities with controller buttons.
 - Almost every action can be reassigned.
 - Settings open right in the game: Options → VR Options. Each one has a tooltip.
 - The mod's menus and messages are in English and Russian.
+
+## Comfort: make the mod your own
+
+These settings are in VR Options → Comfort. You can open them in the main menu and right during a game.
+
+| Setting | What you can choose |
+| --- | --- |
+| Main menu controller | Standard, humans, orcs, undead or night elves. The magnifying glass button shows the model up close, and you can turn it with the stick |
+| In-game controller | By the player's race or any of the same five, changes at once, even during a game |
+| Controller dot and ray | One colour for the dot and another for the ray, 24 colours to choose from |
+| Marker at the end of the ray | A dot, a ring or a cross, large or small |
+| In-game interface editing | Turn it on and arrange the interface blocks by hand: place, size and distance |
+| Cutscenes in full VR | Off: the scene plays on a still screen with depth. On: the scene surrounds you, but sudden camera angles may make you dizzy |
+| Default in-game sky | Starry with the sun and the moon, or black |
+
+Next to it, the Controls page has the dominant hand, the movement and turn sticks, the speed of each and almost all the buttons. Both pages have a "Reset to defaults" button.
 
 ## Which game version you need and where to get it
 
