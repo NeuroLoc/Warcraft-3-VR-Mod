@@ -1,6 +1,26 @@
 # Changelog
 
-## Unreleased
+The mod uses three-part version numbers: the middle number grows with new features, the last one with small fixes.
+
+## [v1.0.0] — 2026-12-25
+
+The first release: classic Warcraft III Legacy 1.29.2 in VR.
+
+- Reign of Chaos and The Frozen Throne campaigns and battles against the computer in stereoscopic 3D, with free head movement.
+- Select troops, give orders, aim attacks and use abilities with VR controllers. Almost every action can be reassigned.
+- Controllers in the style of all four races, chosen automatically by the race you play, with a preview.
+- The interface is made of separate blocks around you that can be moved and resized.
+- Starry sky with the sun and the moon following the game clock.
+- Cutscenes on a screen with real depth or in full VR.
+- VR Options right in the game, in English and Russian.
+- An installer that finds the game, keeps your settings and removes the mod cleanly.
+
+Known limitation: the frame rate drops on large open maps, especially without full fog of war.
+
+### Development history before the first release
+
+<!-- change-id: WC3VR-BASE-260 -->
+- The mod version is now shown in the titles of the installer and the launcher and below the screen in VR.
 
 <!-- change-id: WC3VR-BASE-259 -->
 - Controller preview: a magnifying glass button next to each controller list opens a window with the chosen controller, and the dominant-hand stick turns it. Works in the main menu and during a game.

@@ -1,21 +1,167 @@
-# Warcraft 3 VR Mod
+<p align="center">
+  <img src="images/emblem.png" alt="Warcraft III VR Mod" width="760">
+</p>
 
-An unofficial project to bring native PC VR to the classic Warcraft III real-time strategy game. The project aims to make the complete single-player Reign of Chaos and The Frozen Throne campaigns playable in VR. The initial research target is Warcraft III Legacy TFT 1.29.2.
+<h1 align="center">Warcraft 3 VR Mod</h1>
 
-Current stage: technical research. Desktop tests verified that the original game renderer can produce independent eye views at resolutions up to 2782×2981 per eye, preserve normal game speed above the original frame-rate limit, and show a cropped 1600×900 mirror with the original HUD.
+<p align="center">
+  <b>Classic Warcraft III in virtual reality</b><br>
+  Reign of Chaos and The Frozen Throne · mod version <b>v1.0.0</b>
+</p>
 
-The launcher has VR and ordinary desktop modes. In current headset testing, the game renders the 3D backgrounds of both main menus and all campaign menus separately for each eye. The tester completed a pass through these screens without seeing the earlier flicker. Full campaign playthroughs are still being verified. [Changelog](CHANGELOG.md)
+<p align="center">
+  <a href="README_RU.md">Русский</a> ·
+  <a href="https://github.com/NeuroLoc/Warcraft-3-VR-Mod/releases/latest">Download</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
-Wide-angle desktop tests produced both views of a scene with placed decorations and visual effects and verified that the preview received each pair with its rendering pose. Both eyes followed the test enemy’s fog-of-war visibility.
+An unofficial VR mod for **Warcraft III Legacy TFT 1.29.2**. You stand above a truly three-dimensional battlefield, look around by turning your head and command your troops with a controller ray. The mod is made for single-player: the campaigns and battles against the computer.
 
-Earlier headset tests used a separate prototype. The player reported stereo depth, a world that stayed in place during head turns, and smaller dark edges after improvements to frame delivery. The experimental OpenXR viewer now receives full-resolution native stereo pairs on the graphics card in desktop tests. The first Quest 3 session confirmed native stereo delivery through Virtual Desktop. A follow-up desktop build passed wide-angle movement tests with level-ground alignment. In the follow-up Quest 3 session, every requested OpenXR cycle received a game layer. The tester reported a clear image, level ground, and no loss of the scene during head turns. Longer play and visibility across larger maps still need testing. Broader OpenXR compatibility and installation remain under evaluation. There is no downloadable build yet.
+![The battlefield in the headset: Thrall, his squad and the orc-style controllers](images/battlefield.jpg)
 
-The first Human campaign mission can already be started in a headset from the menu to the map: cinematics on a wide panel with a "Skip" button, a loading screen where a trigger pull is enough, and then the stereoscopic map right away. Map graphics, the fog of war and map controls are still being improved.
+## Contents
 
-In the menu, the player points at buttons with detailed VR controller models and a pointer ray. The game's Options screen has a "VR Options" section for the primary hand, the mod's language (English or Russian), the pointer colours and the look of the controllers: standard or styled after one of the four races.
+- [VR features](#vr-features)
+- [Which game version you need and where to get it](#which-game-version-you-need-and-where-to-get-it)
+- [Requirements and installation](#requirements-and-installation)
+- [Controls](#controls)
+- [Known limitations](#known-limitations)
+- [Updating and removing the mod](#updating-and-removing-the-mod)
+- [Languages](#languages)
+- [Bug reports and technical support](#bug-reports-and-technical-support)
+- [Author and links](#author-and-links)
+- [Distribution and optional support](#distribution-and-optional-support)
 
-IceCrown is a recurring desktop benchmark for long-distance visibility and performance. Desktop tests delivered complete native stereo pairs from the southern edge and central diagonal at the standard view distance, with a complete pair in every tested head pose. Long-distance coverage, sustained frame pacing and headset validation on IceCrown are still under evaluation.
+## VR features
 
-A benchmark with two armies of 80 units delivered native stereo during active combat, covering every tested head pose. The battle has been tested on Quest 3: objects are visible across the whole field of view, floating numbers stay above the units, and the image no longer disappears when looking down. The frame rate in this scene is still too low for smooth motion, and fast head turns briefly show a black area at the edge.
+### Controllers for all four races
 
-Project maintainer: NeuroLoc.
+![Human, orc, undead and night elf controllers](images/controllers.jpg)
+
+Each race has its own controllers: human, orc, undead and night elf. On the map you hold the controllers of the race you play, both in campaigns and in battles. Buttons, sticks and triggers move together with the real ones. You can also choose the look yourself, separately for the menu and for the game, and examine each model in a preview window.
+
+### Starry sky, sun and moon
+
+<img src="images/sky.jpg" alt="The moon and stars above the map" width="480">
+
+Dim, twinkling stars shine above the map. The sun crosses the sky by day and the moon by night, both following the game clock. Maps and scenes with a special sky keep the game's own sky, and in dungeons it is black.
+
+### Cutscenes on a screen with depth
+
+![A cutscene on the screen in front of the player and the Skip button](images/cutscene.jpg)
+
+Scenes on the map play on a still screen in front of you, with real depth, subtitles and portraits, and without motion sickness from a moving camera. There is a "Skip" button below the screen. In the settings you can switch cutscenes to full VR, where the scene surrounds you.
+
+### Interface around you
+
+- The minimap, portrait, commands, items and menu are separate blocks in front of you that follow your head as you turn.
+- You can move, bring closer and resize each block by hand. Turn this on in VR Options → Comfort.
+- One button hides the interface so you can enjoy the map.
+- A virtual keyboard appears for typing save names.
+
+### Controls made for VR
+
+- Select troops with the ray or a selection box, give orders, aim attacks and use abilities with controller buttons.
+- Almost every action can be reassigned.
+- Settings open right in the game: Options → VR Options. Each one has a tooltip.
+- The mod's menus and messages are in English and Russian.
+
+## Which game version you need and where to get it
+
+You need **Warcraft III Legacy TFT 1.29**, full version number `1.29.2.9231`. It is the classic game with Reign of Chaos and The Frozen Throne, officially provided through Battle.net.
+
+| What you have | What to do |
+| --- | --- |
+| Warcraft III on your Battle.net account | Legacy is already available to you, just install it |
+| Warcraft III: Reforged | Legacy is included with your purchase, install it alongside |
+| No game yet | Buy [Warcraft III: Reforged](https://shop.battle.net/product/warcraft-3-reforged): it also gives you the Legacy version you need |
+
+**How to install Legacy:** open Warcraft III in Battle.net, choose "Warcraft III - Legacy TFT 1.29" in the "Game Version" list at the bottom left and press "Install".
+
+> [!IMPORTANT]
+> Install the mod into the **Legacy** folder. It does not work in Reforged itself.
+
+## Requirements and installation
+
+**You need:**
+
+- Warcraft III Legacy 1.29.2, installed.
+- Windows 10 or 11.
+- A VR headset connected to the PC, with **OpenXR** support. The mod works through Virtual Desktop and SteamVR. The main headset during development is Meta Quest 3, others may work through OpenXR.
+
+**Installation:**
+
+1. Download `Warcraft-III-VR-….zip` from the [latest release](https://github.com/NeuroLoc/Warcraft-3-VR-Mod/releases/latest) and extract the whole archive.
+2. Close the game and run `Warcraft III VR Setup.exe`. The installer finds the game by itself, or you can choose the folder manually.
+3. Press "INSTALL".
+4. Connect your headset, start "Warcraft III VR" from the desktop and press "LAUNCH VR".
+
+The mod does not change the game's files. The same launcher can also start the game in the normal mode, without VR.
+
+> [!NOTE]
+> An antivirus may check a new program for about 15 seconds. The installer window may close and open again during that time, just wait.
+
+## Controls
+
+Defaults for a right-handed player. You can change buttons, the dominant hand and the sticks in VR Options → Controls.
+
+| Action | Button |
+| --- | --- |
+| Select troops, draw a selection box, press menu buttons | Right trigger |
+| Order: move, attack, gather, pick up an item | Right grip |
+| Attack-move | A |
+| Show health and mana, add troops to the group | Hold left grip |
+| Abilities from the bottom row | Left trigger + A, B, X or Y |
+| Move around the map | Left stick |
+| Turn | Right stick |
+| Quick save | Hold B |
+| Skip a cutscene | Hold X, or the "Skip" button below the screen |
+| Hide or show the interface | Hold Y |
+
+## Known limitations
+
+- **Performance on large open maps.** The frame rate drops there, especially when the map is fully revealed with no fog of war, or when explored areas are only dimmed. Full, black fog of war helps a lot, because the game does not draw what is under it. Large battles with dozens of units are also demanding.
+- **Other game versions.** The mod is made for Warcraft III Legacy 1.29.2.9231. The installer warns you about another version and still lets you install, but the mod is not guaranteed to work.
+- **Reforged is not supported.**
+- **Camera zoom in cutscenes** is not carried over to the headset, so some close-ups are seen from a distance.
+
+## Updating and removing the mod
+
+**Updating.** Close the game, download the new archive from [Releases](https://github.com/NeuroLoc/Warcraft-3-VR-Mod/releases/latest) and extract it. Run the new installer and choose the same folder. Your settings are kept.
+
+**Removing.** Close the game and remove "Warcraft III VR" in Settings → Apps, or run `Warcraft III VR Uninstall.exe` in the game folder. The game and your saves stay. You can choose to keep the mod's settings too.
+
+## Languages
+
+The launcher, VR Options and the mod's messages are available in **English** and **Russian**. You can change the language in the launcher or in VR Options. The language of the game itself, its voices and texts depend on your installed version.
+
+## Bug reports and technical support
+
+If you run into a problem, open an **Issue** in this repository. If possible, include:
+
+- the mod version, shown in the launcher title and below the screen in VR;
+- your headset model and how it is connected: Virtual Desktop, SteamVR or another way;
+- the map or campaign chapter;
+- what you did before the problem and, if you can, a link to a video;
+- the logs: turn on the detailed log in the launcher settings, reproduce the problem and collect the archive with the button in the same place. Your Windows user name is removed from it.
+
+Please check existing Issues first. Direct questions about the mod to NeuroLoc, not to Blizzard support.
+
+## Author and links
+
+**NeuroLoc**
+
+- **GitHub:** https://github.com/NeuroLoc
+- **YouTube:** https://www.youtube.com/@NeiroZvukInGame
+- **Telegram:** https://t.me/NeiroZvukInGame
+- **Boosty:** https://boosty.to/neuroloc
+
+## Distribution and optional support
+
+The mod is distributed **free of charge**. Supporting the author through Boosty is entirely optional and is not required to download or play.
+
+Thank you for your interest in the project and for supporting community VR modding!
+
+---
+
+This is an independent, unofficial project by NeuroLoc. It is not affiliated with or endorsed by Blizzard Entertainment. Warcraft and Blizzard Entertainment are trademarks of Blizzard Entertainment, Inc. The mod contains no game files, you need your own copy of the game.
