@@ -17,7 +17,7 @@
 
 An unofficial VR mod for **Warcraft III Legacy TFT 1.29.2**. You stand above a truly three-dimensional battlefield, look around by turning your head and command your troops with a controller ray. The mod is made for single-player: the campaigns and battles against the computer.
 
-![The Defense of Strahnbrad in the headset: Arthas, the camp by the fire and the human-style controllers](images/battlefield.jpg)
+<!-- video -->
 
 ## Contents
 
@@ -54,8 +54,6 @@ Each race has its own controllers: human, orc, undead and night elf. On the map 
 Dim, twinkling stars shine above the map. By day the sun crosses the sky with living, animated tongues of flame, and by night the moon rises with a soft glow. Both follow the game clock. Maps and scenes with a special sky keep the game's own sky, and in dungeons it is black.
 
 ### Cutscenes on a screen with depth
-
-![Uther and Arthas talking on the screen in front of the player: portrait, subtitles and the Skip button](images/cutscene.jpg)
 
 Scenes on the map play on a still screen in front of you, with real depth, subtitles and portraits, and without motion sickness from a moving camera. There is a "Skip" button below the screen. In the settings you can switch cutscenes to full VR, where the scene surrounds you.
 
