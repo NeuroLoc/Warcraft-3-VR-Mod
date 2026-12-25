@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-255 -->
+- Added undead-style VR controllers: bone and black wrought iron, a skull on the shield, a spine with ribs along the handle and a dark emerald button. The green glow on the handle and the eyes of the skull shine softly. Night elf controllers are in progress.
+
 <!-- change-id: WC3VR-BASE-254 -->
 - Orc controllers have a new thumbstick cap: rounded, with small even dimples, the same as on the human controllers.
 
