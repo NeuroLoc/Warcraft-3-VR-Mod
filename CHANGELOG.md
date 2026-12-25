@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+<!-- change-id: WC3VR-BASE-256 -->
+- Added night elf-style VR controllers: carved wood, green vines with green and purple leaves, forged silver, two aquamarines and an amethyst. Controllers for all four races are now ready; automatic selection by the player's race is in progress.
+
 <!-- change-id: WC3VR-BASE-255 -->
 - Added undead-style VR controllers: bone and black wrought iron, a skull on the shield, a spine with ribs along the handle and a dark emerald button. The green glow on the handle and the eyes of the skull shine softly. Night elf controllers are in progress.
 
