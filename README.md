@@ -17,7 +17,11 @@
 
 An unofficial VR mod for **Warcraft III Legacy TFT 1.29.2**. You stand above a truly three-dimensional battlefield, look around by turning your head and command your troops with a controller ray. The mod is made for single-player: the campaigns and battles against the computer.
 
-<!-- video -->
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=UerJa-u-dOA"><img src="images/video.jpg" alt="Watch the Warcraft III VR Mod video on YouTube" width="100%"></a>
+</p>
+
+<p align="center">▶ <a href="https://www.youtube.com/watch?v=UerJa-u-dOA">Watch the overview and gameplay on YouTube</a> · commentary in Russian, English subtitles available (CC)</p>
 
 ## Contents
 

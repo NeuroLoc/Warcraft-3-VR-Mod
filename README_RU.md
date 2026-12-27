@@ -17,7 +17,11 @@
 
 Неофициальный VR-мод для **Warcraft III Legacy TFT 1.29.2**. Вы стоите над настоящим объёмным полем боя, осматриваете его, поворачивая голову, и командуете войсками лучом контроллера. Мод сделан для одиночной игры: кампаний и сражений с компьютером.
 
-<!-- video -->
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=UerJa-u-dOA"><img src="images/video.jpg" alt="Смотреть ролик о Warcraft III VR Mod на YouTube" width="100%"></a>
+</p>
+
+<p align="center">▶ <a href="https://www.youtube.com/watch?v=UerJa-u-dOA">Смотреть обзор и игровой процесс на YouTube</a></p>
 
 ## Содержание
 
