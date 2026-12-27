@@ -172,6 +172,8 @@ If you run into a problem, open an **Issue** in this repository. If possible, in
 - what you did before the problem and, if you can, a link to a video;
 - the logs: turn on the detailed log in the launcher settings, reproduce the problem and collect the archive with the button in the same place. Your Windows user name is removed from it.
 
+Issues are public. If you would rather not post files openly, such as a crash dump or logs, send them to **neuroloc89@gmail.com**.
+
 Please check existing Issues first. Direct questions about the mod to NeuroLoc, not to Blizzard support.
 
 ## Author and links
