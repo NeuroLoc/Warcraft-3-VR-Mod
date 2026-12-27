@@ -2,6 +2,16 @@
 
 The mod uses three-part version numbers: the middle number grows with new features, the last one with small fixes.
 
+## [v1.0.1] — 2026-12-27
+
+<!-- change-id: WC3VR-BASE-263 -->
+- A 3D "Warcraft III VR Mod" emblem now appears above the menu screen in VR: the letters float in front of the background and the side banners sway gently.
+
+<!-- change-id: WC3VR-BASE-262 -->
+- The game's own logo is hidden in VR in the main menu and on the campaign screen, since the mod emblem is already shown above the screen.
+
+<!-- change-id: WC3VR-BASE-261 -->
+
 ## [v1.0.0] — 2026-12-25
 
 The first release: classic Warcraft III Legacy 1.29.2 in VR.

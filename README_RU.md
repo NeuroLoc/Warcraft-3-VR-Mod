@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Классическая Warcraft III в виртуальной реальности</b><br>
-  Reign of Chaos и The Frozen Throne · версия мода <b>v1.0.0</b>
+  Reign of Chaos и The Frozen Throne · версия мода <b>v1.0.1</b>
 </p>
 
 <p align="center">
