@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Classic Warcraft III in virtual reality</b><br>
-  Reign of Chaos and The Frozen Throne · mod version <b>v1.0.1</b>
+  Reign of Chaos and The Frozen Throne · mod version <b>v1.1.0</b>
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ An unofficial VR mod for **Warcraft III Legacy TFT 1.29.2**. You stand above a t
 
 Each race has its own controllers: human, orc, undead and night elf. On the map you hold the controllers of the race you play, both in campaigns and in battles. Buttons, sticks and triggers move together with the real ones. You can also choose the look yourself, separately for the menu and for the game, and examine each model in a preview window.
 
-### Starry sky, sun and moon
+### Living sky, sun and moon
 
 ![The mod's sun and moon in the starry sky](images/sun-moon.jpg)
 
@@ -56,9 +56,20 @@ Each race has its own controllers: human, orc, undead and night elf. On the map 
 
 <p align="center"><sub>Click a picture to open it in full size</sub></p>
 
-Dim, twinkling stars shine above the map. By day the sun crosses the sky with living, animated tongues of flame, and by night the moon rises with a soft glow. Both follow the game clock.
+The sky above the map lives along with the game. By day the sun crosses it with animated tongues of flame, and by night the moon glows softly among dim, twinkling stars. Both follow the game clock.
 
-You can choose the sky in the settings: the new one with stars, the sun and the moon, or the standard black sky. Cutscenes keep the sky set by their script. On some maps the game sets the sky too, for example in dungeons it is always black.
+Choose the sky you like in VR Options → Comfort:
+
+| Sky | What it looks like |
+| --- | --- |
+| **Dynamic** (default) | Follows the game: colourful sunrises and sunsets, light with white clouds by day, starry by night, overcast in rain and snow, and the Outland sky on Outland maps |
+| **Day** | Light with small white clouds at any time of day |
+| **Starry** | Always dark, with dim stars, the sun and the moon |
+| **Starry with clouds** | Always covered with drifting clouds, with the sun, moon and stars showing through |
+| **Outland** | Space with nebulae, a distant ringed planet and drifting shards |
+| **Black** | Completely black, nothing distracts from the battlefield |
+
+The starry sky surrounds the main menu too, and the sun button above the screen turns it off. Cutscenes keep the sky set by their script. On some maps the game sets the sky too, for example in dungeons it is always black.
 
 ### Cutscenes on a screen with depth
 
@@ -70,6 +81,8 @@ Scenes on the map play on a still screen in front of you, with real depth, subti
 - You can move, bring closer and resize each block by hand. Turn this on in VR Options → Comfort.
 - One button hides the interface so you can enjoy the map.
 - Quick save with one button: hold B by default.
+- Up to four saved squads: the A, B, X and Y cells below the top bar. You can select a squad in one move, wherever it is.
+- The "?" button below the top bar opens a controls guide that shows your own button assignments.
 - A virtual keyboard appears for typing save names.
 
 ### Controls made for VR
@@ -77,7 +90,7 @@ Scenes on the map play on a still screen in front of you, with real depth, subti
 The controls you know from the original game and the way you interact with its world have been carried over and adapted for VR with great attention to detail.
 
 - Select troops with the ray or a selection box, give orders, aim attacks and use abilities with controller buttons.
-- Almost every action can be reassigned.
+- Almost every action can be reassigned: to a button, a combination, a hold or a double press. The mod warns you if the combination is already taken.
 - Settings open right in the game: Options → VR Options. Each one has a tooltip.
 - The mod's menus and messages are in English and Russian.
 
@@ -93,7 +106,7 @@ These settings are in VR Options → Comfort. You can open them in the main menu
 | Marker at the end of the ray | A dot, a ring or a cross, large or small |
 | In-game interface editing | Turn it on and arrange the interface blocks by hand: place, size and distance |
 | Cutscenes in full VR | Off: the scene plays on a still screen with depth. On: the scene surrounds you, but sudden camera angles may make you dizzy |
-| Default in-game sky | Starry with the sun and the moon, or black |
+| Default in-game sky | Dynamic, day, starry, starry with clouds, Outland or black. It changes on the map at once |
 
 Next to it, the Controls page has the dominant hand, the movement and turn sticks, the speed of each and almost all the buttons. Both pages have a "Reset to defaults" button.
 
@@ -141,13 +154,21 @@ Defaults for a right-handed player. You can change buttons, the dominant hand an
 | Select troops, draw a selection box, press menu buttons | Right trigger |
 | Order: move, attack, gather, pick up an item | Right grip |
 | Attack-move | A |
-| Show health and mana, add troops to the group | Hold left grip |
+| Show health and mana | Hold left grip |
+| Add a unit or hero to the group, or remove it | Left grip + right trigger on the unit or the hero's icon |
+| Select hero 1, 2, 3 or 4 | Quickly press A, B, X or Y twice |
+| Save the selected units as a squad, then select that squad | Left grip + A, B, X or Y twice, or the trigger on the squad's cell |
+| Clear a squad | Hold the right trigger on its cell for 3 seconds |
+| Take an item from the inventory | Right grip, then the trigger to put it in a cell, on the ground or give it to a hero |
 | Abilities from the bottom row | Left trigger + A, B, X or Y |
 | Move around the map | Left stick |
 | Turn | Right stick |
 | Quick save | Hold B |
 | Skip a cutscene | Hold X, or the "Skip" button below the screen |
 | Hide or show the interface | Hold Y |
+| Controls guide | The "?" button below the top bar |
+
+The trigger of the dominant hand always clicks the interface and menus, even if you reassign the buttons.
 
 ## Known limitations
 
@@ -158,7 +179,7 @@ Defaults for a right-handed player. You can change buttons, the dominant hand an
 
 ## Updating and removing the mod
 
-**Updating.** Close the game, download the new archive from [Releases](https://github.com/NeuroLoc/Warcraft-3-VR-Mod/releases/latest) and extract it. Run the new installer and choose the same folder. Your settings are kept.
+**Updating.** When it starts, the launcher asks GitHub for the number of the latest version and shows whether there is a new one. It downloads nothing and sends nothing about you, and you can turn the check off in its settings. To update the mod, close the game, download the new archive from [Releases](https://github.com/NeuroLoc/Warcraft-3-VR-Mod/releases/latest) and extract it. Run the new installer and choose the same folder. Your settings are kept.
 
 **Removing.** Close the game and remove "Warcraft III VR" in Settings → Apps, or run `Warcraft III VR Uninstall.exe` in the game folder. The game and your saves stay. You can choose to keep the mod's settings too.
 

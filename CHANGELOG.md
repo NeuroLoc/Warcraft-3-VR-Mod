@@ -2,6 +2,131 @@
 
 The mod uses three-part version numbers: the middle number grows with new features, the last one with small fixes.
 
+## [v1.1.0] — 2027-01-02
+
+<!-- change-id: WC3VR-BASE-319 -->
+- Reassigned Action button 1 and Action button 2 now work on the interface and in menus too, not only on the map. The trigger of the dominant hand always clicks the interface.
+
+<!-- change-id: WC3VR-BASE-318 -->
+- VR Options → Controls now has an "Add a unit to the group" row, so this combination can be changed. Combinations with a trigger or grip assigned to Attack no longer give the order at once. Both grips together cannot be assigned, as they move the interface blocks.
+
+<!-- change-id: WC3VR-BASE-317 -->
+- If you assign a combination that is already in use in VR Options → Controls, a window shows which action uses it and asks whether you really want to reassign it.
+
+<!-- change-id: WC3VR-BASE-316 -->
+- The "?" button on the right below the top bar opens the controls help: every button and combination with an explanation. If you change buttons in VR Options, the help shows the new ones.
+
+<!-- change-id: WC3VR-BASE-315 -->
+- You can save up to four squads: A, B, X and Y. Their cells are below the top bar, to the right of the clock. Hold the off-hand grip and double-press A, B, X or Y, or click a cell, to save the selected units and later select them wherever they are. Dead units leave the squad. To clear a squad, hold the trigger on its cell for 3 seconds. The buttons can be changed in VR Options → Controls.
+
+<!-- change-id: WC3VR-BASE-314 -->
+- Heroes in the selected squad panel now follow the same order as the hero row below the top bar.
+
+<!-- change-id: WC3VR-BASE-313 -->
+- The right edge of letters in menus, panels and tooltips on the map is no longer cut off, so "O" is round again.
+
+<!-- change-id: WC3VR-BASE-312 -->
+- After you change the sky in VR Options, the old clouds leave and the new ones appear within a few seconds.
+
+<!-- change-id: WC3VR-BASE-311 -->
+- In VR Options → Comfort the sky on the map changes as soon as you pick it, before saving. Cancel brings back the previous one.
+
+<!-- change-id: WC3VR-BASE-310 -->
+- A hero can be added to the group or removed from it by the icon below the top bar. By default, hold the grip of the other hand and click the icon with the trigger.
+
+<!-- change-id: WC3VR-BASE-309 -->
+- A quick double press of A, B, X or Y selects your first, second, third or fourth hero. If the hero is already in the selected group, it switches to that hero and keeps the group. Double presses can be assigned to other actions too: VR Options → Controls.
+
+<!-- change-id: WC3VR-BASE-308 -->
+- Two more skies in VR Options → Comfort: Day sky, light at any time of day, and Outland sky on any map. Dynamic sky is now first in the list.
+
+<!-- change-id: WC3VR-BASE-307 -->
+- The launcher shows whether a new version of the mod is out: on start it asks GitHub for the latest version number. If there is a newer one, click the line to open the download page. The launcher downloads nothing by itself, and the check can be turned off in its settings.
+
+<!-- change-id: WC3VR-BASE-306 -->
+- In full VR cutscenes the horizon is now always level and low camera angles are right in front of you, so you no longer have to look down to see the scene.
+
+<!-- change-id: WC3VR-BASE-303 -->
+- Outland maps now have their own sky in Dynamic Sky: dark space with elongated nebulae, a distant ringed planet and drifting planet shards.
+
+<!-- change-id: WC3VR-BASE-304 -->
+- Whole areas, fire and objects no longer vanish on Outland maps.
+
+<!-- change-id: WC3VR-BASE-301 -->
+- Black spikes no longer pop in and out of the darkness against explored land in the distance while flying.
+
+<!-- change-id: WC3VR-BASE-302 -->
+- The fully revealed map no longer flashes just before a cutscene: the previous view fades out exactly as it was.
+
+<!-- change-id: WC3VR-BASE-300 -->
+- Distant unexplored hills no longer let the land behind them show through, and far explored slopes no longer hang in the sky.
+
+<!-- change-id: WC3VR-BASE-299 -->
+- Water, surf and building lights no longer flash under the black fog of war right after a cutscene.
+
+<!-- change-id: WC3VR-BASE-298 -->
+- With “Dynamic sky”, a few white clouds of different shapes drift by on clear days, some stretched by the wind. They build up from dawn, thin out towards evening and leave the night sky clear. Every map gets its own cloud pattern.
+
+<!-- change-id: WC3VR-BASE-286 -->
+- The pointer dot and ray are now blue by default to match the Human controllers. Colours you have already chosen stay the same.
+
+<!-- change-id: WC3VR-BASE-294 -->
+- The controller beam and the dot at its end no longer appear doubled on the map while turning.
+
+<!-- change-id: WC3VR-BASE-290 -->
+- Turning and flying over large maps is smoother: the scene is now prepared on a separate CPU core and no longer holds up the headset image.
+
+<!-- change-id: WC3VR-BASE-289 -->
+- Resetting the view now fades to black, changes the view in full darkness and fades back in.
+
+<!-- change-id: WC3VR-BASE-281 -->
+- The caption below the screen is no longer shown during cinematics.
+
+<!-- change-id: WC3VR-BASE-280 -->
+- New “Dynamic sky” option: bright by day, starry at night, with sunrises and sunsets, cloudy in rain and snow; the other sky types now always match their names. Clouds are sharper and cover the whole map, the sun and moon are smaller, nebulae are smaller and rarer, and shooting stars also appear on maps.
+
+<!-- change-id: WC3VR-BASE-279 -->
+- Water no longer flickers after restarting a map.
+
+<!-- change-id: WC3VR-BASE-275 -->
+- Rain and snow clouds are now distant and volumetric; they drift slowly, change shape and stay put while you fly over the map. The sun and moon look farther away, nebulae are barely visible, and the menu sky leaves a dark band above the floor.
+
+<!-- change-id: WC3VR-BASE-274 -->
+- The headset picture no longer freezes when you look at a completely unexplored part of the map.
+
+<!-- change-id: WC3VR-BASE-273 -->
+- Snow and rain no longer fall over unexplored black areas, and objects hidden there no longer flash during fast flight.
+
+<!-- change-id: WC3VR-BASE-277 -->
+- The pointer dot and the button it presses no longer drift apart when the display mode changes during play and the game window is smaller than the screen.
+
+<!-- change-id: WC3VR-BASE-272 -->
+- Rain and snow now bring drifting volumetric clouds, with the sun, moon and stars showing through. Choose “Starry sky with clouds” in VR Options to have clouds all the time.
+
+<!-- change-id: WC3VR-BASE-271 -->
+- The main menu is now surrounded by a living starry sky with faint nebulae and the occasional shooting star. The sun button above the menu screen turns it off. The starry sky on maps has the same look.
+
+<!-- change-id: WC3VR-BASE-270 -->
+- Resetting the view with the headset button no longer shows the world filling in: the old view switches to the complete new one at once.
+
+<!-- change-id: WC3VR-BASE-269 -->
+- Large maps run smoother still: fog of war, the model queue and internal checks now take far less of the game's time.
+
+<!-- change-id: WC3VR-BASE-268 -->
+- Shorter hitch on sharp camera cuts in cutscenes, most noticeable on large maps.
+
+<!-- change-id: WC3VR-BASE-267 -->
+- Map messages no longer linger after you leave the map, neither on the score screen nor in the main menu.
+
+<!-- change-id: WC3VR-BASE-266 -->
+- Interface fragments no longer flash right before the Victory window appears.
+
+<!-- change-id: WC3VR-BASE-265 -->
+- In on-screen cutscenes the frame, portraits and subtitles no longer vanish when the game hitches, for example on a camera cut.
+
+<!-- change-id: WC3VR-BASE-264 -->
+- Large maps and busy scenes run noticeably smoother: the mod no longer prepares the monitor-window world image that is hidden behind the headset view.
+
 ## [v1.0.1] — 2026-12-27
 
 <!-- change-id: WC3VR-BASE-263 -->
