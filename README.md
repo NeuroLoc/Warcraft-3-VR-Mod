@@ -45,20 +45,35 @@ An unofficial VR mod for **Warcraft III Legacy TFT 1.29.2**. You stand above a t
 
 Each race has its own controllers: human, orc, undead and night elf. On the map you hold the controllers of the race you play, both in campaigns and in battles. Buttons, sticks and triggers move together with the real ones. You can also choose the look yourself, separately for the menu and for the game, and examine each model in a preview window.
 
-### Living sky, sun and moon
+### Sun and moon
 
 ![The mod's sun and moon in the starry sky](images/sun-moon.jpg)
 
-<p align="center">
-  <img src="images/sun-over-map.jpg" alt="The sun above the map by day" width="49%">
-  <img src="images/moon-over-map.jpg" alt="The moon above the map by night" width="49.9%">
-</p>
+By day the sun crosses the sky above the map with animated tongues of flame, and by night the moon glows softly among dim, twinkling stars. Both follow the game clock.
+
+### Living sky
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-menu.jpg"><img src="images/sky-menu.jpg" alt="Starry sky in the main menu" width="100%"></a><br><sub>Starry sky in the main menu</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sun-over-map.jpg"><img src="images/sun-over-map.jpg" alt="Starry sky: the sun" width="100%"></a><br><sub>Starry sky: the sun</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/moon-over-map.jpg"><img src="images/moon-over-map.jpg" alt="Starry sky: the moon" width="100%"></a><br><sub>Starry sky: the moon</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-day.jpg"><img src="images/sky-day.jpg" alt="Day sky" width="100%"></a><br><sub>Day sky</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-sunset.jpg"><img src="images/sky-sunset.jpg" alt="Sunset" width="100%"></a><br><sub>Sunset</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-rain.jpg"><img src="images/sky-rain.jpg" alt="Rain at noon" width="100%"></a><br><sub>Rain at noon</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-snow.jpg"><img src="images/sky-snow.jpg" alt="Snowy night" width="100%"></a><br><sub>Snowy night</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-outland.jpg"><img src="images/sky-outland.jpg" alt="Outland sky" width="100%"></a><br><sub>Outland sky</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-outland-planet.jpg"><img src="images/sky-outland-planet.jpg" alt="Outland sky: the ringed planet" width="100%"></a><br><sub>Outland sky: the ringed planet</sub></td>
+  </tr>
+</table>
 
 <p align="center"><sub>Click a picture to open it in full size</sub></p>
 
-The sky above the map lives along with the game. By day the sun crosses it with animated tongues of flame, and by night the moon glows softly among dim, twinkling stars. Both follow the game clock.
-
-Choose the sky you like in VR Options → Comfort:
+The sky above the map lives along with the game. Choose the one you like in VR Options → Comfort:
 
 | Sky | What it looks like |
 | --- | --- |

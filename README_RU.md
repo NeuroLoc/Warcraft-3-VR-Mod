@@ -45,20 +45,35 @@
 
 Для каждой расы сделаны свои контроллеры: люди, орки, нежить и ночные эльфы. На карте в ваших руках контроллеры той расы, за которую вы играете, и в кампаниях, и в сражениях. Кнопки, стики и курки двигаются вместе с настоящими. Вид можно выбрать самому, отдельно для меню и для игры, и рассмотреть модель в окошке предпросмотра.
 
-### Живое небо, солнце и луна
+### Солнце и луна
 
 ![Солнце и луна мода на звёздном небе](images/sun-moon.jpg)
 
-<p align="center">
-  <img src="images/sun-over-map.jpg" alt="Солнце над картой днём" width="49%">
-  <img src="images/moon-over-map.jpg" alt="Луна над картой ночью" width="49.9%">
-</p>
+Днём над картой движется солнце с анимированными языками пламени, ночью — луна с мягким сиянием среди неярких мерцающих звёзд. Оба следуют часам самой игры.
+
+### Живое небо
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-menu.jpg"><img src="images/sky-menu.jpg" alt="Звёздное небо в главном меню" width="100%"></a><br><sub>Звёздное небо в главном меню</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sun-over-map.jpg"><img src="images/sun-over-map.jpg" alt="Звёздное небо: солнце" width="100%"></a><br><sub>Звёздное небо: солнце</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/moon-over-map.jpg"><img src="images/moon-over-map.jpg" alt="Звёздное небо: луна" width="100%"></a><br><sub>Звёздное небо: луна</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-day.jpg"><img src="images/sky-day.jpg" alt="Дневное небо" width="100%"></a><br><sub>Дневное небо</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-sunset.jpg"><img src="images/sky-sunset.jpg" alt="Закат" width="100%"></a><br><sub>Закат</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-rain.jpg"><img src="images/sky-rain.jpg" alt="Дождь в полдень" width="100%"></a><br><sub>Дождь в полдень</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-snow.jpg"><img src="images/sky-snow.jpg" alt="Снежная ночь" width="100%"></a><br><sub>Снежная ночь</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-outland.jpg"><img src="images/sky-outland.jpg" alt="Небо Пустошей" width="100%"></a><br><sub>Небо Пустошей</sub></td>
+    <td width="33%" align="center" valign="bottom"><a href="images/sky-outland-planet.jpg"><img src="images/sky-outland-planet.jpg" alt="Небо Пустошей: планета с кольцами" width="100%"></a><br><sub>Небо Пустошей: планета с кольцами</sub></td>
+  </tr>
+</table>
 
 <p align="center"><sub>Нажмите на картинку, чтобы открыть её крупно</sub></p>
 
-Небо над картой живёт вместе с игрой. Днём по нему движется солнце с анимированными языками пламени, ночью — луна с мягким сиянием среди неярких мерцающих звёзд. Оба следуют часам самой игры.
-
-Выберите небо по вкусу в «Опциях VR» → «Комфорт»:
+Небо над картой живёт вместе с игрой. Выберите вид по вкусу в «Опциях VR» → «Комфорт»:
 
 | Небо | Каким оно будет |
 | --- | --- |
